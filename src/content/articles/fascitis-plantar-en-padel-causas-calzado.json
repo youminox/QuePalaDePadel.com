@@ -1,0 +1,203 @@
+{
+  "id": 84,
+  "slug": "fascitis-plantar-en-padel-causas-calzado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "zapatillas-calzado-padel",
+  "title": "Fascitis Plantar en Pádel: Relación con el Calzado y Solución",
+  "metaDescription": "Guía técnica verificada sobre fascitis plantar en pádel: explicación paso a paso, errores habituales, tabla práctica y equipamiento recomendado para pádel.",
+  "primaryKeyword": "fascitis plantar en padel calzado y prevencion",
+  "secondaryKeywords": [
+    "fascitis plantar en padel calzado y prevencion padel",
+    "guia fascitis plantar en padel calzado y prevencion",
+    "nox at10 lux recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver fascitis plantar en padel calzado y prevencion con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Nox AT10 Lux",
+    "Asics Gel-Resolution 9 Padel"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "330–370 g (calzado amortiguado)",
+    "idealShapeOrBalance": "Soporte de arco + drop adecuado + suela estable",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Jugar con zapatillas de running o con la mediasuela vencida multiplica la tensión sobre la fascia plantar en cada frenada.",
+    "keyAlert": "Si sientes un pinchazo agudo en el talón al dar los primeros pasos por la mañana tras jugar al pádel, revisa de inmediato tus zapatillas y reduce la carga."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1148,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La fascitis plantar en pádel aparece por la sobrecarga de frenadas bruscas, saltos en remates y el uso de calzado con suela plana, mediasuela gastada o falta de soporte en el arco. Para prevenirla y aliviarla debes usar zapatillas específicas de pádel con buena amortiguación en el talón y estabilizador de torsión, estirar gemelos y fascia, y renovar el calzado antes de que pierda absorción.",
+  "comparisonTable": {
+    "caption": "Factores del calzado que provocan o previenen la fascitis plantar en pádel",
+    "headers": [
+      "Elemento de la Zapatilla",
+      "Problema que Genera Lesión",
+      "Característica Protectora",
+      "Efecto en el Pie",
+      "Cuándo Revisar"
+    ],
+    "rows": [
+      [
+        "Soporte del arco (puente)",
+        "Puente blando que colapsa al girar",
+        "Estabilizador TPU antitorsión",
+        "Evita el estiramiento excesivo de la fascia",
+        "Si la zapatilla se dobla por el centro"
+      ],
+      [
+        "Amortiguación del talón",
+        "Espuma dura o compactada",
+        "Gel / EVA de alta densidad + drop 8–10 mm",
+        "Reduce el impacto al caer tras remate",
+        "Cada 6–9 meses de uso frecuente"
+      ],
+      [
+        "Contrafuerte trasero",
+        "Talón flojo sin sujeción",
+        "Talonera rígida y anatómica",
+        "Estabiliza el calcáneo en frenadas",
+        "Al notar holgura trasera"
+      ],
+      [
+        "Plantilla interior",
+        "Plantilla fina y plana de serie",
+        "Plantilla Ortholite o anatómica",
+        "Reparte la presión bajo el metatarso",
+        "Sustituir si se aplasta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nox AT10 Lux",
+      "badge": "Avalada por Podólogos",
+      "bestFor": "Jugadores con molestias plantares, sobrecarga de gemelos o necesidad de máxima amortiguación clínica",
+      "weightGrams": "345–365 g",
+      "shapeAndBalance": "Drop elevado · Soporte AGG (Advanced Gravity Geometry)",
+      "materialOrTech": "AGG Technology · Lateral Support · AbraXone · Suela Mixta",
+      "priceRange": "100 – 140 € / $",
+      "keySpecs": [
+        "Diseñada específicamente junto a podólogos deportivos para reducir lesiones",
+        "Tecnología AGG con mayor altura de talón respecto a la puntera",
+        "Montado Strobel con goma EVA y mediasuela de phylon inyectado",
+        "Estabilizador Lateral Support que minimiza torsiones"
+      ],
+      "pros": [
+        "Descarga notablemente la tensión en fascia plantar y gemelos",
+        "Amortiguación muy confortable en caídas y frenadas secas",
+        "Suela mixta con buen agarre en todo tipo de césped"
+      ],
+      "cons": [
+        "Peso algo superior al de zapatillas ultraligeras de competición",
+        "Sensación más alta en el talón si prefieres pisada muy pegada al suelo"
+      ],
+      "analysis": "Las Nox AT10 Lux destacan precisamente porque su desarrollo partió de un enfoque clínico para prevenir la fascitis plantar y las sobrecargas de gemelos en pádel. Su geometría AGG eleva ligeramente el talón, acortando la tensión continua sobre la cadena posterior y la fascia, mientras la plantilla y el montado amortiguan cada impacto sobre moqueta dura.",
+      "queryES": "Nox AT10 Lux zapatillas padel",
+      "queryUS": "Nox AT10 Lux padel shoes"
+    },
+    {
+      "name": "Asics Gel-Resolution 9 Padel",
+      "badge": "Máxima Estabilidad y Gel",
+      "bestFor": "Jugadores intensivos o de peso medio-alto que necesitan chasis antitorsión y amortiguación Gel",
+      "weightGrams": "365–390 g",
+      "shapeAndBalance": "Chasis Dynawall · Soporte de arco firme",
+      "materialOrTech": "Dynawall · Tecnología GEL · PGuard · Suela Pádel",
+      "priceRange": "125 – 165 € / $",
+      "keySpecs": [
+        "Pieza Dynawall rígida que estabiliza el arco en desplazamientos laterales",
+        "Cápsulas de GEL en talón y antepié para absorber impactos",
+        "Refuerzo Dynawrap en los ojales para sujetar el mediopié",
+        "Suela específica de pádel muy duradera"
+      ],
+      "pros": [
+        "Impide que el arco plantar colapse en frenadas laterales violentas",
+        "Amortiguación GEL que mantiene propiedades durante muchos meses",
+        "Sujeción incomparable para jugadores pesados"
+      ],
+      "cons": [
+        "Zapatilla robusta y algo pesada frente a modelos ligeros",
+        "Precio de gama alta"
+      ],
+      "analysis": "Las Asics Gel-Resolution 9 Padel atacan la otra gran causa de la fascitis plantar: la falta de estabilidad torsional. Cuando frenas de lado, su chasis Dynawall impide que el puente se hunda hacia dentro, protegiendo la inserción de la fascia en el talón y ofreciendo una amortiguación GEL de referencia.",
+      "queryES": "Asics Gel-Resolution 9 Padel zapatillas",
+      "queryUS": "Asics Gel-Resolution 9 Padel shoes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-padel-genera-fascitis",
+      "heading": "Por qué el pádel castiga tanto la fascia plantar",
+      "level": 2,
+      "paragraphs": [
+        "La fascia plantar es una banda fibrosa gruesa que conecta el hueso del talón con la base de los dedos y sostiene el arco del pie. En el pádel, pasas el 70 % del tiempo en posición de espera apoyado sobre los metatarsos y realizando arrancadas explosivas hacia delante o frenadas laterales secas en menos de tres metros.",
+        "Cada vez que frenas en seco en la red o caes tras saltar a por una bandeja, la fascia sufre un estiramiento brusco. Si se suman partidos consecutivos sobre pistas duras con poca arena o con un calzado inadecuado, se producen microrroturas inflamatorias justo en la inserción del talón."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Nunca juegues al pádel con zapatillas de running ni de fútbol sala: el running no tiene soporte lateral y el fútbol sala carece de amortiguación para saltos."
+      }
+    },
+    {
+      "id": "errores-calzado-fascitis",
+      "heading": "Tres errores de calzado que disparan el dolor en el talón",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es utilizar zapatillas demasiado blandas que se doblan por la mitad con facilidad. Si puedes retorcer la zapatilla como un trapo con las manos, tu arco plantar queda desprotegido en cada apoyo lateral y la fascia trabaja el doble.",
+        "El segundo error es alargar la vida de unas zapatillas viejas porque 'la suela todavía tiene dibujo'. La espuma EVA de la mediasuela se compacta mucho antes que el caucho exterior, dejando el talón sin amortiguación real. El tercer error es usar calzado con drop cero o muy bajo cuando tienes los gemelos acortados."
+      ],
+      "bullets": [
+        "Busca un chasis firme en el mediopié (puente TPU antitorsión).",
+        "Prioriza un drop moderado (8–11 mm) si tienes sobrecarga de gemelos o Aquiles.",
+        "Renueva las zapatillas cada 6 a 9 meses si juegas 3 veces por semana."
+      ]
+    },
+    {
+      "id": "protocolo-prevencion-alivio",
+      "heading": "Rutina práctica de prevención y recuperación fuera de la pista",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar a unas zapatillas adecuadas como las Nox AT10 Lux o las Asics Gel-Resolution 9 es fundamental, pero debe ir acompañado de descarga muscular. La fascia plantar es una prolongación biomecánica del tendón de Aquiles y de los gemelos: si tus gemelos están rígidos, tiran constantemente del talón.",
+        "Dedica cinco minutos tras cada partido a estirar gemelos y sóleo contra la pared, y realiza un automasaje suave rodando una pelota de tenis o una botella de agua fría bajo la planta del pie durante dos minutos. Si el dolor persiste más de dos semanas, consulta con un podólogo deportivo para valorar plantillas personalizadas."
+      ]
+    },
+    {
+      "id": "calcetines-y-plantillas",
+      "heading": "El papel de los calcetines técnicos y las plantillas de soporte",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle sencillo y económico que marca diferencia es usar calcetines específicos de pádel o tenis con rizo acolchado en talón y metatarso, evitando calcetines finos de algodón que dejan el pie deslizar dentro de la zapatilla.",
+        "Si tienes el pie muy cavo (puente alto) o muy plano, las plantillas finas que traen muchas zapatillas de serie pueden quedarse cortas; incorporar una plantilla deportiva anatómica con soporte de arco bien ajustado reparte la carga de forma uniforme y alivia la presión puntual sobre el calcáneo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué zapatillas de pádel son mejores para la fascitis plantar?",
+      "answer": "Las opciones más recomendables son las Nox AT10 Lux, desarrolladas con podólogos deportivos para descargar la fascia mediante su drop AGG, y las Asics Gel-Resolution 9 Padel por su chasis rígido antitorsión y amortiguación GEL."
+    },
+    {
+      "question": "¿Puedo seguir jugando al pádel con fascitis plantar?",
+      "answer": "Si el dolor es agudo e incapacitante al caminar, conviene parar unos días y tratar la inflamación. Si es una molestia leve en fase inicial, puedes reducir la frecuencia semanal, usar calzado con buen soporte de arco, calentar bien antes de entrar y estirar gemelos al terminar."
+    },
+    {
+      "question": "¿Ayudan las taloneras de silicona dentro de la zapatilla?",
+      "answer": "Pueden aliviar temporalmente al elevar el talón y suavizar el impacto, pero si la zapatilla tiene el arco blando o la mediasuela vencida no resolverán la causa mecánica. Es mucho más efectivo renovar el calzado o usar una plantilla completa con soporte plantar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-zapatillas-padel-hombre-mujer",
+    "asics-gel-resolution-9-padel-analisis",
+    "babolat-jet-premura-2-analisis",
+    "mejores-zapatillas-asics-padel",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

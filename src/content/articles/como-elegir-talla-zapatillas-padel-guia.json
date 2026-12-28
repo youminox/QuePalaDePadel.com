@@ -1,0 +1,194 @@
+{
+  "id": 67,
+  "slug": "como-elegir-talla-zapatillas-padel-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "zapatillas-calzado-padel",
+  "title": "Cómo Elegir tu Talla de Zapatillas de Pádel sin Ampollas",
+  "metaDescription": "Guía técnica verificada sobre cómo elegir tu talla de zapatillas de pádel sin ampollas: explicación paso a paso, errores habituales, tabla práctica y equipami",
+  "primaryKeyword": "como elegir talla de zapatillas de padel",
+  "secondaryKeywords": [
+    "como elegir talla de zapatillas de padel padel",
+    "guia como elegir talla de zapatillas de padel",
+    "asics gel-resolution 9 padel recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como elegir talla de zapatillas de padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Asics Gel-Resolution 9 Padel",
+    "Babolat Jet Premura 2"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "Margen delantero: 0,5 a 1 cm (un dedo)",
+    "idealShapeOrBalance": "Medición en cm (talla JP / Mondopoint)",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Una talla justa golpea las uñas en las frenadas hacia la red; una talla grande hace bailar el pie y causa ampollas.",
+    "keyAlert": "Mide tu pie en centímetros al final del día con el calcetín de pádel puesto y suma 0,5–1 cm para acertar en cualquier marca."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 1019,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir tu talla de zapatillas de pádel sin ampollas debes medir la longitud de tu pie más largo en centímetros al final del día (con el calcetín técnico que usas para jugar) y sumar entre 0,5 y 1 centímetro de margen delantero. Compara ese resultado en centímetros (talla JP/CM) con la tabla de cada marca, ya que el tallaje europeo varía.",
+  "comparisonTable": {
+    "caption": "Guía rápida de equivalencia y margen recomendado para calzado de pádel",
+    "headers": [
+      "Largo real del pie",
+      "Talla recomendada en CM (JP)",
+      "Margen delantero ideal",
+      "Por qué es clave en pádel"
+    ],
+    "rows": [
+      [
+        "25,0 cm",
+        "25,5 – 26,0 cm",
+        "0,5 – 1,0 cm",
+        "Evita uñas negras al frenar de golpe en la red"
+      ],
+      [
+        "26,5 cm",
+        "27,0 – 27,5 cm",
+        "0,5 – 1,0 cm",
+        "Permite que el pie se expanda tras 60 min de partido"
+      ],
+      [
+        "27,5 cm",
+        "28,0 – 28,5 cm",
+        "0,5 – 1,0 cm",
+        "Equilibrio entre sujeción de talón y dedos libres"
+      ],
+      [
+        "28,5 cm",
+        "29,0 – 29,5 cm",
+        "0,5 – 1,0 cm",
+        "Compensa calcetines técnicos acolchados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Asics Gel-Resolution 9 Padel",
+      "badge": "Referencia Horma Estándar-Ceñida",
+      "bestFor": "Jugadores de pie normal o estrecho que buscan sujeción firme sin holguras",
+      "weightGrams": "400 g aprox.",
+      "shapeAndBalance": "Tallaje preciso en CM · Horma sujeta",
+      "materialOrTech": "Upper Dynafit adaptativo + Dynawall",
+      "priceRange": "110 – 145 € / $",
+      "keySpecs": [
+        "Equivalencia muy fiable guiándose por la medida en centímetros (CM)",
+        "Talón bien sujeto que evita deslizamientos y rozaduras traseras",
+        "Cordones con lazada de bloqueo superior",
+        "Plantilla Ortholite extraíble para ajustar si usas plantillas propias"
+      ],
+      "pros": [
+        "Cero movimiento interno del pie una vez atadas",
+        "Excelente sujeción en el talón",
+        "Disponibilidad en medias tallas"
+      ],
+      "cons": [
+        "Si tienes el empeine muy alto o pie muy ancho, puede apretar los primeros días",
+        "Conviene pedir media talla más si dudas entre dos números"
+      ],
+      "analysis": "Las Asics Gel-Resolution 9 Padel ofrecen un ajuste deportivo muy ceñido en el mediopié y el talón, lo que reduce muchísimo las ampollas por fricción. Guiarte por tu medida en centímetros (sumando 0,7–1 cm) suele clavar la talla a la primera.",
+      "queryES": "Asics Gel Resolution 9 Padel zapatillas",
+      "queryUS": "Asics Gel Resolution 9 Padel shoes"
+    },
+    {
+      "name": "Babolat Jet Premura 2",
+      "badge": "Ajuste Flexible y Transpirable",
+      "bestFor": "Jugadores que buscan una horma cómoda, ligera y con buena ventilación contra rozaduras",
+      "weightGrams": "310 g aprox.",
+      "shapeAndBalance": "Horma anatómica · Tejido Matryx adaptativo",
+      "materialOrTech": "Matryx Evo + plantilla Ortholite moldeada",
+      "priceRange": "115 – 155 € / $",
+      "keySpecs": [
+        "Tejido superior flexible que reduce puntos de presión en dedos",
+        "Gran ventilación que mantiene el pie más seco (menos ampollas)",
+        "Talón acolchado para evitar rozaduras en el tendón de Aquiles",
+        "Tallaje equilibrado en centímetros"
+      ],
+      "pros": [
+        "Muy cómodas desde el minuto uno sin apenas periodo de doma",
+        "Menos sudoración interna en partidos de verano",
+        "Ligereza excelente"
+      ],
+      "cons": [
+        "Sujeción algo menos rígida que una Asics Resolution",
+        "Tallaje ligeramente distinto en EU frente a Asics (revisar CM)"
+      ],
+      "analysis": "Muchas ampollas en pádel nacen por exceso de calor y humedad dentro de la zapatilla. El tejido Matryx de la Babolat Jet Premura 2 ventila mejor que las carcasas sintéticas cerradas y se adapta con suavidad al contorno de los dedos.",
+      "queryES": "Babolat Jet Premura 2 zapatillas padel",
+      "queryUS": "Babolat Jet Premura 2 padel shoes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-el-pie-en-casa",
+      "heading": "El método infalible: medir el pie en centímetros al final de la tarde",
+      "level": 2,
+      "paragraphs": [
+        "Nunca compres zapatillas de pádel guiándote solo por el número europeo (42, 43...) de tus zapatos de calle o de otra marca deportiva: un 43 en Asics equivale a 27,5 cm, mientras que en otras marcas puede variar hasta medio centímetro. Además, el pie se dilata ligeramente a lo largo del día y durante el esfuerzo físico.",
+        "Para acertar online, ponte el calcetín deportivo acolchado con el que juegas, apoya el talón pegado a una pared sobre un folio en el suelo y haz una marca justo delante del dedo más largo (hazlo con ambos pies, porque casi siempre uno mide 2–3 mm más). Mide la distancia en centímetros y súmale entre 0,5 y 1 cm."
+      ],
+      "bullets": [
+        "Pie ancho o calcetín muy grueso: suma 0,8 a 1,0 cm.",
+        "Pie estrecho o ajuste muy ceñido de competición: suma 0,5 a 0,7 cm."
+      ]
+    },
+    {
+      "id": "lazada-de-seguridad-antiampollas",
+      "heading": "El truco del último ojal para evitar ampollas en talón y dedos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la talla correcta, si el talón sube y baja al arrancar o si el pie se desliza hacia la puntera al frenar, acabarás con ampollas o uñas moradas. Para evitarlo, utiliza el último ojal extra que traen casi todas las zapatillas de pádel arriba del todo haciendo un 'nudo de corredor' (lazada de bloqueo).",
+        "Al pasar cada cordón por el ojal superior de su propio lado formando una pequeña oreja y cruzarlos después, bloqueas el tobillo atrás sin necesidad de estrangular el empeine."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Si compras zapatillas nuevas, úsalas 30 minutos caminando por casa antes de estrenarlas en un partido de 90 minutos, y lleva siempre un par de calcetines técnicos sin costuras gruesas en los dedos."
+      }
+    },
+    {
+      "id": "importancia-del-calcetin-y-plantillas",
+      "heading": "Calcetines técnicos y plantillas: los grandes olvidados contra las rozaduras",
+      "level": 2,
+      "paragraphs": [
+        "Jugar al pádel con calcetines finos de algodón 100% es garantía de ampollas: el algodón retiene el sudor, se arruga dentro de la zapatilla y multiplica la fricción con la piel. Usa calcetines técnicos deportivos (con refuerzo en talón y metatarso) que evacúan la humedad y mantienen la piel seca."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de confirmar tu talla en tienda online",
+    "paragraphs": [
+      "Antes de pulsar 'comprar', comprueba tres datos: tu medida exacta en centímetros (JP/CM) en la tabla oficial de la marca elegida, el ancho de tu pie frente a la horma del modelo (por ejemplo, K-Swiss o Joma suelen ser algo más amplias delante que Asics o Nike) y que puedas devolverlas sin coste si al probártelas en casa notas presión lateral.",
+      "Cuando te las pruebes en casa, ponte de pie y haz un amago de frenada hacia delante: los dedos no deben tocar jamás la puntera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es verdad que hay que pedir media talla más en zapatillas de pádel?",
+      "answer": "Respecto al calzado de vestir, casi siempre sí (entre media talla y una talla más), porque en pádel necesitas ese margen de 0,5 a 1 cm delante para las frenadas bruscas y la dilatación del pie."
+    },
+    {
+      "question": "¿Qué hago si un pie me mide 27,0 cm y el otro 27,4 cm?",
+      "answer": "Elige siempre la talla basándote en el pie más largo (27,4 cm -> talla 28,0 cm) y ajusta la sujeción del pie ligeramente más corto apretando un poco más la lazada."
+    },
+    {
+      "question": "¿Las zapatillas de pádel ceden mucho con el uso?",
+      "answer": "Los modelos con tejido mesh flexible ceden ligeramente a lo ancho tras 2 o 3 partidos, pero nunca ceden a lo largo. Si te tocan los dedos en la punta desde el primer día, cambia de talla inmediatamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-zapatillas-padel-hombre-mujer",
+    "asics-gel-resolution-9-padel-analisis",
+    "babolat-jet-premura-2-analisis",
+    "mejores-zapatillas-asics-padel",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

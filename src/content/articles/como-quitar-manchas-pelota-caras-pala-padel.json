@@ -1,0 +1,193 @@
+{
+  "id": 308,
+  "slug": "como-quitar-manchas-pelota-caras-pala-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "entrenamiento-lesiones-mantenimiento",
+  "title": "Cómo Quitar las Manchas de Fieltro Amarillo de tu Pala",
+  "metaDescription": "Métodos seguros para quitar las manchas amarillas de pelota de las caras de tu pala de pádel (lisa o rugosa) sin dañar el barniz ni la lija de fábrica.",
+  "primaryKeyword": "como quitar manchas amarillas pelota pala padel",
+  "secondaryKeywords": [
+    "como quitar manchas amarillas pelota pala padel padel",
+    "guia como quitar manchas amarillas pelota pala padel",
+    "bullpadel vertex 04 recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como quitar manchas amarillas pelota pala padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Bullpadel Vertex 04",
+    "Nox ML10 Pro Cup"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "Mantenimiento · 5 minutos cada 4–6 partidos",
+    "idealShapeOrBalance": "Diferenciar acabado liso/brillante vs rugoso arenoso",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Nunca uses disolventes agresivos ni estropajos metálicos; deterioran la resina protectora del carbono",
+    "keyAlert": "En palas con rugosidad de lija, frotar fuerte con esponja abrasiva alisa la cara y anula el efecto de fábrica."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 996,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar las manchas amarillas de fieltro y goma de tu pala de pádel sin dañar la pintura, usa una goma de borrar blanca blanda (o goma para crepé) en seco si el plano es rugoso tipo lija, o un paño de microfibra ligeramente humedecido con agua tibia y unas gotas de jabón neutro si la pala es lisa o 3D brillante. Evita acetona, lejía y estropajos abrasivos.",
+  "comparisonTable": {
+    "caption": "Método de limpieza seguro según el acabado de las caras de tu pala",
+    "headers": [
+      "Acabado de la Cara",
+      "Método Recomendado",
+      "Herramienta Segura",
+      "Qué Prohibir",
+      "Frecuencia"
+    ],
+    "rows": [
+      [
+        "Liso brillante / Mate",
+        "Agua tibia + jabón neutro",
+        "Paño microfibra suave",
+        "Acetona, alcohol puro o estropajo verde",
+        "Cada 4–5 partidos"
+      ],
+      [
+        "Relieve 3D moldeado",
+        "Cepillo cerdas blandas + agua jabonosa",
+        "Cepillo dental suave + microfibra",
+        "Objetos punzantes para rascar",
+        "Cada 4–5 partidos"
+      ],
+      [
+        "Rugoso arenoso / Lija",
+        "Limpieza en seco por fricción suave",
+        "Goma de borrar blanca blanda o borrador crepé",
+        "Borrador mágico húmedo en exceso o cepillo duro",
+        "Solo cuando sature el grano"
+      ],
+      [
+        "Marcas de cristal o pintura",
+        "Toque mínimo de alcohol isopropílico",
+        "Bastoncillo en zona puntual",
+        "Disolvente universal o quitaesmaltes",
+        "Puntual"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bullpadel Vertex 04",
+      "badge": "Rugoso Topspin Duradero",
+      "bestFor": "Jugadores que buscan buena rugosidad de agarre pero fácil de limpiar sin que salte arena",
+      "weightGrams": "365–375 g",
+      "shapeAndBalance": "Diamante · Balance alto",
+      "materialOrTech": "Xtend Carbon 12K · Acabado rugoso Topspin · MultiEva",
+      "priceRange": "220 – 290 € / $",
+      "keySpecs": [
+        "Superficie rugosa Topspin integrada que retiene menos pelusa que la lija gruesa",
+        "Fácil mantenimiento con cepillo suave y paño húmedo",
+        "Carbono 12K de alta resistencia superficial",
+        "Protector ligero superior intercambiable"
+      ],
+      "pros": [
+        "La rugosidad no se desprende al limpiarla con cuidado",
+        "Estética mate/satinada que disimula bien el desgaste semanal",
+        "Excelente rendimiento en víboras y remates con efecto"
+      ],
+      "cons": [
+        "Pala exigente de nivel medio-alto",
+        "Inversión elevada"
+      ],
+      "analysis": "La Bullpadel Vertex 04 incorpora el acabado rugoso Topspin de densidad equilibrada, mucho más sencillo de limpiar que las lacas de arena gruesa tradicionales. Con una goma blanda o un cepillo dental suave y agua jabonosa recupera su aspecto limpio sin perder mordiente.",
+      "queryES": "Bullpadel Vertex 04 pala padel",
+      "queryUS": "Bullpadel Vertex 04 padel racket"
+    },
+    {
+      "name": "Nox ML10 Pro Cup",
+      "badge": "Acabado Clásico Fácil de Limpiar",
+      "bestFor": "Jugadores que prefieren una pala lisa brillante fácil de dejar impecable tras cada partido",
+      "weightGrams": "360–375 g",
+      "shapeAndBalance": "Redonda · Balance medio-bajo",
+      "materialOrTech": "Fibra de vidrio metalizada · Goma HR3 Core · Lacado liso",
+      "priceRange": "125 – 175 € / $",
+      "keySpecs": [
+        "Plano liso lacado que se limpia en 30 segundos con microfibra",
+        "No acumula arena ni restos de fieltro incrustados",
+        "Pintura resistente a roces normales en pista",
+        "Cordón intercambiable Smartstrap lavable"
+      ],
+      "pros": [
+        "Mantenimiento mínimo: siempre parece nueva con un paño húmedo",
+        "Cordón de seguridad extraíble para lavarlo cuando coge olor",
+        "Control y comodidad sobresalientes"
+      ],
+      "cons": [
+        "Sin rugosidad de fábrica para efectos extremos",
+        "En modelos brillantes se notan algo más los roces contra la pared"
+      ],
+      "analysis": "Si detestas ver tu pala llena de círculos amarillos imposibles de sacar entre el grano de lija, el acabado liso clásico de la Nox ML10 Pro Cup es el más agradecido: basta un paño de microfibra ligeramente humedecido tras jugar y la pintura queda limpia sin esfuerzo.",
+      "queryES": "Nox ML10 Pro Cup pala padel",
+      "queryUS": "Nox ML10 Pro Cup padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-mancha-la-pala",
+      "heading": "De qué están hechas esas manchas amarillas y por qué cuesta quitarlas",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que golpeas una pelota nueva, la fricción a alta velocidad transfiere microfibras del fieltro amarillo y restos de caucho del núcleo sobre la laca de tu pala. En palas de acabado liso brillante ese rastro se queda en la superficie, pero en las palas con acabado mate o rugoso arenoso el fieltro se incrusta literalmente en los valles microscópicos de la textura.",
+        "Aunque esas marcas no reducen el rendimiento estructural de la pala, cuando se acumulan demasiado en el centro pueden saturar ligeramente la rugosidad de lija y dar un aspecto envejecido antes de tiempo. Limpiarlas con el método adecuado devuelve la estética y libera el relieve."
+      ],
+      "bullets": [
+        "Las pelotas nuevas con mucho tinte amarillo manchan más en los primeros dos sets.",
+        "El calor veraniego ablanda ligeramente el barniz superficial y fija más el fieltro.",
+        "No mojes nunca la pala bajo el grifo: el agua puede filtrarse por los agujeros hacia la goma."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Una simple goma de borrar escolar blanca (tipo Milan blanda) pasada en seco sobre las marcas amarillas de una pala mate o rugosa levanta el fieltro en segundos sin humedecer el carbono."
+      }
+    },
+    {
+      "id": "paso-a-paso-segun-acabado",
+      "heading": "Paso a paso seguro para limpiar caras lisas, 3D y rugosas de lija",
+      "level": 2,
+      "paragraphs": [
+        "Si tu pala tiene acabado liso (brillante o mate) o relieve 3D moldeado directamente en el carbono, humedece un paño de microfibra en agua tibia con dos gotas de lavavajillas neutro, escúrrelo muy bien para que no gotee y limpia con movimientos circulares suaves. En los surcos del relieve 3D puedes ayudarte de un cepillo de dientes de cerdas suaves. Seca inmediatamente con otro paño limpio.",
+        "Si tu pala tiene rugosidad arenosa tipo lija, evita frotar fuerte con paños húmedos o esponjas tipo borrador mágico: arrancan las partículas de sílice de la pintura y dejan calvas lisas en el punto dulce. En su lugar, pasa una goma de borrar blanda en seco sin presionar en exceso o un cepillo suave en seco."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-la-pintura",
+      "heading": "Productos que debes mantener lejos de tu pala",
+      "level": 2,
+      "paragraphs": [
+        "El error más destructivo es usar quitaesmaltes con acetona, disolventes de pintura o alcohol industrial agresivo para intentar borrar una marca rebelde. Estos químicos atacan la resina epoxi y el barniz protector de la pala, volviendo la zona opaca, pegajosa o quebradiza.",
+        "Tampoco utilices estropajos metálicos, nanas ni el lado verde abrasivo de la esponja de cocina: rayan la serigrafía en una sola pasada y exponen las fibras superficiales a la humedad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona el borrador mágico para limpiar una pala de pádel?",
+      "answer": "Funciona en palas lisas si lo usas muy suave y apenas húmedo, pero funciona como una micro-lija: si lo pasas por una pala mate o con rugosidad arenosa puede pulir el barniz y eliminar la textura de fábrica."
+    },
+    {
+      "question": "¿Puedo usar toallitas húmedas de bebé?",
+      "answer": "Sí, las toallitas sin alcohol son seguras para quitar polvo, arena y manchas superficiales en palas lisas, aunque tienen menos poder de arrastre sobre marcas muy incrustadas que una goma blanda."
+    },
+    {
+      "question": "¿Las manchas de pelota afectan al golpeo o a la potencia?",
+      "answer": "No afectan en absoluto a la potencia ni al punto dulce. Solo en palas de lija muy saturadas de suciedad puede notarse una mínima pérdida de agarre al cortar la bola."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-recuperacion-lesiones-padel",
+    "theraband-flexbar-epicondilitis-padel-analisis",
+    "epicondilitis-codo-tenista-padel-rehabilitacion",
+    "calentamiento-10-minutos-antes-jugar-padel"
+  ]
+}

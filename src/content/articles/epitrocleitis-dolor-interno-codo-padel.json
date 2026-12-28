@@ -1,0 +1,202 @@
+{
+  "id": 108,
+  "slug": "epitrocleitis-dolor-interno-codo-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "entrenamiento-lesiones-mantenimiento",
+  "title": "Epitrocleítis (Cara Interna del Codo) en Jugadores de Pádel",
+  "metaDescription": "Guía técnica verificada sobre epitrocleítis (cara interna del codo) en jugadores de pádel: explicación paso a paso, errores habituales, tabla práctica y equip",
+  "primaryKeyword": "epitrocleitis codo golfista en padel",
+  "secondaryKeywords": [
+    "epitrocleitis codo golfista en padel padel",
+    "guia epitrocleitis codo golfista en padel",
+    "theraband flexbar verde recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver epitrocleitis codo golfista en padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "TheraBand FlexBar Verde",
+    "Floky No Strain Sleeve"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "350–362 g (pala recomendada)",
+    "idealShapeOrBalance": "Redonda / Balance bajo · Goma blanda/media",
+    "recommendedLevel": "Jugadores con sobrecarga interna de codo",
+    "armSafetyTip": "La epitrocleítis afecta a los flexores y pronadores de la muñeca en la cara interna del codo; evita el golpeo excesivo de muñeca en víboras y remates x3.",
+    "keyAlert": "No confundas epitrocleítis (cara interna, lado del meñique) con epicondilitis (cara externa, lado del pulgar): el ejercicio excéntrico de rehabilitación es el opuesto."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La epitrocleítis (o codo de golfista) en pádel es una tendinopatía de los músculos flexores de muñeca y pronadores del antebrazo que se insertan en la cara interna del codo. Suele aparecer por abusar del muñequeo en remates liftados, derechas rápidas o por apretar demasiado un puño fino. Se trata reduciendo la carga aguda, realizando ejercicios excéntricos específicos (Reverse Tyler Twist) y ajustando el grosor del grip.",
+  "comparisonTable": {
+    "caption": "Diferencias clave entre epitrocleítis (interno) y epicondilitis (externo) en pádel",
+    "headers": [
+      "Aspecto Clínico / Técnico",
+      "Epitrocleítis (Codo de Golfista)",
+      "Epicondilitis (Codo de Tenista)",
+      "Acción Recomendada",
+      "Material Útil"
+    ],
+    "rows": [
+      [
+        "Ubicación del dolor",
+        "Cara interna del codo (hacia el cuerpo)",
+        "Cara externa del codo (parte superior)",
+        "Identificar el tendón exacto antes de ejercitar",
+        "Valoración fisioterapéutica"
+      ],
+      [
+        "Golpes que más la provocan",
+        "Remate x3, rulo liftado, derecha muy muñequeada",
+        "Revés cortado, bloqueo de volea de revés",
+        "Limitar remates forzados en fase dolorosa",
+        "Pala ≤ 360 g, balance bajo"
+      ],
+      [
+        "Ejercicio excéntrico clave",
+        "Reverse Tyler Twist (flexión excéntrica)",
+        "Tyler Twist (extensión excéntrica)",
+        "3 series de 15 reps al día con carga progresiva",
+        "TheraBand FlexBar Verde"
+      ],
+      [
+        "Ajuste inmediato en pala",
+        "Aumentar grosor del grip para relajar flexores",
+        "Bajar balance y filtrar vibraciones",
+        "Medir espacio de 1 dedo entre yemas y palma",
+        "Overgrips + Manguito Floky No Strain"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TheraBand FlexBar Verde",
+      "badge": "Herramienta Clínica de Referencia",
+      "bestFor": "Rehabilitación progresiva en casa mediante el protocolo excéntrico Reverse Tyler Twist",
+      "weightGrams": "350 g aprox.",
+      "shapeAndBalance": "Barra de goma estriada · Resistencia media (15 lb)",
+      "materialOrTech": "Goma natural seca de alta durabilidad",
+      "priceRange": "20 – 30 € / $",
+      "keySpecs": [
+        "Resistencia media (color verde) ideal para la mayoría de adultos",
+        "Superficie estriada que permite torsionar sin que resbale",
+        "Protocolo demostrado para tendinopatías de codo",
+        "Ligera y portátil para usar en casa o antes de jugar"
+      ],
+      "pros": [
+        "Permite dosificar la carga excéntrica de forma muy controlada",
+        "Sirve tanto para epitrocleítis como para prevención en ambos brazos",
+        "Precio muy bajo frente a sesiones repetidas sin trabajo activo en casa"
+      ],
+      "cons": [
+        "Si estás en fase muy inflamada aguda puede resultar algo dura al inicio (mejor roja)",
+        "Requiere constancia diaria durante 4–6 semanas"
+      ],
+      "analysis": "La TheraBand FlexBar Verde es el estándar en fisioterapia deportiva para tratar las tendinopatías del codo de forma activa. A diferencia del reposo absoluto —que alivia temporalmente pero debilita el tendón cuando vuelves a la pista—, el trabajo excéntrico controlado estimula la reorganización de las fibras de colágeno. Para la epitrocleítis se utiliza el ejercicio Reverse Tyler Twist, en el que la mano sana realiza el esfuerzo de torsión inicial y el brazo lesionado únicamente frena el retorno lento durante cuatro segundos. Su resistencia media (verde) es la más versátil para jugadores adultos habituales.",
+      "queryES": "TheraBand FlexBar Verde codo",
+      "queryUS": "TheraBand FlexBar Green"
+    },
+    {
+      "name": "Floky No Strain Sleeve",
+      "badge": "Mejor Manguito Biomecánico",
+      "bestFor": "Jugadores que quieren reducir vibraciones en antebrazo y codo durante partidos y entrenamientos",
+      "weightGrams": "45 g aprox.",
+      "shapeAndBalance": "Manguito compresivo de antebrazo/codo",
+      "materialOrTech": "Tejido compresivo + aplicaciones biomecánicas de silicona",
+      "priceRange": "32 – 45 € / $",
+      "keySpecs": [
+        "Compresión graduada que estabiliza los vientres musculares del antebrazo",
+        "Tiras de silicona biomecánica que atenúan microvibraciones de impacto",
+        "No limita la movilidad natural en voleas ni remates",
+        "Transpirable y lavable tras cada partido"
+      ],
+      "pros": [
+        "Sensación de sujeción más limpia y uniforme que una cincha de velcro rígida",
+        "Ayuda a mantener el calor muscular en días fríos",
+        "Muy cómodo bajo sudadera o manga corta"
+      ],
+      "cons": [
+        "Es imprescindible acertar con la talla midiendo el perímetro del antebrazo",
+        "Precio superior a una codera simple de farmacia"
+      ],
+      "analysis": "El manguito Floky No Strain ha ganado enorme popularidad en clubes de pádel por su enfoque biomecánico específico para deportes de pala. En lugar de estrangular un único punto del tendón con una cincha dura que a veces molesta al flexionar, envuelve todo el antebrazo y el codo con compresión progresiva y bandas de silicona orientadas a disipar la vibración que sube desde el puño tras cada golpeo. No cura por sí solo una epitrocleítis avanzada, pero es un complemento excelente para volver a pista con menos fatiga y proteger el brazo en torneos.",
+      "queryES": "Floky No Strain manguito padel",
+      "queryUS": "Floky No Strain arm sleeve"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-biomecanicas-epitrocleitis-padel",
+      "heading": "Por qué aparece la epitrocleítis en jugadores de pádel (y no solo en golfistas)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque popularmente se la conoce como codo de golfista, la epitrocleítis es cada vez más frecuente en pistas de pádel. Afecta al tendón común de los músculos flexores de la muñeca y pronadores del antebrazo, que nacen en el epicóndilo medial (el hueso prominente de la cara interna del codo).",
+        "En pádel se dispara principalmente por tres gestos repetitivos: acelerar la muñeca con fuerza en el remate por tres metros o el rulo liftado, golpear derechas tardías cerrando demasiado la mano y sujetar un puño demasiado fino que obliga a los dedos a apretar en exceso. También influye jugar con bolas húmedas y pesadas o usar palas cabezonas de goma muy rígida."
+      ],
+      "bullets": [
+        "Dolor punzante al palpar el hueso interno del codo o al girar la palma hacia abajo con resistencia.",
+        "Molestia característica al escurrir un trapo, levantar una botella o estrechar la mano.",
+        "Rigidez matutina en la cara interna del codo que mejora al calentar pero empeora al enfriarse."
+      ]
+    },
+    {
+      "id": "diferencia-practica-con-epicondilitis",
+      "heading": "Por qué es clave distinguirla de la epicondilitis antes de rehabilitar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores buscan 'dolor de codo en pádel' y aplican automáticamente los ejercicios de epicondilitis externa. Si tienes epitrocleítis y haces el ejercicio estándar de extensión de muñeca, estarás trabajando el grupo muscular equivocado y el tendón interno seguirá sin estímulo de recuperación.",
+        "La comprobación anatómica es sencilla: con el brazo pegado al cuerpo y la palma mirando hacia adelante, el dolor de la epitrocleítis se localiza en el bulto óseo interno que apunta hacia tus costillas, mientras que la epicondilitis duele en la cara externa que apunta hacia fuera."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Durante las semanas de recuperación, sustituye los remates por tres metros forzados por bandejas controladas al rincón o globos profundos; tu tendón interno te lo agradecerá."
+      }
+    },
+    {
+      "id": "protocolo-reverse-tyler-twist-flexbar",
+      "heading": "Cómo hacer el ejercicio Reverse Tyler Twist paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El protocolo más utilizado para fortalecer los flexores en epitrocleítis es el Reverse Tyler Twist con barra FlexBar. Sujeta la barra verticalmente con la mano del brazo afectado en la parte inferior y la palma mirando hacia ti (flexión de muñeca). Con la mano sana, agarra la parte superior y gira la barra hacia fuera mientras extiendes la muñeca del brazo sano.",
+        "A continuación, lleva ambos brazos hacia adelante en posición horizontal manteniendo la torsión. Por último, relaja muy despacio la muñeca del brazo lesionado (dejando que vuelva de flexión a extensión controlada durante 4 segundos) mientras la mano sana sujeta el extremo contrario. Realiza 3 series de 15 repeticiones una vez al día, tolerando una molestia muy leve (máximo 2–3 sobre 10) pero nunca dolor agudo."
+      ]
+    },
+    {
+      "id": "ajustes-en-pala-grip-y-vuelta-a-pista",
+      "heading": "Ajustes inmediatos en tu pala y empuñadura para no recaer",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve rehabilitar el tendón si vuelves a jugar con el mismo desencadenante mecánico. Revisa primero el grosor del puño: si es demasiado fino, añade un overgrip extra o sustituye el grip original por un grip ergonómico amortiguado para que tus dedos no tengan que cerrar tanto.",
+        "En segundo lugar, evalúa el peso y el balance de tu pala. Pasar temporalmente de una diamante de 375 g a una pala redonda o híbrida de 355–360 g con goma media-blanda y buen filtrado de vibraciones reduce de forma inmediata la carga en la cara interna del codo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo dejar de jugar al pádel por completo si tengo epitrocleítis?",
+      "answer": "En fase aguda con dolor en reposo o al coger objetos cotidianos conviene parar 10–14 días y acudir a fisioterapia. En molestias leves que solo aparecen al final del partido, puedes reducir la frecuencia semanal, evitar remates forzados y combinarlo con trabajo excéntrico diario."
+    },
+    {
+      "question": "¿Sirve el frío o el calor para la epitrocleítis?",
+      "answer": "El hielo local (12–15 minutos envuelto en un paño) ayuda a calmar la irritación justo después de jugar si notas la zona caliente o molesta. Fuera del post-partido inmediato, el tendón responde mejor al movimiento suave y al fortalecimiento progresivo que al reposo pasivo."
+    },
+    {
+      "question": "¿Qué color de TheraBand FlexBar debo elegir para empezar?",
+      "answer": "Si eres mujer, tienes poca fuerza de agarre o estás en una fase bastante dolorosa, empieza por la barra roja (resistencia suave, 10 lb). Para la mayoría de jugadores hombres adultos en fase de recuperación activa, la barra verde (15 lb) es la más adecuada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-recuperacion-lesiones-padel",
+    "theraband-flexbar-epicondilitis-padel-analisis",
+    "epicondilitis-codo-tenista-padel-rehabilitacion",
+    "calentamiento-10-minutos-antes-jugar-padel"
+  ]
+}

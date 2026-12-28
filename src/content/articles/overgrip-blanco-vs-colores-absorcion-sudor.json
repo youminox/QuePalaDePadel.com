@@ -1,0 +1,203 @@
+{
+  "id": 210,
+  "slug": "overgrip-blanco-vs-colores-absorcion-sudor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-protectores-accesorios",
+  "title": "Por Qué el Overgrip Blanco Agarra Mejor que los de Colores",
+  "metaDescription": "Guía técnica verificada sobre por qué el overgrip blanco agarra mejor que los de colores en pádel: microporos del poliuretano, pigmentos y cuál elegir según tu sudor.",
+  "primaryKeyword": "por que los profesionales usan overgrip blanco padel",
+  "secondaryKeywords": [
+    "por que los profesionales usan overgrip blanco padel padel",
+    "guia por que los profesionales usan overgrip blanco padel",
+    "wilson pro overgrip recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver por que los profesionales usan overgrip blanco padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Wilson Pro Overgrip",
+    "Head Prime Tour"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "5,0–5,5 g por overgrip",
+    "idealShapeOrBalance": "Color blanco (sin tinte) · Máxima porosidad",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Un overgrip que resbala obliga a apretar la mano con más fuerza en el impacto, aumentando la tensión en el epicóndilo y el antebrazo.",
+    "keyAlert": "No es un mito estético: los tintes oscuros y flúor sellan parcialmente los microporos del poliuretano, reduciendo la absorción de sudor."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1101,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El overgrip blanco agarra mejor porque la capa superior de poliuretano no recibe tintes ni pigmentos químicos que taponen sus microporos. Al mantener el poro abierto, absorbe el sudor de la palma con mucha más rapidez y conserva una fricción constante, razón por la cual casi el 90% de los jugadores profesionales de pádel utilizan overgrip blanco.",
+  "comparisonTable": {
+    "caption": "Comportamiento real del overgrip según su pigmentación en pista",
+    "headers": [
+      "Color del Overgrip",
+      "Estado del Poro",
+      "Absorción de Sudor",
+      "Tacto Inicial vs Minuto 45",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Blanco (sin tinte)",
+        "Abierto y poroso",
+        "Máxima",
+        "Suave y seco-adherente constante",
+        "Competición, verano y manos sudorosas"
+      ],
+      [
+        "Tonos pastel / claros",
+        "Ligeramente sellado",
+        "Media-alta",
+        "Similar al blanco, algo más liso",
+        "Todo el año con sudoración moderada"
+      ],
+      [
+        "Negro / Azul oscuro / Rojo",
+        "Muy sellado por pigmento",
+        "Media-baja",
+        "Más pegajoso al inicio, resbaladizo con sudor",
+        "Climas fríos o jugadores con manos muy secas"
+      ],
+      [
+        "Flúor (amarillo, verde, rosa)",
+        "Sellado por tinte intenso",
+        "Baja con humedad",
+        "Tacto plástico; puede desteñir en palma",
+        "Uso ocasional o estético en invierno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wilson Pro Overgrip",
+      "badge": "Favorito del Circuito (Blanco)",
+      "bestFor": "Jugadores que buscan el estándar profesional en tacto fino, directo y máxima absorción en blanco",
+      "weightGrams": "5,0 g (aprox.)",
+      "shapeAndBalance": "0,55–0,60 mm · Acabado liso poroso",
+      "materialOrTech": "Poliuretano de poro abierto sin tinte + fieltro elástico",
+      "priceRange": "7 – 10 € (pack 3) · 45 – 65 € (caja 60)",
+      "keySpecs": [
+        "El overgrip blanco más utilizado en circuitos profesionales",
+        "Elasticidad uniforme para enrollar sin arrugas",
+        "Absorción progresiva sin sensación pastosa",
+        "Disponible en versión Perforated para sudoración extrema"
+      ],
+      "pros": [
+        "Agarre constante desde el calentamiento hasta el tercer set",
+        "Permite sentir con claridad las aristas del mango",
+        "No destiñe ni mancha la mano"
+      ],
+      "cons": [
+        "Se ensucia visualmente en pocos partidos (aunque siga agarrando)",
+        "Precio algo superior en blísteres pequeños"
+      ],
+      "analysis": "El Wilson Pro Overgrip en color blanco es el ejemplo perfecto de por qué la ausencia de pigmentos marca la diferencia. Su superficie de poliuretano mantiene los microporos abiertos, absorbiendo la humedad de la palma sin volverse jabonoso en los momentos de máxima tensión del partido.",
+      "queryES": "Wilson Pro Overgrip blanco",
+      "queryUS": "Wilson Pro Overgrip white"
+    },
+    {
+      "name": "Head Prime Tour",
+      "badge": "Mejor Calidad-Precio (Blanco)",
+      "bestFor": "Jugadores frecuentes que buscan tacto algo más mullido y gran ahorro en cubos de 30 unidades",
+      "weightGrams": "5,2 g (aprox.)",
+      "shapeAndBalance": "0,60 mm · Confort y absorción equilibrada",
+      "materialOrTech": "Poliuretano microporoso + base no tejida absorbente",
+      "priceRange": "6 – 9 € (pack 3) · 25 – 42 € (cubo 30)",
+      "keySpecs": [
+        "0,60 mm de grosor con ligero acolchado extra",
+        "Excelente equilibrio entre agarre inicial tacky y absorción seca",
+        "Longitud generosa para puños largos",
+        "Muy competitivo por unidad en cubos de 30/60"
+      ],
+      "pros": [
+        "Apenas resbala cuando aparece el sudor en verano",
+        "Más cómodo y suave en la palma que overgrips ultrafinos",
+        "Gran durabilidad por partido"
+      ],
+      "cons": [
+        "Un milímetro más grueso si prefieres sentir el puño muy fino",
+        "En colores oscuros pierde parte de su absorción frente al blanco"
+      ],
+      "analysis": "El Head Prime Tour blanco ofrece un rendimiento muy cercano al Wilson Pro Overgrip con un punto extra de acolchado y un coste por unidad menor si compras el cubo de 30. En color blanco conserva una capacidad de absorción sobresaliente durante todo el encuentro.",
+      "queryES": "Head Prime Tour Overgrip blanco",
+      "queryUS": "Head Prime Tour Overgrip white"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-del-poliuretano-y-los-microporos",
+      "heading": "La explicación técnica: qué hacen los tintes en el poliuretano del overgrip",
+      "level": 2,
+      "paragraphs": [
+        "No es superstición ni manía estética de los jugadores del circuito: la diferencia entre un overgrip blanco y uno negro o flúor es puramente química. La cinta de un overgrip está formada por una base textil de fieltro recubierta por una fina película de poliuretano microperforado, cuya función es dejar pasar el sudor hacia el interior para mantener seca la superficie de contacto.",
+        "Para fabricar overgrips negros, rojos o verde neón, los fabricantes deben añadir pigmentos y fijadores de color sobre esa capa de poliuretano. Esos tintes rellenan y sellan parcialmente los microporos microscópicos, creando una película más lisa y plástica. Cuando tienes la mano seca pueden parecer incluso más pegajosos al tacto, pero en cuanto empiezas a sudar el líquido no penetra y se forma una capa resbaladiza entre tu palma y el mango."
+      ],
+      "bullets": [
+        "Overgrip blanco: poliuretano virgen, máxima transpiración y fricción estable.",
+        "Overgrip negro/oscuro: tinte denso, sensación más jabonosa en verano.",
+        "Overgrip flúor: colorantes intensos que a menudo destiñen con el sudor."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Si te gusta llevar un toque de color en la pala, reserva los colores para la cinta de remate superior o el protector del marco, pero mantén el overgrip en blanco para jugar con seguridad."
+      }
+    },
+    {
+      "id": "cuando-si-puede-servir-un-overgrip-de-color",
+      "heading": "¿Cuándo puede funcionar bien un overgrip de color?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el blanco es superior en absorción, existen situaciones donde un overgrip de color cumple sin problemas. Si tienes las manos muy secas de forma natural, juegas en invierno al aire libre con temperaturas bajas y apenas sudas en la palma, el tacto ligeramente más pegajoso (tacky) que dejan algunos tintes oscuros al principio puede incluso darte sensación de agarre extra.",
+        "Asimismo, hay jugadores que utilizan un overgrip de color como capa base debajo del overgrip blanco exterior para engordar el puño sin gastar el blanco de mejor calidad."
+      ]
+    },
+    {
+      "id": "que-hacer-si-el-blanco-se-ensucia-rapido",
+      "heading": "El inconveniente estético del blanco (y por qué es una ventaja oculta)",
+      "level": 2,
+      "paragraphs": [
+        "La única pega que ponen muchos aficionados al overgrip blanco es que a los dos partidos ya se ve grisáceo o amarillento por el roce de las pelotas y el polvo de la pista. Sin embargo, los entrenadores lo ven como un indicador sanitario perfecto: en un overgrip negro la suciedad y la sal acumulada no se ven, y mucha gente juega semanas enteras con una cinta cristalizada que ya no agarra nada.",
+        "Que el blanco se ensucie te recuerda visualmente que toca cambiarlo cada 3 o 4 partidos, evitando que la pala te gire en la mano y protegiendo tu codo de apretar en exceso."
+      ]
+    },
+    {
+      "id": "alternativas-para-sudoracion-extrema",
+      "heading": "Si sudas muchísimo: overgrip blanco liso vs perforado vs seco (Tourna)",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en zonas muy húmedas o sufres sudoración palmar intensa, incluso el mejor overgrip blanco liso puede saturarse en el segundo set. En ese caso tienes dos soluciones eficaces: optar por versiones perforadas blancas (como Wilson Pro Perforated) que aceleran la evaporación, o probar overgrips de tacto seco tipo tela azul (Tourna Grip), que absorben el agua al instante aunque duren menos partidos.",
+        "Combinar el overgrip blanco con una muñequera larga de algodón para frenar el sudor que baja del brazo y usar magnesio líquido o toalla en los cambios de lado resuelve el problema en el 95% de los casos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué todos los jugadores profesionales usan overgrip blanco?",
+      "answer": "Porque al no llevar pigmentos químicos que tapen los poros del poliuretano, el overgrip blanco absorbe mejor el sudor, ofrece un tacto más constante y evita que la pala resbale en golpes de alta velocidad."
+    },
+    {
+      "question": "¿El overgrip amarillo flúor agarra igual que el blanco?",
+      "answer": "No. Los colores flúor requieren tintes muy saturados que cierran la porosidad del material y suelen volverse más resbaladizos en cuanto aparece humedad en la mano."
+    },
+    {
+      "question": "¿Cada cuántos partidos hay que cambiar el overgrip blanco?",
+      "answer": "En verano o con sudoración alta conviene cambiarlo cada 2 o 3 partidos; en invierno o climas secos puede aguantar entre 4 y 6 partidos manteniendo buen agarre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-padel-sudor-adherencia",
+    "mejores-protectores-antivibradores-pala-padel",
+    "hesacore-tour-grip-bullpadel-analisis",
+    "hesacore-vs-shockout-dual-pro-grip",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

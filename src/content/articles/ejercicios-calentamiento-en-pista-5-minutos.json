@@ -1,0 +1,201 @@
+{
+  "id": 275,
+  "slug": "ejercicios-calentamiento-en-pista-5-minutos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-tactica-reglamento",
+  "title": "Cómo Aprovechar los 5 Minutos de Peloteo Antes del Partido",
+  "metaDescription": "Guía técnica verificada sobre cómo aprovechar los 5 minutos de peloteo antes del partido: explicación paso a paso, errores habituales, tabla práctica y equipa",
+  "primaryKeyword": "como pelotear calentamiento pista padel 5 minutos",
+  "secondaryKeywords": [
+    "como pelotear calentamiento pista padel 5 minutos padel",
+    "guia como pelotear calentamiento pista padel 5 minutos",
+    "head padel pro recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como pelotear calentamiento pista padel 5 minutos con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Head Padel Pro",
+    "Bullpadel Ionic Control"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "5 minutos exactos (reglamento FIP)",
+    "idealShapeOrBalance": "Progresión: Fondo -> Red -> Bandeja/Globo",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Nunca empieces el peloteo pegando remates planos en frío; dedica los dos primeros minutos a golpes suaves por debajo de la cintura.",
+    "keyAlert": "Observa durante esos 5 minutos cómo bota la pelota en el cristal y qué lado débil tiene el rival de tu cruzado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1131,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aprovechar los 5 minutos de peloteo antes de un partido de pádel, divide el tiempo en tres bloques progresivos: 2 minutos de derechas y reveses suaves en paralelo incluyendo rebotes en el cristal, 2 minutos de voleas y bandejas alternando quien sube a la red, y 1 minuto final de saques reales en ambos lados. Así activas reflejos, lees la velocidad de la pista y detectas hábitos de tu rival.",
+  "comparisonTable": {
+    "caption": "Distribución óptima de los 5 minutos reglamentarios de peloteo en pista",
+    "headers": [
+      "Minuto",
+      "Fase del Peloteo",
+      "Golpes Clave",
+      "Objetivo Físico",
+      "Objetivo Táctico"
+    ],
+    "rows": [
+      [
+        "0:00 – 2:00",
+        "Fondo de pista (en paralelo)",
+        "Derecha, revés y salidas de pared",
+        "Soltar muñeca, codo y piernas",
+        "Medir bote de pista y cristal"
+      ],
+      [
+        "2:00 – 3:30",
+        "Volea vs Fondo",
+        "Volea controlada, globo y bandeja",
+        "Activar split step y hombro arriba",
+        "Calibrar altura de red y reflejos"
+      ],
+      [
+        "3:30 – 4:15",
+        "Intercambio inverso",
+        "El otro jugador sube a volear/bandeja",
+        "Activación simétrica de la pareja",
+        "Evaluar el globo y la defensa rival"
+      ],
+      [
+        "4:15 – 5:00",
+        "Saques de prueba",
+        "2–3 saques por lado (al vidrio y T)",
+        "Coordinar lanzamiento y primer paso",
+        "Fijar sensaciones antes del primer punto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Padel Pro",
+      "badge": "Pelota Estándar de Competición",
+      "bestFor": "Jugadores que buscan una pelota viva, rápida y precisa para acostumbrarse al ritmo real de liga y torneo",
+      "weightGrams": "57–58 g (por bola)",
+      "shapeAndBalance": "Bote de 3 pelotas · Presión alta",
+      "materialOrTech": "Núcleo presurizado · Fieltro de alta densidad",
+      "priceRange": "5,50 – 7,50 € / $ (bote)",
+      "keySpecs": [
+        "Pelota oficial de numerosos circuitos y federaciones",
+        "Salida rápida y bote vivo en pistas rápidas y medias",
+        "Fieltro consistente que responde bien al efecto cortado",
+        "Ideal para evaluar condiciones de temperatura en el peloteo"
+      ],
+      "pros": [
+        "Excelente control y sensación limpia desde el primer golpe",
+        "Permite jugar rápido si la pista es lenta",
+        "Muy fácil de encontrar en packs de 3 o cajones"
+      ],
+      "cons": [
+        "Pierde presión algo más rápido que la versión Pro S o Bullpadel Premium tras varios partidos",
+        "Puede resultar muy rápida en verano al mediodía"
+      ],
+      "analysis": "Saber cómo responde la pelota nueva en esos 5 minutos iniciales es clave. Con unas Head Padel Pro recién abiertas notarás un bote vivo que sale rápido del cristal; aprovechar el primer minuto para probar dos salidas de pared suaves te evita regalar los dos primeros juegos por falta de tacto.",
+      "queryES": "Head Padel Pro bote pelotas",
+      "queryUS": "Head Padel Pro balls"
+    },
+    {
+      "name": "Bullpadel Ionic Control",
+      "badge": "Pala Noble para Entrar en Calor",
+      "bestFor": "Jugadores intermedios que buscan una pala equilibrada, fácil de mover y precisa desde el primer peloteo",
+      "weightGrams": "365–375 g",
+      "shapeAndBalance": "Redonda · Balance bajo",
+      "materialOrTech": "Glaphite (carbono + vidrio) · MultiEva · XForce",
+      "priceRange": "115 – 155 € / $",
+      "keySpecs": [
+        "Plano de Glaphite que combina suavidad y buena respuesta",
+        "Núcleo MultiEva adaptable a bolas lentas y rápidas",
+        "Molde redondo con punto dulce generoso",
+        "Relieve 3D Grain en forma poligonal"
+      ],
+      "pros": [
+        "Requiere poquísimo tiempo de adaptación en los primeros peloteos",
+        "Muy manejable para defender bolas bajas en frío",
+        "Gran relación calidad-precio dentro de la gama intermedia"
+      ],
+      "cons": [
+        "Menos pegada en remates definitivos que la serie Vertex",
+        "Acabado algo sobrio"
+      ],
+      "analysis": "Una pala equilibrada como la Bullpadel Ionic Control ayuda a entrar en partido sin errores tontos en los primeros juegos. Su tacto Glaphite con MultiEva te da confianza en los globos y voleas del calentamiento.",
+      "queryES": "Bullpadel Ionic Control pala padel",
+      "queryUS": "Bullpadel Ionic Control padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-error-de-pelotear-sin-plan-y-en-frio",
+      "heading": "Por qué casi todos desperdician el calentamiento en pista",
+      "level": 2,
+      "paragraphs": [
+        "La escena se repite en cualquier club: los cuatro jugadores entran a pista tras haber hecho apenas dos giros de hombros fuera, se ponen en paralelo y empiezan a tirarse pelotazos planos para ver quién falla antes, o peor aún, piden dos globos y sueltan un remate por tres a los 90 segundos con el hombro completamente frío.",
+        "Ese enfoque no solo aumenta el riesgo de tirón en el manguito rotador o en el gemelo, sino que desperdicia una información táctica valiosísima. El peloteo de 5 minutos es cortesía para entrar en calor juntos, pero también tu laboratorio para medir la pista, la luz, la humedad del vidrio y el estilo del rival."
+      ]
+    },
+    {
+      "id": "rutina-minuto-a-minuto-de-los-5-minutos",
+      "heading": "Guía minuto a minuto para entrar al 100 % al primer juego",
+      "level": 2,
+      "paragraphs": [
+        "Durante los dos primeros minutos quédate en el fondo intercambiando bolas suaves en paralelo con el rival de tu lado. Deja pasar deliberadamente dos o tres pelotas al cristal de fondo y al lateral para comprobar cuánto resbala o frena el vidrio ese día (en pistas exteriores con humedad, el cristal escupe mucho más rápido hacia abajo).",
+        "Entre el minuto 2 y el 4, pacta turnos para subir a la red: primero sube una pareja a volear suave al cuerpo y ejecutar 3 o 4 bandejas controladas mientras el fondo tira globos cómodos; luego se intercambian los papeles. Reserva los últimos 45 segundos para tirar dos saques desde cada lado —uno al cristal lateral y otro a la T— y que tu compañero reste un par de bolas para calibrar la vista."
+      ],
+      "bullets": [
+        "No busques ganadores ni dejadas imposibles durante el peloteo.",
+        "Haz pequeños saltos de split step cada vez que tu rival golpea, aunque la bola vaya suave.",
+        "Si hay sol o focos molestos en un lado, prueba un par de globos altos para localizar dónde deslumbra."
+      ]
+    },
+    {
+      "id": "lectura-tactica-del-rival-durante-el-peloteo",
+      "heading": "Qué observar de tus rivales sin ser indiscreto",
+      "level": 2,
+      "paragraphs": [
+        "Mientras calientas con tu paralelo, fíjate en tres detalles técnicos: qué empuñadura usa (si pasa a empuñadura de derecha muy cerrada en el fondo, sufrirá con bolas cortadas bajas), cómo se gira ante el cristal (si espera la bola de frente suele fallar salidas de pared) y qué altura toma su bandeja.",
+        "Esa lectura silenciosa te permitirá empezar el primer juego con un plan claro: por ejemplo, cargar globos altos sobre el jugador que arma lento por arriba o tirar chiquitas al que defiende rígido de piernas."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Antes de entrar a la pista, dedica 3 minutos fuera con goma elástica o movilidad de hombros y caderas; así usarás los 5 minutos de pista para afinar tacto y visión, no para empezar a entrar en calor desde cero."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Pequeños accesorios para llegar listo al peloteo de 5 minutos",
+    "paragraphs": [
+      "Llevar en el paletero una banda elástica ligera de resistencia media te permite activar los rotadores del hombro y la musculatura escapular en dos minutos mientras esperas pista libre.",
+      "También es fundamental comprobar la presión de las pelotas antes de empezar el calentamiento. Si el partido es amistoso y vais a jugar con bolas usadas, usar un presurizador asegura que esos 5 minutos iniciales sirvan para coger ritmo real y no para adaptarse a bolas muertas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura oficialmente el calentamiento en un partido de pádel?",
+      "answer": "Según el reglamento de la Federación Internacional de Pádel (FIP), el peloteo de cortesía antes de iniciar el partido tiene una duración máxima de 5 minutos, incluyendo los saques de prueba."
+    },
+    {
+      "question": "¿Es obligatorio hacer saques de prueba antes de empezar?",
+      "answer": "Sí, están incluidos dentro de los 5 minutos reglamentarios. Es muy recomendable tirar al menos dos saques desde cada cuadro para medir el bote y la distancia de la línea."
+    },
+    {
+      "question": "¿Qué hago si el rival empieza a tirar pelotazos muy fuertes en el calentamiento?",
+      "answer": "No entres en su juego en frío. Simplemente bloquea suave devolviendo la bola alta y centrada para proteger tu codo y marcar un ritmo de calentamiento controlado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-entrenamiento-pista-padel",
+    "ropa-tecnica-padel-transpirable-bolsillo-pelotas",
+    "reglamento-oficial-padel-fip-resumen",
+    "empunadura-continental-padel-como-agarrar",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

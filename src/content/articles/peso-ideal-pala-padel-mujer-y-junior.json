@@ -1,0 +1,203 @@
+{
+  "id": 230,
+  "slug": "peso-ideal-pala-padel-mujer-y-junior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "palas-control-punto-dulce",
+  "title": "Peso Ideal de Pala de Pádel para Mujer y Jugadores Junior",
+  "metaDescription": "Guía técnica verificada sobre peso ideal de pala de pádel para mujer y jugadores junior: explicación paso a paso, errores habituales, tabla práctica y equipam",
+  "primaryKeyword": "peso ideal pala de padel para mujer y ninos",
+  "secondaryKeywords": [
+    "peso ideal pala de padel para mujer y ninos padel",
+    "guia peso ideal pala de padel para mujer y ninos",
+    "head zephyr ul recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver peso ideal pala de padel para mujer y ninos con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Head Zephyr UL",
+    "Adidas Cross It Light"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "340–360 g (Mujer) · 290–335 g (Junior)",
+    "idealShapeOrBalance": "Redonda o Lágrima · Balance medio-bajo",
+    "recommendedLevel": "Iniciación a Avanzado",
+    "armSafetyTip": "Elegir una pala de más de 365 g sin fuerza suficiente de antebrazo es la causa número uno de epicondilitis y tendinitis de muñeca en mujeres y juniors.",
+    "keyAlert": "Ten en cuenta siempre el peso real con accesorios: un overgrip y un protector añaden entre 12 y 16 gramos al peso que marca la etiqueta."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1144,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El peso ideal de una pala de pádel para mujer se sitúa entre 340 y 360 gramos (según complexión y nivel), mientras que para jugadores junior oscila entre 280 y 310 gramos en menores de 9 años y entre 315 y 340 gramos de 10 a 13 años. Recuerda que overgrip y protector suman unos 14 gramos reales al peso de fábrica.",
+  "comparisonTable": {
+    "caption": "Tabla orientativa de peso ideal de pala según perfil, edad y nivel",
+    "headers": [
+      "Perfil de Jugador/a",
+      "Peso en Fábrica",
+      "Peso Real en Pista",
+      "Forma Recomendada",
+      "Clave Biomecánica"
+    ],
+    "rows": [
+      [
+        "Niños/as 6–9 años (Benjamín)",
+        "280–310 g",
+        "290–320 g",
+        "Redonda · Perfil 33–36 mm",
+        "Puño fino adaptado a mano pequeña"
+      ],
+      [
+        "Junior 10–13 años (Alevín/Infantil)",
+        "315–340 g",
+        "325–352 g",
+        "Redonda · Balance bajo",
+        "Evitar sobrecarga en cartílago de crecimiento"
+      ],
+      [
+        "Mujer iniciación / complexión ligera",
+        "340–352 g",
+        "354–366 g",
+        "Redonda · Balance bajo",
+        "Máxima agilidad en volea y defensa"
+      ],
+      [
+        "Mujer intermedia-avanzada / fuerte",
+        "350–362 g",
+        "364–376 g",
+        "Lágrima o Redonda · Medio",
+        "Estabilidad al bloquear bolas rápidas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Zephyr UL",
+      "badge": "Ultraligera Confort",
+      "bestFor": "Mujeres de iniciación-intermedio y jugadores junior en transición a pala de adulto que priorizan ligereza y cero vibraciones.",
+      "weightGrams": "340 g (±10 g)",
+      "shapeAndBalance": "Redonda · Balance medio-bajo (268 mm)",
+      "materialOrTech": "Grafeno 360+ · Comfort Foam",
+      "priceRange": "95 – 135 € / $",
+      "keySpecs": [
+        "Uno de los pesos de serie más ligeros en tamaño adulto (340 g)",
+        "Núcleo Comfort Foam muy blando que absorbe vibraciones",
+        "Formato redondo con punto dulce amplio",
+        "Protector integrado en el marco para no añadir peso extra"
+      ],
+      "pros": [
+        "Se mueve sin esfuerzo en duelos rápidos de volea",
+        "Muy amable con muñecas finas y codos sensibles",
+        "Salida de bola fácil desde el fondo de la pista"
+      ],
+      "cons": [
+        "Poca masa para remates planos potentes",
+        "Si juegas contra rivales de pegada muy dura puede vibrar algo más"
+      ],
+      "analysis": "La Head Zephyr UL (Ultra Light) es un clásico infalible cuando buscas una pala de dimensiones adultas con un peso contenido de 340 gramos. Su goma Comfort Foam facilita pasar bolas altas desde el fondo sin exigir fuerza de antebrazo, evitando sobrecargas en mujeres que empiezan o chicos de 12-14 años que dejan la pala junior.",
+      "queryES": "Head Zephyr UL pala padel",
+      "queryUS": "Head Zephyr UL padel racket"
+    },
+    {
+      "name": "Adidas Cross It Light",
+      "badge": "Gama Alta Ligera",
+      "bestFor": "Jugadoras avanzadas de competición (como Martita Ortega) que buscan ligereza extrema con tacto firme de carbono 24K.",
+      "weightGrams": "345–360 g",
+      "shapeAndBalance": "Redonda · Balance medio",
+      "materialOrTech": "Carbono Aluminizado 24K · Eva Soft Energy",
+      "priceRange": "200 – 280 € / $",
+      "keySpecs": [
+        "Peso ligero optimizado para alta velocidad de swing",
+        "Tecnología Dynamic Air Flow en el corazón para reducir resistencia al aire",
+        "Puño ligeramente más largo (Extra Power Grip) para facilitar revés a dos manos",
+        "Rugosidad Spin Blade Mold en relieve"
+      ],
+      "pros": [
+        "Combina ligereza real con prestaciones profesionales",
+        "Excelente manejabilidad en red y bandeja rápida",
+        "Ideal si golpeas el revés a dos manos"
+      ],
+      "cons": [
+        "Precio elevado de gama alta",
+        "Tacto más firme que exige mejor técnica que una pala blanda"
+      ],
+      "analysis": "Para jugadoras de nivel intermedio-alto o competición que no quieren una pala pesada pero rechazan los tactos demasiado blandos, la Adidas Cross It Light demuestra que una pala ligera de 350 gramos puede ofrecer precisión quirúrgica, aerodinámica superior y estabilidad en ritmos altos de partido.",
+      "queryES": "Adidas Cross It Light pala padel",
+      "queryUS": "Adidas Cross It Light padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-peso-importa-mas-que-la-forma",
+      "heading": "Por qué el peso y el balance importan más que el diseño o la forma",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy común al comprar pala para mujer o para un jugador junior es fijarse únicamente en si es redonda o diamante sin mirar la báscula. Una pala redonda de 375 gramos con balance alto puede resultar mucho más pesada e incómoda de mover que una lágrima de 348 gramos bien equilibrada hacia el puño.",
+        "Cuando la pala supera la capacidad de fuerza de tu antebrazo, empiezas a llegar décimas de segundo tarde a la volea, compensas girando la muñeca en el último instante y sobrecargas los tendones del codo y el hombro."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Haz la prueba de la botella: si al sujetar la pala con el brazo extendido delante de ti notas que la punta cae rápido hacia el suelo, esa pala tiene demasiado peso o balance alto para tu brazo."
+      }
+    },
+    {
+      "id": "peso-ideal-para-mujer-segun-nivel",
+      "heading": "Peso ideal para mujer según complexión y nivel de juego",
+      "level": 2,
+      "paragraphs": [
+        "Para mujeres que se inician, juegan de forma recreativa o tienen complexión ligera, la horquilla ideal en fábrica está entre 340 y 352 gramos. Este rango permite mover la pala con soltura en defensa y proteger el epicóndilo mientras se adquiere la técnica correcta.",
+        "En jugadoras intermedias-avanzadas o con buena musculatura de tren superior, subir a 350-362 gramos aporta una ventaja clara: cuando un rival pega fuerte, la pala tiene suficiente masa para bloquear la bola sin rebotar hacia atrás ni vibrar en la mano."
+      ],
+      "bullets": [
+        "Menos de 340 g en adulto: solo recomendable en lesiones de codo o juniors.",
+        "345–355 g: el punto óptimo para la gran mayoría de jugadoras de club.",
+        "Más de 365 g: reservado a jugadoras muy físicas o ex tenistas acostumbradas."
+      ]
+    },
+    {
+      "id": "como-elegir-pala-para-ninos-y-juniors",
+      "heading": "Cómo elegir el peso para niños y juniors sin dañar su crecimiento",
+      "level": 2,
+      "paragraphs": [
+        "En categorías menores (benjamín y alevín), nunca se debe comprar una pala de adulto 'para que le dure más'. Una pala de 365 gramos para un niño de 9 años equivale proporcionalmente a que un adulto jugara con una pala de más de medio kilo, alterando su técnica de golpeo y castigando los cartílagos del hombro y el codo.",
+        "Entre los 6 y 9 años busca palas junior específicas de 280 a 310 gramos con perfil más fino (33-36 mm) y puño estrecho adaptado a su mano. A partir de los 10-13 años puedes pasar a modelos intermedios de 315 a 340 gramos, y desde los 14 años evaluar palas de adulto ligeras (345-355 g) según su estatura."
+      ]
+    },
+    {
+      "id": "el-peso-oculto-de-overgrips-y-protectores",
+      "heading": "La trampa de los 15 gramos ocultos: overgrip y protector",
+      "level": 2,
+      "paragraphs": [
+        "El peso que aparece en la etiqueta de la tienda es el peso en seco de la pala sin accesorios. En cuanto sales de la tienda y colocas un protector adhesivo de marco (entre 7 y 10 gramos) y un overgrip estándar (unos 5 o 6 gramos), has sumado de golpe entre 12 y 16 gramos reales, y parte de ellos en la punta de la pala.",
+        "Si buscas una pala ligera de 350 gramos, asegúrate de no añadir dos overgrips pesados ni un protector grueso de TPU si no es necesario; opta por un protector fino transparente (4-5 g) o sin protector si tu pala ya lleva refuerzo integrado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una pala de mujer puede usarla un hombre?",
+      "answer": "Por supuesto. Las palas etiquetadas como 'Woman' o 'Light' son simplemente versiones más ligeras (345-358 g) y con gomas algo más elásticas de los modelos estándar, ideales también para hombres con molestias de codo o que prefieren máxima agilidad."
+    },
+    {
+      "question": "¿A qué edad puede pasar un niño a una pala de adulto?",
+      "answer": "Habitualmente entre los 12 y los 14 años, dependiendo de su altura y fuerza física, empezando siempre por modelos de adulto ligeros de entre 340 y 350 gramos y balance bajo."
+    },
+    {
+      "question": "¿Es mejor una pala de 340 g o de 355 g si tengo epicondilitis?",
+      "answer": "Una de 340-348 g con balance bajo y goma blanda o media-blanda suele reducir mucho la fatiga del antebrazo, siempre que mantenga suficiente estabilidad para no vibrar cuando bloqueas bolas rápidas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-palas-padel-control",
+    "mejores-palas-padel-epicondilitis-codo",
+    "nox-ml10-pro-cup-analisis",
+    "mejores-palas-padel-mujer",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

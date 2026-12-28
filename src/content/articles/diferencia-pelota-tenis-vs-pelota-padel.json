@@ -1,0 +1,203 @@
+{
+  "id": 97,
+  "slug": "diferencia-pelota-tenis-vs-pelota-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-presurizadores-paleteros",
+  "title": "Diferencia Entre Pelota de Tenis y Pelota de Pádel (Presión FIP)",
+  "metaDescription": "Guía técnica verificada sobre diferencia entre pelota de tenis y pelota de pádel (presión fip): explicación paso a paso, errores habituales, tabla práctica y ",
+  "primaryKeyword": "diferencia entre pelota de tenis y pelota de padel",
+  "secondaryKeywords": [
+    "diferencia entre pelota de tenis y pelota de padel padel",
+    "guia diferencia entre pelota de tenis y pelota de padel",
+    "head padel pro recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver diferencia entre pelota de tenis y pelota de padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Head Padel Pro",
+    "Bullpadel Next Pro"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "56,0–59,4 g (FIP oficial)",
+    "idealShapeOrBalance": "Diámetro 6,35–6,77 cm · Presión 10–11 PSI",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Jugar con pelotas de tenis más duras o bolas de pádel pinchadas aumenta el impacto seco en muñeca y codo en cada remate.",
+    "keyAlert": "Una pelota de tenis tiene mayor presión interna (12–14 PSI) y bota más: en una pista de pádel de 20x10 metros acelera demasiado el juego."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1422,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque a simple vista parecen idénticas, la pelota de pádel homologada por la FIP tiene menor presión interna (aproximadamente 10–11 PSI frente a los 12–14 PSI de una pelota de tenis), un diámetro ligeramente superior o equivalente y un rebote más contenido (135–145 cm al caer desde 2,54 metros). Esto ralentiza ligeramente el juego para adaptarlo a una pista cerrada de 20x10 metros con paredes.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica oficial: Pelota de Pádel (FIP) vs Pelota de Tenis (ITF)",
+    "headers": [
+      "Parámetro Técnico",
+      "Pelota de Pádel (FIP)",
+      "Pelota de Tenis (ITF)",
+      "Impacto en Pista",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Presión interna aproximada",
+        "10 – 11 PSI (0,70–0,76 bar)",
+        "12 – 14 PSI (0,83–0,96 bar)",
+        "La bola de tenis sale más rápida y dura de la pala",
+        "Usar siempre bolas específicas FIP en pádel"
+      ],
+      [
+        "Altura de bote (desde 2,54 m)",
+        "135 – 145 cm",
+        "135 – 147 cm (en superficie dura)",
+        "Menor bote tras cristal en la bola de pádel",
+        "En altitud (> 1.000 m) cuidar aún más no usar tenis"
+      ],
+      [
+        "Peso reglamentario",
+        "56,0 – 59,4 gramos",
+        "56,0 – 59,4 gramos",
+        "Peso similar, pero la sensación de golpeo es más seca en tenis",
+        "Comprobar fidelidad del bote tras 2–3 partidos"
+      ],
+      [
+        "Diámetro oficial",
+        "6,35 – 6,77 cm",
+        "6,54 – 6,86 cm (Tipo 2)",
+        "Ligera diferencia en aerodinámica y agarre del fieltro",
+        "Renovar o presurizar cuando pierdan pelo o presión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Padel Pro",
+      "badge": "Estándar de Control en Club",
+      "bestFor": "Jugadores que buscan bote predecible, tacto agradable y buena duración en partidos sociales o liga",
+      "weightGrams": "57,5 g aprox.",
+      "shapeAndBalance": "Presión FIP equilibrada",
+      "materialOrTech": "Núcleo de caucho de alta densidad · Fieltro sintético duradero",
+      "priceRange": "5 – 7 € / $ (bote de 3)",
+      "keySpecs": [
+        "Homologación oficial FIP",
+        "Bote controlado ideal para construir puntos",
+        "Fieltro resistente a la fricción con arena de sílice",
+        "Disponible en packs de 3 botes o cajón de 24"
+      ],
+      "pros": [
+        "Equilibrio muy logrado entre velocidad y control",
+        "No se vuelve incontrolable en pistas rápidas o en verano",
+        "Tacto cómodo que no castiga la goma de la pala"
+      ],
+      "cons": [
+        "En invierno muy húmedo puede sentirse algo más lenta que la versión S+",
+        "Requiere presurizador si quieres estirarla más de 3 partidos"
+      ],
+      "analysis": "La Head Padel Pro es una de las pelotas más reconocibles en clubes de España y Latinoamérica porque refleja exactamente la filosofía de la normativa FIP: ofrecer un rebote vivo pero gobernable dentro de las cuatro paredes. Frente a una pelota de tenis usada por error en pádel, la diferencia se nota desde el primer peloteo: en el calentamiento de volea la bola absorbe mejor el impacto contra la cara de la pala, permitiendo amortiguar dejadas y controlar globos sin que la pelota se dispare al cristal de fondo. Su fieltro aguanta bien la abrasión de la arena de sílice sin deshilacharse rápido en el primer set.",
+      "queryES": "Head Padel Pro pelotas padel",
+      "queryUS": "Head Padel Pro padel balls"
+    },
+    {
+      "name": "Bullpadel Next Pro",
+      "badge": "Máxima Durabilidad de Fieltro",
+      "bestFor": "Jugadores habituales que buscan una bola viva, rápida y resistente al desgaste en moqueta",
+      "weightGrams": "58 g aprox.",
+      "shapeAndBalance": "Presión FIP viva · Fieltro de alta densidad",
+      "materialOrTech": "Caucho natural de alta retención · Fieltro sintético premium",
+      "priceRange": "5,5 – 7,5 € / $ (bote de 3)",
+      "keySpecs": [
+        "Aprobada para competición oficial FIP",
+        "Retención de presión superior a la media",
+        "Fieltro reforzado frente al pelado prematuro",
+        "Excelente respuesta en salidas de pared rápidas"
+      ],
+      "pros": [
+        "Mantiene el bote vivo durante más partidos que la media",
+        "Velocidad muy agradecida en remates y víboras",
+        "Gran consistencia entre las tres bolas del mismo bote"
+      ],
+      "cons": [
+        "En pistas muy rápidas de altitud puede resultar exigente para principiantes",
+        "Precio ligeramente superior a botes básicos de entrenamiento"
+      ],
+      "analysis": "La Bullpadel Next Pro está pensada para jugadores que buscan un ritmo de partido dinámico sin caer en el descontrol de una pelota de tenis. Su núcleo de caucho natural retiene muy bien los 10–11 PSI originales, evitando esa caída brusca de bote que sufren las bolas económicas a partir del segundo set. En moquetas con bastante arena, su fieltro compacto no acumula exceso de sílice y mantiene un vuelo limpio en globos y bandejas. Es una opción excelente para clubes a nivel del mar o para jugadores que disfrutan de un juego ágil en la red.",
+      "queryES": "Bullpadel Next Pro pelotas padel",
+      "queryUS": "Bullpadel Next Pro padel balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "presion-interna-fip-vs-itf",
+      "heading": "La presión interna: el motivo real por el que no debes usar bolas de tenis",
+      "level": 2,
+      "paragraphs": [
+        "Si colocas una pelota de tenis y una de pádel juntas sobre una mesa, prácticamente nadie distingue cuál es cuál sin leer el logotipo. Sin embargo, en el interior de cada esfera hay una diferencia clave de ingeniería deportiva. La Federación Internacional de Pádel (FIP) fija una presión interna menor —habitualmente en torno a 10 o 11 PSI— mientras que una pelota de tenis presurizada trabaja entre 12 y 14 PSI.",
+        "¿Por qué importa esa diferencia de apenas 2 o 3 PSI? Porque una pista de pádel mide solo 20 metros de largo por 10 de ancho, frente a los 23,77 metros de una pista de tenis sin paredes. Si golpeas una pelota de tenis con una pala de fibra de carbono en una pista cerrada, la bola sale disparada con demasiada velocidad, rebota muy alto en el cristal y acorta los intercambios hasta hacerlos incómodos y poco tácticos."
+      ],
+      "bullets": [
+        "Menor presión en pádel = mayor tiempo de reacción en la red y defensas más jugables.",
+        "Una pelota de tenis nueva impacta más seca sobre el núcleo EVA de la pala, acelerando el desgaste del carbono.",
+        "En remates por tres metros, la bola de tenis sale de la pista con excesiva facilidad."
+      ]
+    },
+    {
+      "id": "fieltro-y-desgaste-en-moqueta",
+      "heading": "Fieltro y núcleo: cómo responde cada pelota ante la arena y el cristal",
+      "level": 2,
+      "paragraphs": [
+        "Las pelotas de tenis están diseñadas para soportar superficies de cemento duro, tierra batida o hierba natural. En cambio, la pelota de pádel convive constantemente con césped artificial con arena de sílice, cristales templados y vallas metálicas. Por eso el fieltro de las bolas de pádel actuales combina lana natural con fibras sintéticas tratadas para resistir la abrasión sin abrirse en exceso.",
+        "Cuando el fieltro de una bola se esponja demasiado rápido, la resistencia aerodinámica aumenta y la pelota se vuelve lenta; si se queda calva por rozar con la malla metálica, patina sobre el cristal de forma impredecible. Usar bolas específicas de pádel garantiza una curva de desgaste homogénea durante dos o tres partidos."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Si abres un bote nuevo de pádel y quieres alargar su presión oficial durante 4 o 5 partidos, guarda las tres bolas en un presurizador inmediatamente al terminar de jugar."
+      }
+    },
+    {
+      "id": "consecuencias-para-pala-y-lesiones",
+      "heading": "Riesgos ocultos para tu pala y tu codo al mezclar pelotas",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la táctica, jugar habitualmente con pelotas de tenis en pádel castiga el material y las articulaciones. Al tener una carcasa más dura y presurizada, la pelota de tenis se deforma menos en el momento del impacto contra la cara de la pala. Toda esa energía no absorbida por la bola se transfiere directamente al plano de carbono y a la goma EVA.",
+        "Con el paso de las semanas, esto puede acelerar microfisuras en palas ligeras o de goma blanda y transmitir vibraciones más secas hacia la muñeca y el epicóndilo. Lo mismo ocurre en el extremo opuesto: jugar con pelotas de pádel completamente despresurizadas obliga a forzar el brazo para sacar la bola del fondo, sobrecargando el hombro."
+      ]
+    },
+    {
+      "id": "como-comprobar-el-bote-oficial",
+      "heading": "Prueba casera rápida para saber si tus pelotas siguen en rango FIP",
+      "level": 2,
+      "paragraphs": [
+        "La prueba oficial de la FIP consiste en dejar caer la pelota desde una altura de 2,54 metros sobre una superficie dura y rígida: el rebote debe situarse entre 135 y 145 centímetros. En tu club o en casa puedes hacer una comprobación muy práctica: coloca una marca a la altura de tu cintura o a 140 cm en una pared, deja caer la pelota desde 2,5 metros sin impulsarla y observa hasta dónde sube.",
+        "Si el bote queda por debajo de 120–125 cm, la pelota ha perdido presión y conviene relegarla al cesto de entrenamiento o a peloteos suaves, reservando botes frescos o presurizados para partidos competitivos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede jugar un partido de pádel con pelotas de tenis si no tengo otras?",
+      "answer": "Para un peloteo informal de emergencia puedes salir del paso, pero notarás que la bola corre demasiado, bota muy alto en el cristal y los globos se van largos con facilidad. Para disfrutar del ritmo real del pádel y cuidar tu pala, usa siempre pelotas homologadas FIP."
+    },
+    {
+      "question": "¿Cuántos partidos dura un bote de pelotas de pádel sin presurizador?",
+      "answer": "En condiciones normales de club, un bote nuevo mantiene una presión óptima durante 2 a 3 partidos (unas 3 a 4,5 horas de juego). A partir de ahí, la presión interna cae de forma apreciable incluso aunque el fieltro siga teniendo buen aspecto."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre Head Padel Pro y Head Padel Pro S+?",
+      "answer": "Ambas cumplen la normativa FIP, pero la Pro S+ tiene un núcleo más vivo y rápido pensado para climas húmedos, fríos o a nivel del mar donde cuesta mover la bola. La Head Padel Pro estándar ofrece más control y es preferible en verano o ciudades con altitud."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-padel-durabilidad-bote",
+    "mejores-presurizadores-pelotas-padel",
+    "mejores-paleteros-mochilas-padel",
+    "pascal-box-3b-presurizador-analisis",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

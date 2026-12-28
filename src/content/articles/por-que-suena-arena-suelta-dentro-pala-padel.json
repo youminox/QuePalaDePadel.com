@@ -1,0 +1,188 @@
+{
+  "id": 212,
+  "slug": "por-que-suena-arena-suelta-dentro-pala-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "entrenamiento-lesiones-mantenimiento",
+  "title": "Sonido Dentro de la Pala de Pádel: ¿Resina Suelta o Rotura?",
+  "metaDescription": "Guía técnica verificada sobre el sonido de arena suelta dentro de la pala de pádel: cómo distinguir resina de fabricación de una rotura interna de goma o carbono.",
+  "primaryKeyword": "ruido dentro de la pala de padel resina suelta",
+  "secondaryKeywords": [
+    "ruido dentro de la pala de padel resina suelta padel",
+    "guia ruido dentro de la pala de padel resina suelta",
+    "nox ml10 pro cup recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver ruido dentro de la pala de padel resina suelta con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Nox ML10 Pro Cup",
+    "Bullpadel Ionic Control"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "360–375 g",
+    "idealShapeOrBalance": "Sonido de 'arenilla' (resina) vs 'golpe hueco' (rotura)",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Una mota de resina suelta en el marco no vibra ni daña el brazo; en cambio, una goma EVA despegada o fisura interna sí transmite vibración irregular al codo.",
+    "keyAlert": "No intentes quitar el tapón del puño ni perforar la pala para sacar la arenilla si aún está en garantía: perderás la cobertura oficial."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1097,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sonido de arena o sonajero dentro de una pala de pádel suele deberse a una pequeña gota de resina epoxi sobrante que se despega del interior del marco tubular durante los primeros partidos. Si el tacto y el bote de la pala siguen intactos, es completamente inofensivo; en cambio, si suena hueco, vibra al golpear o ves grietas externas, indica rotura de goma o carbono.",
+  "comparisonTable": {
+    "caption": "Cómo diferenciar un resto de resina inofensivo de una avería estructural real",
+    "headers": [
+      "Síntoma Detectado",
+      "Causa Más Probable",
+      "¿Afecta al Rendimiento?",
+      "Qué Hacer"
+    ],
+    "rows": [
+      [
+        "Sonido fino de 'arena' al agitar suavemente",
+        "Restos de resina epoxi o barniz seco en el tubular",
+        "No (0% impacto en golpeo)",
+        "Seguir jugando con normalidad"
+      ],
+      [
+        "Sonido seco de pieza grande suelta en el puño",
+        "Contrapeso interno o resto de tapón despegado",
+        "Molesto; posible ligero cambio de sonido",
+        "Consultar garantía antes de abrir tapón"
+      ],
+      [
+        "Sonido 'acartonado' o hueco al golpear la bola",
+        "Despegue entre goma EVA y lámina de carbono",
+        "Sí: pérdida de salida y vibración extra",
+        "Dejar de jugar y tramitar garantía"
+      ],
+      [
+        "Crujido al presionar con los pulgares la cara",
+        "Fisura interna del carbono o núcleo roto",
+        "Sí: riesgo de rotura total y lesión de codo",
+        "Revisar superficie y sustituir la pala"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nox ML10 Pro Cup",
+      "badge": "Construcción Fiable",
+      "bestFor": "Jugadores que buscan una pala robusta con control de calidad contrastado y mínimo riesgo de fallos internos",
+      "weightGrams": "360–375 g",
+      "shapeAndBalance": "Redonda · Balance medio-bajo",
+      "materialOrTech": "Marco 100% carbono · Fibra de vidrio aluminizada · HR3 · Testea Padel",
+      "priceRange": "115 – 145 € / $",
+      "keySpecs": [
+        "Certificación de durabilidad Testea Padel en versiones actuales",
+        "Unión muy sólida entre goma HR3 y caras aluminizadas",
+        "Marco tubular 100% carbono estable",
+        "Cordón Smartstrap intercambiable"
+      ],
+      "pros": [
+        "Tasa muy baja de despegues internos de goma",
+        "Tacto homogéneo durante toda su vida útil",
+        "Excelente relación durabilidad-precio"
+      ],
+      "cons": [
+        "Acabado liso sin rugosidad arenosa",
+        "Potencia moderada en remate desde atrás"
+      ],
+      "analysis": "La Nox ML10 Pro Cup es una de las palas con menor índice de incidencias internas del mercado. Su combinación de goma HR3 de alta densidad con fibra de vidrio aluminizada ofrece una cohesión muy estable que resiste miles de impactos sin perder firmeza ni generar ruidos huecos.",
+      "queryES": "Nox ML10 Pro Cup pala padel",
+      "queryUS": "Nox ML10 Pro Cup padel racket"
+    },
+    {
+      "name": "Bullpadel Ionic Control",
+      "badge": "Núcleo MultiEva Estable",
+      "bestFor": "Jugadores intermedios que quieren una pala de control sólida y duradera en gama media",
+      "weightGrams": "365–375 g",
+      "shapeAndBalance": "Redonda · Balance bajo",
+      "materialOrTech": "Glaphite · MultiEva · 3D Grain · Puente XForce",
+      "priceRange": "110 – 140 € / $",
+      "keySpecs": [
+        "Puente XForce que refuerza la unión del corazón",
+        "Núcleo MultiEva de doble densidad bien sellado",
+        "Caras Glaphite resistentes a impactos descentrados",
+        "Rugoso 3D moldeado que no se desprende"
+      ],
+      "pros": [
+        "Gran estabilidad estructural en el cuello de la pala",
+        "Buen control de vibraciones en bloqueos",
+        "Precio muy equilibrado"
+      ],
+      "cons": [
+        "Menor salida gratuita que la ML10 en bolas muy lentas",
+        "Algo menos explosiva en remate plano"
+      ],
+      "analysis": "La Bullpadel Ionic Control incorpora el refuerzo XForce en el corazón y el tejido Glaphite para dar rigidez en la zona donde más sufren las palas al golpear cerca del marco. Es una opción muy fiable si buscas evitar ruidos y vibraciones prematuras.",
+      "queryES": "Bullpadel Ionic Control pala padel",
+      "queryUS": "Bullpadel Ionic Control padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparece-ruido-de-arena-en-la-pala",
+      "heading": "Por qué suena como si hubiera arena suelta dentro de una pala casi nueva",
+      "level": 2,
+      "paragraphs": [
+        "Es una de las consultas más repetidas entre jugadores que estrenan pala: tras dos o tres partidos, al moverla cerca del oído escuchan un ligero 'shhh' como si hubiera piedrecitas o arena circulando por el interior del marco. En el 90% de los casos se trata de pequeñas gotas o rebabas de resina epoxi utilizada para unir las láminas de carbono durante el horneado en molde.",
+        "Cuando la pala sale de fábrica, esa resina está pegada a la pared interna del tubular hueco. Con los primeros golpes fuertes o los cambios de temperatura entre casa y la pista, las microgotas secas se desprenden y quedan libres dentro del canal perimetral del marco. No es arena de la pista que haya entrado por los agujeros, sino un residuo cosmético interno totalmente normal en fabricación artesanal."
+      ],
+      "bullets": [
+        "Ocurre tanto en palas de 90 € como en modelos pro de 350 €.",
+        "Solo afecta al sonido al agitarla, nunca al punto dulce ni a la salida de bola.",
+        "A veces las partículas acaban saliendo solas por algún agujero del taladrado."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Haz la prueba de la pelota antes de preocuparte: deja botar una bola suavemente sobre distintas zonas de la cara. Si el sonido del rebote es limpio y uniforme en toda la superficie, tu pala está estructuralmente sana."
+      }
+    },
+    {
+      "id": "como-saber-si-es-rotura-interna-real",
+      "heading": "Cómo distinguir un ruido inofensivo de una rotura interna de goma o carbono",
+      "level": 2,
+      "paragraphs": [
+        "Existe una diferencia clara entre el tintineo de resina suelta al agitar la pala en vacío y los síntomas de una avería real. Cuando se rompe el núcleo de goma EVA o se despega internamente de la cara de carbono, el ruido no aparece al mover la pala en el aire, sino al impactar la pelota: escucharás un sonido sordo, 'acartonado' o de tambor hueco, acompañado de una pérdida brusca de control y una vibración extraña en la mano.",
+        "Otra prueba sencilla es presionar suavemente con los pulgares la zona central de ambas caras (sin hacer fuerza excesiva): si notas un crujido seco o que una zona cede más blanda que el resto formando una ligera depresión, hay una fisura interna en las capas de carbono."
+      ]
+    },
+    {
+      "id": "se-puede-sacar-la-resina-o-tramitar-garantia",
+      "heading": "¿Conviene intentar sacar la arenilla o tramitar garantía?",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de marcas no consideran defecto estructural unas motas de resina sueltas en el interior del marco, ya que no alteran el rendimiento de la pala. Si la pala es nueva y el sonido es tan fuerte que te desconcentra (por ejemplo, una pieza más grande suelta en el corazón), contacta primero con la tienda antes de manipular nada.",
+        "Nunca desmontes el tapón inferior del puño ni introduzcas alambres por los agujeros mientras la pala esté en periodo de garantía, porque manipular el interior anula automáticamente cualquier cobertura futura si más adelante sufres una grieta real. Si la garantía ya expiró y el ruido te molesta muchísimo, un taller especializado puede abrir el tapón del puño, vaciar el resto de resina y volver a sellarlo sin riesgo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puede entrar arena de la pista dentro de la pala por los agujeros?",
+      "answer": "Es prácticamente imposible que entre arena al marco hueco a través de los agujeros de la cara, porque los taladros atraviesan la goma EVA maciza del núcleo. El sonido casi siempre proviene de resina epoxi seca del propio moldeado."
+    },
+    {
+      "question": "¿Afecta a la potencia o al control tener resina suelta dentro del marco?",
+      "answer": "No. Las partículas de resina pesan décimas de gramo y no modifican ni el balance, ni la rigidez del marco ni el rebote de la goma EVA."
+    },
+    {
+      "question": "¿Cuándo sí debo dejar de jugar por un ruido en la pala?",
+      "answer": "Cuando al golpear la pelota notes un sonido hueco o cascado, sientas vibración inusual en el codo o veas una línea de fisura en la cara o en el puente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-recuperacion-lesiones-padel",
+    "theraband-flexbar-epicondilitis-padel-analisis",
+    "epicondilitis-codo-tenista-padel-rehabilitacion",
+    "calentamiento-10-minutos-antes-jugar-padel"
+  ]
+}

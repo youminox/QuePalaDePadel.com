@@ -1,0 +1,196 @@
+{
+  "id": 193,
+  "slug": "pelotas-padel-humedas-lluvia-como-secarlas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-presurizadores-paleteros",
+  "title": "Pelotas de Pádel Mojadas: Por Qué Pesan Más y Si Se Recuperan",
+  "metaDescription": "Guía técnica verificada sobre pelotas de pádel mojadas: por qué absorben agua, cómo secarlas sin dañar el caucho, errores habituales y equipamiento recomendado.",
+  "primaryKeyword": "que pasa si se mojan las pelotas de padel",
+  "secondaryKeywords": [
+    "que pasa si se mojan las pelotas de padel padel",
+    "guia que pasa si se mojan las pelotas de padel",
+    "head padel pro s+ recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver que pasa si se mojan las pelotas de padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Head Padel Pro S+",
+    "Bullpadel Next Pro"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "56,0–59,4 g (secas)",
+    "idealShapeOrBalance": "Fieltro sintético hidrofóbico + caucho",
+    "recommendedLevel": "Todos los niveles (outdoor / humedad)",
+    "armSafetyTip": "Jugar con pelotas empapadas multiplica las vibraciones en cada golpe y aumenta el riesgo de sobrecarga en muñeca y codo.",
+    "keyAlert": "Nunca seques pelotas de pádel en microondas, horno o radiador directo: el calor degrada el caucho y libera la presión interna."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1217,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una pelota de pádel se moja, su fieltro absorbe agua y puede ganar entre 10 y 20 gramos extra, volviéndose pesada, lenta y con bote bajo. Si solo se humedeció superficialmente, puede recuperarse secándola al aire en un lugar ventilado y guardándola en un presurizador; si estuvo sumergida o el agua penetró al caucho, conviene jubilarla para evitar lesiones en el brazo.",
+  "comparisonTable": {
+    "caption": "Estado de la pelota mojada y probabilidad real de recuperación",
+    "headers": [
+      "Nivel de Humedad",
+      "Peso y Bote en Pista",
+      "¿Se Puede Recuperar?",
+      "Método Seguro",
+      "Riesgo para Pala/Brazo"
+    ],
+    "rows": [
+      [
+        "Rocío o llovizna ligera",
+        "59–63 g · Bote algo más bajo",
+        "Sí, al 90–100%",
+        "Secado con toalla + aire 24 h + presurizador",
+        "Bajo si se seca tras el partido"
+      ],
+      [
+        "Pista encharcada (15–30 min)",
+        "65–75 g · Bote muy muerto",
+        "Parcial (solo para entrenar)",
+        "Secado en malla ventilada a temperatura ambiente",
+        "Medio-alto si sigues rematando"
+      ],
+      [
+        "Sumergida o barro pegado",
+        "> 75 g · Fieltro apelmazado",
+        "No (pérdida irreversible)",
+        "Descartar para partidos oficiales",
+        "Alto: sobrecarga de codo y fisura en caras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Padel Pro S+",
+      "badge": "Más Viva en Humedad",
+      "bestFor": "Partidos en climas húmedos o a nivel del mar donde la bola tiende a pesarse",
+      "weightGrams": "57,7 g (aprox.)",
+      "shapeAndBalance": "Bote rápido · Fieltro de alta visibilidad",
+      "materialOrTech": "Núcleo de caucho presurizado de alta velocidad · Fieltro trenzado compacto",
+      "priceRange": "5,50 – 7,50 € / $ (bote)",
+      "keySpecs": [
+        "Mayor presión interna inicial para compensar humedad ambiental",
+        "Fieltro más compacto que tarda más en abrirse",
+        "Bote vivo y salida rápida en volea y remate",
+        "Bote reciclable con tapa de fácil apertura"
+      ],
+      "pros": [
+        "Mantiene el juego ágil incluso en pistas húmedas",
+        "No se vuelve pesada tan rápido como pelotas de fieltro muy peludo",
+        "Excelente visibilidad en días nublados"
+      ],
+      "cons": [
+        "En pistas muy rápidas y secas puede resultar demasiado veloz",
+        "Si se empapa por completo requiere igualmente secado pasivo"
+      ],
+      "analysis": "La Head Padel Pro S+ es la pelota de referencia cuando juegas en zonas costeras, mañanas con rocío o clubes exteriores con humedad ambiental elevada. Su núcleo presurizado ofrece un punto extra de viveza que contrarresta la pérdida natural de bote provocada por la densidad del aire húmedo y la ligera condensación de la moqueta. Además, su fieltro más prieto absorbe menos agua superficial que las bolas de pelo muy largo.",
+      "queryES": "Head Padel Pro S+ pelotas",
+      "queryUS": "Head Padel Pro S+ padel balls"
+    },
+    {
+      "name": "Bullpadel Next Pro",
+      "badge": "Mejor Durabilidad Fieltro",
+      "bestFor": "Entrenamientos y partidos frecuentes en pistas exteriores con cambios de clima",
+      "weightGrams": "58,0 g (aprox.)",
+      "shapeAndBalance": "Velocidad media-alta · Fieltro sintético resistente",
+      "materialOrTech": "Fieltro sintético de alta densidad · Núcleo de caucho de alta retención",
+      "priceRange": "5,00 – 7,00 € / $ (bote)",
+      "keySpecs": [
+        "Fieltro sintético que repele mejor la humedad ligera",
+        "Equilibrio entre control y velocidad en salida de pared",
+        "Buena retención de presión durante 3–4 partidos",
+        "Comportamiento estable en pistas con arena"
+      ],
+      "pros": [
+        "Fieltro muy resistente al apelmazamiento",
+        "Tacto predecible sin botes extraños",
+        "Buena relación calidad-precio por bote"
+      ],
+      "cons": [
+        "Un punto menos explosiva que la Head Pro S+ en remate",
+        "Pierde velocidad si la pista tiene charcos visibles"
+      ],
+      "analysis": "La Bullpadel Next Pro destaca por un fieltro sintético trenzado que resiste notablemente bien la abrasión de la arena húmeda sin deshilacharse al primer partido. Cuando juegas tras una lluvia ligera en pista secada con rulo, mantiene una trayectoria limpia y un peso estable durante todo el encuentro, evitando esa sensación de bola pesada que aparece en pelotas más blandas.",
+      "queryES": "Bullpadel Next Pro pelotas padel",
+      "queryUS": "Bullpadel Next Pro padel balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pesan-mas-pelotas-mojadas",
+      "heading": "Qué ocurre físicamente cuando una pelota de pádel se moja",
+      "level": 2,
+      "paragraphs": [
+        "Una pelota de pádel reglamentaria pesa entre 56,0 y 59,4 gramos en condiciones secas. Su capa exterior está formada por fibras de lana y nailon entrelazadas que crean miles de microespacios de aire. En cuanto entra en contacto con agua de lluvia, rocío matinal o un charco en la moqueta, la capilaridad del fieltro atrapa el líquido y puede elevar el peso total por encima de los 70 gramos en cuestión de minutos.",
+        "Ese aumento de masa cambia por completo la física del juego: la pelota cae más rápido, bota bastante menos tras tocar el vidrio y exige mucha más fuerza de hombro y muñeca para levantar un globo profundo. Además, la capa de agua actúa como lubricante sobre el cristal, haciendo que la bola resbale hacia abajo en lugar de levantarse tras el rebote."
+      ],
+      "bullets": [
+        "Mayor peso = mayor impacto transmitido a la cara de la pala y al epicóndilo.",
+        "Fieltro saturado = pérdida de efecto cortado en víboras y bandejas.",
+        "Agua en la goma = deterioro progresivo del adhesivo entre fieltro y núcleo."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Si empieza a lloviznar a mitad del partido y las bolas ya dejan marca de agua en tu pala al golpear, evita rematar fuerte por tres: protegerás tanto tu codo como las fibras de carbono de tu pala."
+      }
+    },
+    {
+      "id": "como-secar-pelotas-padel-sin-estropearlas",
+      "heading": "Cómo secar pelotas de pádel mojadas paso a paso sin arruinar el caucho",
+      "level": 2,
+      "paragraphs": [
+        "Si las pelotas solo han cogido humedad superficial por rocío o llovizna corta, puedes recuperarlas siguiendo un proceso paciente. Nada más terminar el partido, frótalas suavemente con una toalla de microfibra seca para retirar el exceso de agua del fieltro antes de meterlas en el paletero; dejarlas encerradas en un tubo húmedo favorece el moho y despega el fieltro.",
+        "Al llegar a casa, colócalas sobre una rejilla, cesta o bolsa de malla en una habitación seca y ventilada, lejos de fuentes de calor directo. Déjalas secar entre 24 y 48 horas hasta que el fieltro recupere su textura suelta original. Solo cuando estén completamente secas al tacto puedes pasarlas a un presurizador para devolverles la presión interna."
+      ]
+    },
+    {
+      "id": "errores-peligrosos-al-secar-pelotas",
+      "heading": "Errores habituales que destruyen las pelotas y ponen en riesgo tu pala",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido es usar secador de pelo a máxima temperatura, radiadores o incluso el horno/microondas para acelerar el secado. El calor intenso reseca y agrieta el caucho natural del núcleo, rompe el pegamento que une el fieltro y provoca que el aire presurizado escape a través de los poros en cuestión de horas.",
+        "Otro fallo clásico es usar la secadora de ropa: además del calor excesivo, los golpes constantes contra el tambor despeluchan el fieltro por completo. Y en pista, seguir jugando con pelotas empapadas de 75 gramos con una pala de gama alta de carbono fino puede provocar microfisuras en la zona central de la cara."
+      ]
+    },
+    {
+      "id": "cuando-descartar-pelotas-mojadas",
+      "heading": "Cuándo merece la pena recuperarlas y cuándo es mejor tirarlas",
+      "level": 2,
+      "paragraphs": [
+        "No todas las pelotas mojadas tienen arreglo. Si el agua solo tocó la superficie y las secaste el mismo día, recuperarán prácticamente su bote original tras pasar por un presurizador como el Pascal Box. En cambio, si rodaron por charcos profundos, acumularon barro o estuvieron días húmedas dentro de la mochila, el fieltro quedará apelmazado y áspero de forma irreversible.",
+        "En ese segundo escenario, resérvalas únicamente para ejercicios de carro en días secos o dónalas a refugios de animales o centros escolares. Intentar ahorrar seis euros jugando partidos exigentes con bolas pesadas y sin presión termina saliendo mucho más caro en fisioterapia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede dañar mi pala de pádel si juego con pelotas mojadas?",
+      "answer": "Sí. Una pelota empapada pesa hasta un 25% más que una seca y vuelve el impacto mucho más seco y pesado. Golpear fuerte de forma repetida aumenta la fatiga de las capas de carbono y puede acelerar la pérdida de firmeza de la goma EVA."
+    },
+    {
+      "question": "¿Sirve meter pelotas húmedas directamente en un presurizador?",
+      "answer": "No es recomendable. Si metes las pelotas mojadas dentro de un bote presurizador hermético, la humedad quedará atrapada, ablandará el adhesivo del fieltro y oxidará las juntas del tubo. Sécalas primero 24 horas al aire."
+    },
+    {
+      "question": "¿Qué pelotas aguantan mejor la humedad sin volverse pesadas?",
+      "answer": "Las pelotas con fieltro sintético compacto y presión alta de salida, como las Head Padel Pro S+ o las Bullpadel Next Pro, retienen menos agua superficial y mantienen un bote más vivo en pistas húmedas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-padel-durabilidad-bote",
+    "mejores-presurizadores-pelotas-padel",
+    "mejores-paleteros-mochilas-padel",
+    "pascal-box-3b-presurizador-analisis",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

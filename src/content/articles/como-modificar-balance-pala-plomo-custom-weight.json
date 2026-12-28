@@ -1,0 +1,203 @@
+{
+  "id": 194,
+  "slug": "como-modificar-balance-pala-plomo-custom-weight",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "grips-protectores-accesorios",
+  "title": "Cómo Subir o Bajar el Balance de tu Pala con Placas de Peso",
+  "metaDescription": "Guía técnica verificada sobre cómo subir o bajar el balance de tu pala con placas de peso: posiciones en marco y puño, efectos en potencia, manejo y prevención de lesiones.",
+  "primaryKeyword": "como cambiar el balance de una pala de padel con pesos",
+  "secondaryKeywords": [
+    "como cambiar el balance de una pala de padel con pesos padel",
+    "guia como cambiar el balance de una pala de padel con pesos",
+    "bullpadel custom weight protector recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como cambiar el balance de una pala de padel con pesos con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Bullpadel Custom Weight Protector",
+    "Adidas Metalbone 3.4"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "+3 a +12 g configurables",
+    "idealShapeOrBalance": "Punta (+potencia) · Puño (+control/manejo)",
+    "recommendedLevel": "Intermedio a Avanzado",
+    "armSafetyTip": "Añadir más de 10 gramos en la punta del marco dispara el swingweight y puede sobrecargar el epicóndilo; haz cambios progresivos de 3 en 3 gramos.",
+    "keyAlert": "Ten en cuenta que añadir peso en el puño baja el balance pero aumenta el peso total de la pala: no la vuelve más ligera en báscula."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1284,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para subir el balance y ganar potencia en el remate debes colocar placas de 3 a 9 gramos en la parte superior del marco (a las 12 del reloj) o en los laterales altos (10 y 2). Para bajar el balance y mejorar la manejabilidad en red, añade peso en el tapón del puño mediante sistemas tipo Custom Weight o un segundo overgrip.",
+  "comparisonTable": {
+    "caption": "Efecto biomecánico según la zona donde colocas el peso adicional",
+    "headers": [
+      "Zona de Colocación",
+      "Gramaje Recomendado",
+      "Efecto en el Balance",
+      "Ganancia en Pista",
+      "Precaución Biomecánica"
+    ],
+    "rows": [
+      [
+        "Parte superior (las 12)",
+        "3 a 9 g",
+        "Sube el balance (+0,5 a +1,5 cm)",
+        "Más palanca en remate y víbora",
+        "Ralentiza la volea; vigilar codo"
+      ],
+      [
+        "Laterales altos (las 10 y 2)",
+        "6 g (3 g por lado)",
+        "Sube ligeramente y estabiliza",
+        "Mayor estabilidad torsional en bloqueos",
+        "Suma peso de giro moderado"
+      ],
+      [
+        "Corazón / Puente",
+        "5 a 11 g",
+        "Mantiene balance neutro",
+        "Más masa sólida sin cabecear",
+        "Exige brazo acostumbrado al peso total"
+      ],
+      [
+        "Tapón del puño",
+        "5 a 10 g",
+        "Baja el balance hacia la mano",
+        "Armado más rápido en volea y defensa",
+        "Aumenta el peso estático total en báscula"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bullpadel Custom Weight Protector",
+      "badge": "Sistema Modular",
+      "bestFor": "Jugadores con pala Bullpadel compatible o usuarios que buscan placas adhesivas de aluminio precisas",
+      "weightGrams": "3 placas de 3 g (9 g total)",
+      "shapeAndBalance": "Configurable en marco o tapón según kit",
+      "materialOrTech": "Placas de aluminio adhesivas 3M integrables en protector",
+      "priceRange": "15 – 24 € / $",
+      "keySpecs": [
+        "Incluye 3 placas de 3 gramos para ajuste gradual",
+        "Fijación limpia sin vibraciones ni ruidos sueltos",
+        "Compatible con protectores y tapones Custom Weight",
+        "Permite modificar hasta 9–10 gramos el equilibrio"
+      ],
+      "pros": [
+        "Ajuste preciso en incrementos de 3 gramos",
+        "No altera la estética ni despega la pintura al retirarse con cuidado",
+        "Ideal para probar sensaciones antes de cambiar de pala"
+      ],
+      "cons": [
+        "Las placas de tapón solo encajan en modelos Bullpadel compatibles",
+        "El peso extra nunca debe aplicarse sin pesar antes la pala"
+      ],
+      "analysis": "El sistema Bullpadel Custom Weight Protector es la solución más limpia para experimentar con el balance de tu pala sin recurrir a cintas de plomo artesanales que se despegan con el sudor o el roce de la malla. Al dividir el peso en tres placas de 3 gramos, puedes testar exactamente cuánto cambia tu velocidad de brazo en la bandeja o tu estabilidad en el bloqueo antes de fijar una configuración definitiva.",
+      "queryES": "Bullpadel Custom Weight Protector",
+      "queryUS": "Bullpadel Custom Weight Protector"
+    },
+    {
+      "name": "Adidas Metalbone 3.4",
+      "badge": "Peso Regulable de Serie",
+      "bestFor": "Jugadores avanzados que quieren modificar peso y balance con tornillos sin usar adhesivos",
+      "weightGrams": "345–360 g (+ hasta 11,2 g en tornillos)",
+      "shapeAndBalance": "Diamante · Balance alto configurable",
+      "materialOrTech": "Weight & Balance System · Carbon Aluminized 16K · EVA Soft Performance",
+      "priceRange": "230 – 310 € / $",
+      "keySpecs": [
+        "6 tornillos extraíbles en el puente de la pala",
+        "Permite ajustar hasta 11,2 gramos con llave incluida",
+        "Cambio rápido de configuración entre pistas lentas y rápidas",
+        "Sin adhesivos que pierdan agarre con el calor"
+      ],
+      "pros": [
+        "Sistema mecánico 100% fiable y reversible en un minuto",
+        "Permite pasar de pala ágil a pegadora según el clima",
+        "Excelente equilibrio entre potencia y tacto cómodo"
+      ],
+      "cons": [
+        "Precio de gama alta",
+        "Requiere guardar los tornillos retirados para no perderlos"
+      ],
+      "analysis": "La Adidas Metalbone 3.4 integra de fábrica el sistema más práctico del mercado para regular el peso: el Weight & Balance System. Mediante seis pequeños tornillos roscados en el corazón, puedes ajustar la masa total sin afectar la aerodinámica del marco ni pegar cinta en la pintura. Es perfecta si juegas tanto en invierno indoor como en verano al aire libre y necesitas adaptar la inercia de la pala.",
+      "queryES": "Adidas Metalbone 3.4 pala padel",
+      "queryUS": "Adidas Metalbone 3.4 padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-peso-estatico-y-balance",
+      "heading": "Peso estático vs balance (swingweight): lo que debes entender antes de pegar nada",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores creen que añadir un tapón pesado en el puño hace que la pala se sienta mágicamente más ligera, pero la física funciona de manera más matizada. Colocar 10 gramos en el puño acerca el centro de gravedad a tu mano (baja el balance en centímetros), lo que facilita mover la punta de la pala en voleas rápidas; sin embargo, el peso total que sostiene tu hombro durante 90 minutos aumenta de 365 a 375 gramos.",
+        "Por el contrario, pegar apenas 6 gramos en la parte más alta del marco (a las 12 en punto) apenas se nota en la báscula general, pero multiplica el momento de inercia (swingweight). Notarás al instante que la pala cabecea más al bajar la mano y que genera mucha más palanca en el remate."
+      ],
+      "bullets": [
+        "Mide el balance original apoyando el corazón de la pala en el borde de una mesa.",
+        "Pesa tu pala con overgrip y protector antes de añadir placas adicionales.",
+        "Nunca superes los 385–390 g totales si juegas más de dos veces por semana."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Un simple protector transparente de marco ya pesa entre 7 y 10 gramos. Antes de comprar cintas de plomo para subir el balance, comprueba si solo con poner protector ya logras esa pegada extra."
+      }
+    },
+    {
+      "id": "como-subir-balance-para-ganar-potencia",
+      "heading": "Cómo subir el balance paso a paso para ganar pegada sin destrozar el brazo",
+      "level": 2,
+      "paragraphs": [
+        "Si sientes que tu pala redonda o híbrida se queda corta en la definición y quieres un plus de peso de bola en la víbora o el remate, empieza colocando una sola placa o tira de plomo de 3 gramos justo en el centro superior del marco (las 12). Juega al menos dos partidos completos con esa configuración antes de añadir más peso.",
+        "Si buscas además estabilizar la cara frente a bloqueos fuertes sin volver la pala tan cabezona, reparte 3 gramos a las 10 y otros 3 gramos a las 2 en los laterales superiores. Esa distribución ensancha ligeramente la sensación de solidez lateral en impactos descentrados."
+      ]
+    },
+    {
+      "id": "como-bajar-balance-para-mayor-control",
+      "heading": "Cómo bajar el balance para defender mejor y acelerar la volea",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una pala de diamante te resulta lenta en los choques de red o te cansa el antebrazo al preparar la defensa, tienes dos opciones limpias para acercar el centro de masas a la mano. La primera es retirar el protector superior si no lo necesitas (restas 8–10 g de la punta al instante); la segunda es añadir peso en el puño mediante un tapón Custom Weight, un grip Hesacore (que pesa unos 16–18 g frente a los 6–7 g de un grip estándar) o un segundo overgrip.",
+        "Al sumar masa en la empuñadura, el balance baja entre 0,5 y 1 cm. La pala girará más rápido con la muñeca en devoluciones reflejas, aunque debes vigilar que el grosor del puño siga permitiéndote cerrar los dedos con comodidad."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-con-cintas-de-plomo",
+      "heading": "Errores típicos al tunear el peso de una pala de pádel",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es añadir 12 o 15 gramos de golpe en la cabeza intentando convertir una pala de control en una pala de potencia pura. El resultado suele ser una pala desequilibrada que vibra más, llega tarde a la volea y acaba provocando tendinitis en el codo o en el manguito rotador del hombro.",
+        "También es habitual colocar cinta de plomo sin limpiar previamente el marco con alcohol, lo que hace que se despegue durante un partido por el calor o el sudor. Utiliza siempre placas específicas con adhesivo de alta adherencia y revisa que queden perfectamente simétricas respecto al eje vertical."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es legal añadir placas de peso o cinta de plomo a una pala de pádel?",
+      "answer": "Sí, el reglamento de la Federación Internacional de Pádel (FIP) permite añadir protectores y accesorios de peso en el marco o el puño siempre que no superen las dimensiones reglamentarias de la pala ni modifiquen la superficie de golpeo de las caras."
+    },
+    {
+      "question": "¿Cuánto peso máximo conviene añadir en la punta del marco?",
+      "answer": "Para la mayoría de jugadores amateur, entre 3 y 6 gramos es el rango óptimo y seguro. Superar los 9–10 gramos en la punta cambia drásticamente la inercia de la pala y aumenta el riesgo de sobrecarga articular."
+    },
+    {
+      "question": "¿Si pongo un grip Hesacore o dos overgrips baja el balance de la pala?",
+      "answer": "Sí. Un grip Hesacore o un overgrip adicional suman entre 6 y 12 gramos directamente en el puño, lo que desplaza el punto de equilibrio hacia la mano y hace que la pala se sienta más manejable en la red."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-overgrips-padel-sudor-adherencia",
+    "mejores-protectores-antivibradores-pala-padel",
+    "hesacore-tour-grip-bullpadel-analisis",
+    "hesacore-vs-shockout-dual-pro-grip",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

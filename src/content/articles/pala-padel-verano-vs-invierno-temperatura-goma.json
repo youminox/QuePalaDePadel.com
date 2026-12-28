@@ -1,0 +1,203 @@
+{
+  "id": 90,
+  "slug": "pala-padel-verano-vs-invierno-temperatura-goma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "palas-polivalentes-calidad-precio",
+  "title": "Cómo Cambia tu Pala en Verano vs Invierno (Dilatación EVA)",
+  "metaDescription": "Guía técnica verificada sobre cómo cambia tu pala en verano vs invierno (dilatación eva): explicación paso a paso, errores habituales, tabla práctica y equipa",
+  "primaryKeyword": "como afecta el frio y calor a la pala de padel",
+  "secondaryKeywords": [
+    "como afecta el frio y calor a la pala de padel padel",
+    "guia como afecta el frio y calor a la pala de padel",
+    "nox at10 18k alum recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como afecta el frio y calor a la pala de padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Nox AT10 18K Alum",
+    "Head Speed Pro"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "360–375 g",
+    "idealShapeOrBalance": "Carbono aluminizado / Goma multicapa más estable",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Jugar con una pala de goma EVA muy dura en invierno a 5 °C multiplica las vibraciones en el codo y el riesgo de epicondilitis.",
+    "keyAlert": "Nunca dejes tu pala dentro del maletero del coche en verano: las temperaturas por encima de 50 °C degradan la goma EVA de forma irreversible."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1157,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura transforma por completo el comportamiento de una pala de pádel: en invierno con frío (por debajo de 12 °C) la goma EVA y las resinas se contraen, volviendo la pala más dura, seca y con menor salida de bola; en verano con calor (por encima de 28 °C) la goma se dilata y se ablanda, aumentando la salida en defensa pero restando potencia seca en el remate.",
+  "comparisonTable": {
+    "caption": "Comportamiento de la pala y la pelota en invierno vs verano",
+    "headers": [
+      "Factor en Pista",
+      "Invierno / Frío (< 12 °C)",
+      "Verano / Calor (> 28 °C)",
+      "Efecto en el Juego",
+      "Ajuste Recomendado"
+    ],
+    "rows": [
+      [
+        "Goma EVA de la pala",
+        "Se contrae y endurece",
+        "Se dilata y ablanda",
+        "Tacto tabla en frío; chicle en calor",
+        "Palas más blandas en invierno; firmes en verano"
+      ],
+      [
+        "Salida de bola",
+        "Disminuye notablemente",
+        "Aumenta (efecto trampolín)",
+        "Cuesta sacar bolas de pared en frío",
+        "Acompaña más el golpe en invierno"
+      ],
+      [
+        "Presión de la pelota",
+        "Baja, bota menos y pesa más",
+        "Sube, bota más y sale rápida",
+        "Más difícil traerla en invierno",
+        "Usar presurizador y pelotas rápidas en frío"
+      ],
+      [
+        "Riesgo de lesión",
+        "Mayor vibración en codo",
+        "Menor vibración, más sudor",
+        "Sobrecarga tendinosa en invierno",
+        "Calentar 10 min y usar grip fresco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nox AT10 18K Alum",
+      "badge": "Más Estable ante Temperatura",
+      "bestFor": "Jugadores intermedios-avanzados que juegan todo el año en exterior y buscan tacto constante",
+      "weightGrams": "360–375 g",
+      "shapeAndBalance": "Lágrima · Balance medio",
+      "materialOrTech": "Carbono Aluminizado 18K · MLD Black Eva · EOS Flap",
+      "priceRange": "210 – 290 € / $",
+      "keySpecs": [
+        "Fibra de carbono aluminizado 18K diseñada para minimizar cambios térmicos",
+        "Núcleo multicapa MLD Black Eva de respuesta homogénea",
+        "Molde de lágrima muy manejable en todo tipo de condiciones",
+        "Sistema antivibración Pulse System y cordón Smartstrap"
+      ],
+      "pros": [
+        "Mantiene un tacto mucho más estable entre invierno y verano que el carbono estándar",
+        "Equilibrio sobresaliente en defensa y en la red",
+        "Menor sensación de piedra en días fríos que gomas duras puras"
+      ],
+      "cons": [
+        "Precio de gama alta profesional",
+        "Exige técnica media-alta para sacarle todo el partido"
+      ],
+      "analysis": "La Nox AT10 18K Alum fue desarrollada precisamente teniendo en cuenta la variabilidad térmica del circuito al aire libre. Su trenzado de carbono aluminizado 18K reduce la dilatación y contracción superficial frente a los cambios de grados, ofreciendo sensaciones mucho más predecibles tanto en una mañana fría de enero como en un torneo de julio.",
+      "queryES": "Nox AT10 18K Alum pala padel",
+      "queryUS": "Nox AT10 18K Alum padel racket"
+    },
+    {
+      "name": "Head Speed Pro",
+      "badge": "Confort en Invierno y Polivalencia",
+      "bestFor": "Jugadores avanzados de zonas frescas o templadas que buscan salida viva sin dureza extrema",
+      "weightGrams": "365–375 g",
+      "shapeAndBalance": "Lágrima · Balance medio",
+      "materialOrTech": "Híbrido Carbono/Vidrio · Power Foam · Auxetic",
+      "priceRange": "185 – 250 € / $",
+      "keySpecs": [
+        "Núcleo Power Foam con gran elasticidad incluso con temperaturas bajas",
+        "Construcción Auxetic que adapta la respuesta al impacto",
+        "Caras híbridas de carbono y fibra de vidrio",
+        "Tapón Soft Butt Cap amortiguador"
+      ],
+      "pros": [
+        "Sigue despidiendo con alegría en días fríos de invierno",
+        "Muy cómoda en defensa y en bloqueos rápidos",
+        "Excelente equilibrio para jugar todo el año en clubes cubiertos"
+      ],
+      "cons": [
+        "En verano a más de 32 °C al sol se siente algo más blanda",
+        "Peso de unos 370 g que conviene mover con buena técnica"
+      ],
+      "analysis": "La Head Speed Pro es una aliada fantástica cuando bajan las temperaturas o juegas en pistas descubiertas húmedas. Gracias a su goma Power Foam y a sus planos híbridos, evita endurecerse como una tabla en invierno y conserva una salida de bola muy agradecida para defender desde el cristal.",
+      "queryES": "Head Speed Pro pala padel",
+      "queryUS": "Head Speed Pro padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-dilatacion-eva-y-resinas",
+      "heading": "Qué pasa dentro de tu pala cuando hace frío o calor",
+      "level": 2,
+      "paragraphs": [
+        "Una pala de pádel está formada por polímeros: goma EVA (etilvinilacetato) en el núcleo y resinas epoxi que unen las capas de carbono o fibra de vidrio. Como todo polímero, su elasticidad depende directamente de la temperatura ambiente.",
+        "Cuando juegas en invierno por debajo de 10–12 grados, las moléculas de la goma EVA pierden movilidad y se vuelven rígidas; además, las resinas de las caras también se endurecen. El resultado es una pala con menos efecto trampolín y un punto dulce más pequeño. En verano, por encima de 28–30 grados, el polímero se dilata y se ablanda, cediendo con mucha mayor facilidad al golpear."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "En invierno, antes de empezar el partido, pelotea 5 minutos progresivamente para que la fricción de la pelota temple ligeramente el centro de la goma."
+      }
+    },
+    {
+      "id": "doble-efecto-con-la-pelota",
+      "heading": "El doble efecto térmico: también cambia la pelota",
+      "level": 2,
+      "paragraphs": [
+        "No solo cambia tu pala: la presión interna del gas de las pelotas de pádel también varía con la temperatura según las leyes de los gases. En invierno, la presión interna cae, la pelota bota menos, pesa más en el impacto y cuesta muchísimo sacarla por tres metros o traerla a tu campo.",
+        "En verano ocurre lo opuesto: el aire interior de la pelota se expande, el bote es más alto y rápido, y la combinación de bola viva con una pala blanda puede hacer que se te escapen los globos directamente al cristal de fondo si no ajustas la fuerza."
+      ],
+      "bullets": [
+        "Invierno: pala más dura + pelota más lenta = puntos más largos y exigencia física.",
+        "Verano: pala más blanda + pelota más rápida = cuidado con el control de globos y voleas.",
+        "Clubes indoor climatizados: son el entorno más estable durante todo el año."
+      ]
+    },
+    {
+      "id": "como-proteger-pala-temperaturas-extremas",
+      "heading": "Cómo proteger tu pala en el coche y en el paletero",
+      "level": 2,
+      "paragraphs": [
+        "El error más destructivo para una pala es dejarla dentro del coche al sol en verano o a bajo cero toda la noche en invierno. Un maletero cerrado al sol supera fácilmente los 55 grados, temperatura suficiente para deformar permanentemente las celdas de la goma EVA y provocar burbujas o despegues en las caras.",
+        "Utiliza siempre un paletero con compartimento térmico (Thermo), guarda la pala en casa a temperatura ambiente y evita apoyarla cerca de radiadores o cristales soleados."
+      ]
+    },
+    {
+      "id": "estrategia-para-jugar-todo-el-ano",
+      "heading": "Necesitas dos palas distintas o basta con una equilibrada",
+      "level": 2,
+      "paragraphs": [
+        "Los jugadores de competición que juegan al aire libre suelen tener dos opciones: una pala de goma más blanda (EVA Soft o polietileno) para los meses de invierno, y otra más firme (EVA Hard o High Memory) para julio y agosto. Así compensan la contracción y dilatación del material.",
+        "Si prefieres jugar todo el año con una sola pala, la solución más inteligente es elegir un modelo con goma multicapa o densidad media y carbono aluminizado (como la Nox AT10 18K Alum) o una goma elástica estable (como la Head Speed Pro), evitando extremos demasiado duros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede romper una pala por jugar con mucho frío?",
+      "answer": "El frío no la parte por sí solo, pero al volver más rígidas la goma y las resinas externas, un golpe muy fuerte contra el marco o una pelota pesada y húmeda aumenta el riesgo de fisura superficial y transmite más vibración al codo."
+    },
+    {
+      "question": "¿Por qué en verano siento que mi pala tiene menos potencia en el remate?",
+      "answer": "Porque el calor ablanda la goma EVA. Cuando pegas un remate plano muy fuerte con la goma dilatada, parte de tu energía se pierde comprimiendo en exceso el núcleo en lugar de salir proyectada hacia la bola."
+    },
+    {
+      "question": "¿Realmente funciona el bolsillo Thermo del paletero?",
+      "answer": "Sí, retrasa el cambio brusco de temperatura durante el trayecto de casa al club y protege la pala del sol directo en pista. Sin embargo, si dejas el paletero horas dentro de un coche aparcado al sol, el calor acabará entrando igual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-palas-padel-calidad-precio",
+    "mejores-palas-padel-principiantes",
+    "nox-at10-luxury-genius-18k-alum-analisis",
+    "mejores-palas-padel-polivalentes",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

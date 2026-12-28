@@ -1,0 +1,209 @@
+{
+  "id": 260,
+  "slug": "cuantos-partidos-padel-semana-sin-sobrecarga",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "entrenamiento-lesiones-mantenimiento",
+  "title": "Cuántos Partidos de Pádel Jugar por Semana sin Sobreentrenar",
+  "metaDescription": "Guía técnica verificada sobre cuántos partidos de pádel jugar por semana sin sobreentrenar: explicación paso a paso, errores habituales, tabla práctica.",
+  "primaryKeyword": "cuantos dias a la semana jugar al padel sin lesionarse",
+  "secondaryKeywords": [
+    "cuantos dias a la semana jugar al padel sin lesionarse padel",
+    "guia cuantos dias a la semana jugar al padel sin lesionarse",
+    "garmin forerunner 165 recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver cuantos dias a la semana jugar al padel sin lesionarse con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Garmin Forerunner 165",
+    "Theragun Relief"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "2–3 partidos/semana (amateur) · 3–4 (entrenado)",
+    "idealShapeOrBalance": "48 h de recuperación entre partidos intensos",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Jugar dos días seguidos sin base de fuerza multiplica el riesgo de epicondilitis y tendinitis de Aquiles.",
+    "keyAlert": "La lesión por sobreuso rara vez avisa el primer día; aparece cuando acumulas 4+ partidos sin descanso ni fuerza."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1208,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para la mayoría de jugadores amateurs, la frecuencia segura es de 2 a 3 partidos de pádel por semana, dejando al menos 48 horas de descanso entre sesiones intensas. Si estás bien preparado físicamente y complementas con 2 días de entrenamiento de fuerza preventiva, puedes subir a 4 partidos semanales sin sobrecargar tendones ni articulaciones.",
+  "comparisonTable": {
+    "caption": "Frecuencia semanal recomendada de pádel según nivel físico y recuperación",
+    "headers": [
+      "Perfil del Jugador",
+      "Partidos / Semana",
+      "Descanso Mínimo",
+      "Trabajo Complementario",
+      "Riesgo de Sobrecarga"
+    ],
+    "rows": [
+      [
+        "Iniciación / Sedentario",
+        "1 – 2 partidos",
+        "72 horas entre partidos",
+        "Movilidad y caminar",
+        "Bajo si no dobla días"
+      ],
+      [
+        "Amateur Habitual (1–3 años)",
+        "2 – 3 partidos",
+        "48 horas entre partidos",
+        "1–2 sesiones fuerza básica",
+        "Bajo-Medio bien gestionado"
+      ],
+      [
+        "Intermedio-Avanzado Entrenado",
+        "3 – 4 partidos (o 3 + 1 clase)",
+        "24–48 h según intensidad",
+        "2 días fuerza + descarga",
+        "Controlable con sueño y dieta"
+      ],
+      [
+        "Jugador 5+ partidos sin fuerza",
+        "5 – 7 partidos",
+        "Insuficiente (< 24 h)",
+        "Nulo",
+        "Muy alto (codo, Aquiles, rodilla)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garmin Forerunner 165",
+      "badge": "Control de Carga y Recuperación",
+      "bestFor": "Jugadores que quieren medir su carga cardiovascular real, calidad de sueño y tiempo de recuperación entre partidos",
+      "weightGrams": "39 g",
+      "shapeAndBalance": "Reloj deportivo ligero AMOLED · Sensor FC",
+      "materialOrTech": "Monitorización Body Battery · Tiempo de recuperación · Frecuencia cardíaca",
+      "priceRange": "220 – 270 € / $",
+      "keySpecs": [
+        "Estimación automática de horas de recuperación tras cada partido",
+        "Medición de Body Battery y calidad del sueño nocturno",
+        "Muy ligero (39 g) para no molestar la muñeca al volear",
+        "Perfil de deportes de raqueta y actividad diaria"
+      ],
+      "pros": [
+        "Te avisa objetivamente cuándo estás fatigado y conviene descansar",
+        "Peso pluma que ni notas jugando con la mano no dominante",
+        "Autonomía de más de una semana sin cargar"
+      ],
+      "cons": [
+        "Inversión alta si solo buscas un reloj básico",
+        "No mide la carga mecánica específica del tendón del codo"
+      ],
+      "analysis": "El Garmin Forerunner 165 es una herramienta excelente para jugadores que encadenan tres o cuatro partidos semanales y no saben cuándo están rozando el sobreentrenamiento. Sus métricas de tiempo de recuperación, variabilidad de frecuencia cardíaca (VFC) y calidad de sueño te muestran con datos reales si llegas recuperado al partido del jueves o si conviene descansar.",
+      "queryES": "Garmin Forerunner 165 reloj",
+      "queryUS": "Garmin Forerunner 165 watch"
+    },
+    {
+      "name": "Theragun Relief",
+      "badge": "Descarga Muscular Preventiva",
+      "bestFor": "Jugadores de 3–4 partidos semanales que quieren soltar gemelos y antebrazo en casa tras jugar",
+      "weightGrams": "620 g",
+      "shapeAndBalance": "Mango triangular · Amplitud 10 mm",
+      "materialOrTech": "Percusión suave QuietForce · 3 cabezales",
+      "priceRange": "135 – 160 € / $",
+      "keySpecs": [
+        "Percusión controlada de 10 mm apta para uso frecuente",
+        "Mango ergonómico para llegar a espalda, gemelos y hombro",
+        "Cabezal amortiguador blando incluido",
+        "Funcionamiento muy silencioso"
+      ],
+      "pros": [
+        "Acelera la sensación de piernas frescas entre partidos",
+        "Muy fácil de usar 5 minutos en el sofá después de cenar",
+        "Seguro para músculos cargados sin provocar dolor"
+      ],
+      "cons": [
+        "No sustituye al descanso ni al trabajo de fuerza",
+        "Precio superior a modelos mini genéricos"
+      ],
+      "analysis": "Cuando juegas tres veces por semana, acumular rigidez en gemelos, cuádriceps y antebrazo es cuestión de días. Dedicar cinco minutos tras cada partido con la Theragun Relief ayuda a relajar la musculatura tensa y mejora la circulación local para llegar más suelto a la siguiente sesión.",
+      "queryES": "Theragun Relief pistola masaje",
+      "queryUS": "Theragun Relief massage gun"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-las-48-horas",
+      "heading": "La regla de las 48 horas: qué necesitan tus tendones tras un partido",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores miden su cansancio únicamente por las agujetas o la respiración, pero en el pádel los tejidos que más tardan en recuperarse no son los músculos, sino los tendones (codo, manguito rotador del hombro, tendón rotuliano y tendón de Aquiles). Tras un partido intenso de 90 minutos con decenas de frenadas y remates, el colágeno de los tendones necesita entre 36 y 48 horas para completar su síntesis y reparación.",
+        "Si juegas lunes, martes y miércoles seguidos sin descanso intermedio, entras a la pista del miércoles con microdaños acumulados. Al principio no duele porque el calentamiento lo enmascara, pero tras tres o cuatro semanas manteniendo ese ritmo aparece la típica tendinitis que te obliga a parar dos meses."
+      ],
+      "bullets": [
+        "Músculo: se recupera en 24–36 horas con buen sueño y proteína.",
+        "Tendón y cartílago: necesitan 48 horas reales de descarga entre picos.",
+        "Alternar días: jugar lunes, miércoles y viernes es mucho más seguro que viernes, sábado y domingo."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Si por trabajo solo puedes jugar el fin de semana, evita encadenar un partido intenso sábado mañana y otro domingo mañana sin haber entrenado fuerza entre semana; sustituye uno por una clase técnica más suave."
+      }
+    },
+    {
+      "id": "senales-de-sobrecarga",
+      "heading": "Señales tempranas de que estás jugando demasiados partidos",
+      "level": 2,
+      "paragraphs": [
+        "Tu cuerpo avisa mucho antes de romperse. La primera señal es la rigidez matutina: notar el talón de Aquiles tirante los primeros pasos al levantarte de la cama, o sentir un pinchazo leve en la cara externa del codo al levantar una botella de agua o girar un pomo.",
+        "La segunda señal es la pérdida de frescura en pista: piernas pesadas desde el segundo set, lentitud al bajar a por bolas bajas y mayor irritabilidad o falta de concentración en puntos importantes. Si notas dos de estas señales durante más de una semana, reduce inmediatamente a un partido semanal durante diez días."
+      ]
+    },
+    {
+      "id": "fuerza-para-jugar-mas",
+      "heading": "El secreto para pasar de 2 a 4 partidos sin lesionarte: entrenar fuerza",
+      "level": 2,
+      "paragraphs": [
+        "Existe una paradoja muy clara en el pádel amateur: quien solo juega partidos nunca prepara su cuerpo para soportar los partidos. Jugar al pádel no fortalece de forma equilibrada los tendones; al contrario, desgasta siempre los mismos patrones asimétricos.",
+        "Introducir dos sesiones cortas de 30 minutos semanales de fuerza en casa o gimnasio (sentadillas o zancadas para rodillas, elevaciones de talón en escalón para gemelos/Aquiles y trabajo con goma o FlexBar para antebrazo y hombro) multiplica la tolerancia de tus tejidos y te permite jugar 3 o 4 veces por semana con total seguridad."
+      ]
+    },
+    {
+      "id": "papel-del-material-y-sueno",
+      "heading": "Cómo influyen la pala, las zapatillas y el sueño en tu límite semanal",
+      "level": 2,
+      "paragraphs": [
+        "Tu límite semanal también depende de tu equipamiento. Jugar 4 partidos por semana con una pala diamante de 375 gramos y unas zapatillas con la suela vencida duplica el estrés articular frente a hacerlo con una pala de balance medio-bajo y calzado específico en buen estado.",
+        "Por último, dormir menos de 6 horas y media la noche posterior a un partido nocturno (algo muy habitual cuando terminas de jugar a las 22:30) reduce drásticamente la capacidad de reparación tisular. Si juegas tarde, cena ligero y respeta el descanso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo planificar tu semana ideal de pádel",
+    "paragraphs": [
+      "Un esquema ganador para el jugador amateur que quiere progresar sin lesionarse consiste en 2 partidos competitivos (por ejemplo, martes y sábado) más 1 día de clase técnica o peloteo controlado (jueves), complementado con 2 días breves de fuerza preventiva.",
+      "Si utilizas un reloj deportivo para controlar tu recuperación o una pistola de masaje para descargar piernas tras jugar, úsalos como guía para escuchar mejor a tu cuerpo, nunca como excusa para ignorar un dolor articular agudo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es malo jugar al pádel dos días seguidos?",
+      "answer": "De forma puntual en un torneo de fin de semana no pasa nada si estás en buena forma física. El problema aparece cuando conviertes en rutina jugar 2 o 3 días seguidos todas las semanas sin descanso ni entrenamiento de fuerza."
+    },
+    {
+      "question": "¿Cuántos partidos a la semana puede jugar alguien de más de 45 años?",
+      "answer": "Con una buena base de fuerza y calentamiento previo de 10 minutos, 2 a 3 partidos semanales espaciados cada 48–72 horas es una frecuencia muy saludable y sostenible a cualquier edad."
+    },
+    {
+      "question": "¿Cuenta igual una clase de pádel que un partido intenso?",
+      "answer": "No exactamente. En una clase dirigida se trabaja más la técnica y el volumen de golpes de brazo, pero hay menos frenadas máximas y menos estrés competitivo en las piernas que en un partido a tres sets."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-recuperacion-lesiones-padel",
+    "theraband-flexbar-epicondilitis-padel-analisis",
+    "epicondilitis-codo-tenista-padel-rehabilitacion",
+    "calentamiento-10-minutos-antes-jugar-padel"
+  ]
+}

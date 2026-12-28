@@ -1,0 +1,195 @@
+{
+  "id": 60,
+  "slug": "reglamento-oficial-padel-fip-resumen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-tactica-reglamento",
+  "title": "Reglamento Oficial de Pádel FIP: Medidas, Red y Reglas Clave",
+  "metaDescription": "Guía técnica verificada sobre reglamento oficial de pádel fip: explicación paso a paso, errores habituales, tabla práctica y equipamiento recomendado para pád",
+  "primaryKeyword": "reglamento oficial de padel fip medidas y reglas",
+  "secondaryKeywords": [
+    "reglamento oficial de padel fip medidas y reglas padel",
+    "guia reglamento oficial de padel fip medidas y reglas",
+    "bullpadel next pro recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver reglamento oficial de padel fip medidas y reglas con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Bullpadel Next Pro",
+    "Head Padel Pro"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "Pista 20 x 10 m · Red 0,88–0,92 m",
+    "idealShapeOrBalance": "Saque bajo cintura · Punto de Oro opcional",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Conocer las reglas de invasión y saque evita discusiones y frenazos bruscos innecesarios junto a la red.",
+    "keyAlert": "En el saque, el primer bote tras la línea debe ser en tu campo y el impacto por debajo o a la altura de la cintura."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1132,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según el reglamento oficial de la FIP, la pista de pádel mide 20 metros de largo por 10 de ancho, la red tiene 0,88 m de altura en el centro y 0,92 m en los postes, y el saque se ejecuta dejando botar la pelota detrás de la línea de servicio e impactándola a la altura de la cintura o por debajo hacia el cuadro diagonal contrario.",
+  "comparisonTable": {
+    "caption": "Medidas y reglas clave del reglamento oficial FIP de pádel",
+    "headers": [
+      "Elemento / Regla",
+      "Medida o norma oficial FIP",
+      "Detalle clave en partido"
+    ],
+    "rows": [
+      [
+        "Dimensiones de la pista",
+        "20 m largo x 10 m ancho",
+        "Dividida en dos campos de 10 x 10 m"
+      ],
+      [
+        "Altura de la red",
+        "0,88 m centro · 0,92 m postes",
+        "Tolerancia máxima de ±0,5 cm en postes"
+      ],
+      [
+        "Paredes de fondo y laterales",
+        "Fondo 4 m (3 m cristal + 1 m malla)",
+        "Laterales escalonadas de 4 m a 3 m y malla"
+      ],
+      [
+        "Saque reglamentario",
+        "Bote detrás de línea · Impacto <= cintura",
+        "Si bota en cuadro y toca malla antes del 2º bote: falta"
+      ],
+      [
+        "Puntuación",
+        "15, 30, 40, Ventaja o Punto de Oro",
+        "Tie-break a 7 puntos con diferencia de 2"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bullpadel Next Pro",
+      "badge": "Pelota Oficial Competición",
+      "bestFor": "Partidos y torneos que buscan bote homogéneo y velocidad reglamentaria FIP",
+      "weightGrams": "56–59,4 g (peso FIP)",
+      "shapeAndBalance": "Presión homologada para competición",
+      "materialOrTech": "Fieltro sintético de alta calidad + núcleo de caucho",
+      "priceRange": "6 – 8,5 € / $ (bote de 3)",
+      "keySpecs": [
+        "Cumple medidas, peso y rebote exigidos por la normativa",
+        "Velocidad equilibrada entre pistas rápidas y lentas",
+        "Buena visibilidad del fieltro amarillo óptico",
+        "Excelente durabilidad de pelo"
+      ],
+      "pros": [
+        "Bote muy predecible desde el primer juego",
+        "No se vuelve incontrolable en pistas rápidas",
+        "Buena relación durabilidad-precio"
+      ],
+      "cons": [
+        "En invierno muy frío puede parecer algo más lenta que una Pro S+",
+        "Como todas, pierde presión tras 3 partidos sin presurizador"
+      ],
+      "analysis": "Las Bullpadel Next Pro encajan con el estándar de competición que busca la FIP: ni excesivamente rápidas como para impedir el juego táctico, ni pesadas en exceso. Ofrecen un rebote regular en cristal y malla para entrenar y competir en condiciones oficiales.",
+      "queryES": "Bullpadel Next Pro pelotas padel",
+      "queryUS": "Bullpadel Next Pro padel balls"
+    },
+    {
+      "name": "Head Padel Pro",
+      "badge": "Clásico de Control en Torneos",
+      "bestFor": "Jugadores que prefieren un ritmo de bola controlado y preciso en pista",
+      "weightGrams": "56,7–58,5 g",
+      "shapeAndBalance": "Presión estándar homologada",
+      "materialOrTech": "Núcleo reforzado + fieltro de alto control",
+      "priceRange": "6 – 8 € / $ (bote de 3)",
+      "keySpecs": [
+        "Control de bote sobresaliente en globos y bandejas",
+        "Fieltro resistente de tacto suave",
+        "Homologada para torneos oficiales",
+        "Disponible en cajones de club y botes individuales"
+      ],
+      "pros": [
+        "Muy fácil de controlar en pistas exteriores rápidas",
+        "Tacto cómodo en el impacto con la pala",
+        "Predecible en el rebote contra la pared"
+      ],
+      "cons": [
+        "Algo más lenta que la versión S+ en invierno",
+        "Requiere presurizador para pasar de 3 partidos"
+      ],
+      "analysis": "La Head Padel Pro es sinónimo de pádel clásico y táctico. Permite intercambios largos, chiquitas precisas y globos medidos sin que la pelota salga disparada de forma exagerada, cumpliendo estrictamente los parámetros de rebote oficiales.",
+      "queryES": "Head Padel Pro pelotas padel",
+      "queryUS": "Head Padel Pro balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-del-saque-que-mas-dudas-generan",
+      "heading": "El saque reglamentario: cintura, pies, malla y 'let'",
+      "level": 2,
+      "paragraphs": [
+        "El saque concentra la mayoría de discusiones en partidos de club. El sacador debe estar con ambos pies detrás de la línea de servicio, dejar botar la pelota en el suelo (sin lanzarla hacia arriba para golpear de volea) e impactarla a la altura de la cintura o por debajo. Al menos un pie debe mantener contacto con el suelo en el momento del golpeo, y está prohibido pisar la línea o invadir el cuadro antes de tocar la bola.",
+        "Si la pelota bota en el cuadro diagonal correcto y después toca la malla metálica antes de dar el segundo bote, es falta (o doble falta si era el segundo saque). Si toca la red en el vuelo, bota dentro y luego toca el cristal, es 'let' (se repite el saque); pero si tras tocar la red bota dentro y da en la malla metálica antes del segundo bote, es falta directa."
+      ],
+      "bullets": [
+        "El resto nunca puede golpearse de volea: debe botar obligatoriamente antes.",
+        "Si el sacador falla la bola al intentar golpearla (abanico), cuenta como falta."
+      ]
+    },
+    {
+      "id": "red-invasion-y-juego-exterior",
+      "heading": "Tocar la red, invadir el campo contrario y juego fuera de pista",
+      "level": 2,
+      "paragraphs": [
+        "Ningún jugador, su pala ni su ropa pueden tocar la red, los postes ni el suelo del campo contrario mientras la pelota está en juego. Sin embargo, sí puedes pasar la pala por encima de la red DESPUÉS de haber golpeado la pelota en tu propio campo, siempre que no toques la cinta ni la red, o cuando rematas una bola que ya ha botado en tu campo y vuelve por efecto hacia el lado rival (en ese caso puedes golpearla aunque esté ya sobre el campo contrario, sin tocar la red).",
+        "Si el partido autoriza juego exterior (cuando hay zona de seguridad fuera de las puertas), puedes salir de la pista para devolver un remate por 3 antes de su segundo bote, e incluso devolverla pasando por fuera del poste de la red siempre que no toques la estructura."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Si la pelota golpea en un foco, techo o viga superior, es punto perdido inmediatamente para quien la golpeó, aunque haya botado antes en campo rival."
+      }
+    },
+    {
+      "id": "puntuacion-tie-break-y-cambio-campo",
+      "heading": "Puntuación, Punto de Oro y cambios de lado",
+      "level": 2,
+      "paragraphs": [
+        "Los juegos se cuentan igual que en tenis (15, 30, 40 y juego), con Tie-Break a 7 puntos (con diferencia de 2) si se llega a 6-6 en el set. En competiciones que aplican el Punto de Oro al llegar a 40-40, la pareja restadora elige a qué lado (drive o revés) se realiza el saque decisivo.",
+        "Los cambios de campo se hacen al finalizar el primer juego de cada set y posteriormente en todos los juegos impares acumulados (3, 5, 7...), además de cada 6 puntos durante un Tie-Break."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Material homologado: qué exige la normativa en pala y calzado",
+    "paragraphs": [
+      "Para jugar torneos federados o ligas oficiales, tu pala no puede superar los 45,5 cm de largo, 26 cm de ancho y 38 mm de perfil, y debe llevar obligatoriamente cordón de seguridad en el puño (de máximo 35 cm) colocado en la muñeca durante todo el punto.",
+      "En cuanto a pelotas y calzado, utiliza siempre pelotas específicas de pádel presurizadas y zapatillas con suela que no marque ni dañe el césped artificial del club."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué pasa si la pelota da en la esquina entre cristal y malla?",
+      "answer": "Si impacta en el marco metálico que separa el cristal de la malla o en el escalón superior de la pared de 3 a 4 metros y sale despedida de forma anómala, en el reglamento FIP sigue siendo válida si fue en la cara interior reglamentaria (salvo que toque el borde superior exterior)."
+    },
+    {
+      "question": "¿Es falta si la pelota toca mi ropa o mi cuerpo?",
+      "answer": "Sí. Si la pelota en juego toca cualquier parte de tu cuerpo, gorra o ropa (salvo la pala) antes de botar o sin haber tocado antes tu pala, pierdes el punto inmediatamente."
+    },
+    {
+      "question": "¿Puedo golpear la pelota dos veces seguidas en el mismo swing?",
+      "answer": "Solo es legal si se produce de forma involuntaria en un único movimiento continuo del brazo. Hacer dos golpes intencionados o acompañar la pelota empujándola ('cuchara') es falta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-entrenamiento-pista-padel",
+    "ropa-tecnica-padel-transpirable-bolsillo-pelotas",
+    "empunadura-continental-padel-como-agarrar",
+    "como-hacer-la-bandeja-padel-paso-a-paso",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

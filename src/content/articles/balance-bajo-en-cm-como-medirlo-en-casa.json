@@ -1,0 +1,203 @@
+{
+  "id": 246,
+  "slug": "balance-bajo-en-cm-como-medirlo-en-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "palas-control-punto-dulce",
+  "title": "Cómo Medir el Balance Real de tu Pala en Casa (en cm)",
+  "metaDescription": "Guía técnica verificada sobre cómo medir el balance real de tu pala en casa (en cm): explicación paso a paso, errores habituales, tabla práctica y equipamiento para pádel.",
+  "primaryKeyword": "como medir el balance de una pala de padel en casa",
+  "secondaryKeywords": [
+    "como medir el balance de una pala de padel en casa padel",
+    "guia como medir el balance de una pala de padel en casa",
+    "nox ml10 pro cup recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como medir el balance de una pala de padel en casa con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Nox ML10 Pro Cup",
+    "Bullpadel Ionic Control"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "355–375 g",
+    "idealShapeOrBalance": "Bajo (< 25,5 cm) · Medio (25,5–26,5 cm) · Alto (> 26,5 cm)",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Medir el balance tras poner overgrips y protector evita jugar sin saberlo con una pala demasiado cabezona.",
+    "keyAlert": "Una pala de 45,5 cm de largo total cambia su centro de gravedad 0,5 cm hacia arriba con un solo protector grueso."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1211,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir el balance real de tu pala en casa, colócala en equilibrio horizontal sobre el canto de una mesa o un objeto cilíndrico fino (como un rotulador) hasta que no se incline hacia ningún lado. Marca ese punto exacto y mide con una cinta métrica la distancia en centímetros desde la base inferior del tapón del puño hasta la marca: menos de 25,5 cm es balance bajo; entre 25,5 y 26,5 cm es medio; más de 26,5 cm es alto.",
+  "comparisonTable": {
+    "caption": "Escala de referencia del balance real medido desde el tapón (en cm)",
+    "headers": [
+      "Tipo de Balance",
+      "Medida desde el Tapón",
+      "Forma Habitual",
+      "Sensación en Mano",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Balance Bajo",
+        "24,5 – 25,4 cm",
+        "Redonda",
+        "Muy ligera y rápida de muñeca",
+        "Control, defensa y prevención de codo"
+      ],
+      [
+        "Balance Medio",
+        "25,5 – 26,4 cm",
+        "Lágrima / Híbrida",
+        "Equilibrada en red y fondo",
+        "Juego polivalente de derecha o revés"
+      ],
+      [
+        "Balance Alto",
+        "26,5 – 27,8 cm",
+        "Diamante",
+        "Cabezona, con mucha inercia arriba",
+        "Pegadores avanzados y rematadores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nox ML10 Pro Cup",
+      "badge": "Referencia Histórica Balance Bajo",
+      "bestFor": "Jugadores que buscan comprobar qué se siente con un balance bajo real y punto dulce enorme",
+      "weightGrams": "360–375 g",
+      "shapeAndBalance": "Redonda · Balance bajo (~25 cm)",
+      "materialOrTech": "Fibra de vidrio metalizada · HR3 Core · Marco carbono",
+      "priceRange": "120 – 175 € / $",
+      "keySpecs": [
+        "Molde redondo clásico de Miguel Lamperti",
+        "Goma HR3 de alta densidad con gran salida de bola",
+        "Balance contenido cerca del puño para máxima agilidad",
+        "Cordón reemplazable Smartstrap"
+      ],
+      "pros": [
+        "Manejabilidad extraordinaria en bloqueos y salidas de pared",
+        "Casi nula fatiga de muñeca gracias a su centro de gravedad bajo",
+        "Durabilidad contrastada año tras año"
+      ],
+      "cons": [
+        "Menor pegada bruta en remates planos que una pala diamante",
+        "Caras lisas en la versión clásica (existe versión Rough Surface)"
+      ],
+      "analysis": "La Nox ML10 Pro Cup es el ejemplo de libro de lo que significa un balance bajo bien ejecutado. Aunque su peso estándar ronda los 365 gramos, al situar el centro de masas alrededor de los 25 cm desde el tapón, se siente muchísimo más ligera y rápida que una pala de lágrima o diamante del mismo gramaje.",
+      "queryES": "Nox ML10 Pro Cup pala padel",
+      "queryUS": "Nox ML10 Pro Cup padel racket"
+    },
+    {
+      "name": "Bullpadel Ionic Control",
+      "badge": "Balance Bajo Tacto Medio",
+      "bestFor": "Jugadores intermedios que quieren balance bajo con un tacto algo más firme y rugosidad",
+      "weightGrams": "365–375 g",
+      "shapeAndBalance": "Redonda · Balance bajo (~25 cm)",
+      "materialOrTech": "Glaphite · MultiEva · 3D Grain · XForce",
+      "priceRange": "115 – 165 € / $",
+      "keySpecs": [
+        "Caras híbridas Glaphite con carbono y fibra de vidrio",
+        "Núcleo MultiEva de doble densidad",
+        "Rugosidad 3D Grain en ambas caras",
+        "Molde redondo manejable"
+      ],
+      "pros": [
+        "Gran precisión en globos y voleas colocadas",
+        "Mueve la cabeza con mucha rapidez en la red",
+        "Excelente relación calidad-precio"
+      ],
+      "cons": [
+        "Sin Hesacore ni contrapesos de serie",
+        "Exige acelerar el brazo en el remate definitivo"
+      ],
+      "analysis": "Al igual que la ML10, la Bullpadel Ionic Control mantiene su centro de gravedad en torno a los 25 centímetros, lo que garantiza una defensa ágil sin sobrecargar el antebrazo. Su mezcla Glaphite le da un punto extra de firmeza en la red para jugadores que prefieren menos rebote.",
+      "queryES": "Bullpadel Ionic Control pala padel",
+      "queryUS": "Bullpadel Ionic Control padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodo-paso-a-paso",
+      "heading": "Método exacto para medir el balance de tu pala en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas ninguna máquina profesional ni herramientas especiales para saber dónde está exactamente el centro de gravedad de tu pala. Solo necesitas una mesa con el borde recto (o un tubo cilíndrico fino como un rotulador apoyado en una superficie plana) y una cinta métrica o regla larga.",
+        "Apoya la pala de plano sobre el borde de la mesa con el puño sobresaliendo hacia fuera y ve deslizándola milímetro a milímetro hasta encontrar el punto exacto donde se mantiene en equilibrio horizontal durante un par de segundos antes de caer. Mide la distancia desde el extremo inferior del tapón hasta ese borde: esa cifra en centímetros es tu balance real."
+      ],
+      "bullets": [
+        "Mide siempre desde la base del tapón del puño (punto 0 cm).",
+        "Haz dos mediciones: una sin accesorios y otra con tu overgrip y protector puestos.",
+        "Comprueba el largo estándar de la pala (normalmente 45,5 cm)."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Si compras una pala nueva en tienda o por internet, pésala y mídele el balance antes de quitar el plástico del puño si quieres verificar si coincide con tu unidad ideal."
+      }
+    },
+    {
+      "id": "como-cambia-con-overgrips-y-protector",
+      "heading": "Cómo alteran el balance los overgrips, el Hesacore y el protector",
+      "level": 2,
+      "paragraphs": [
+        "El balance que declara el fabricante en la ficha técnica corresponde a la pala desnuda, tal como sale de fábrica. Sin embargo, nadie juega con la pala tal cual: en cuanto añades un protector en el marco superior y uno o dos overgrips en el mango, estás modificando físicamente la distribución de masas.",
+        "Un protector de plástico estándar pesa entre 7 y 10 gramos colocados a unos 40 cm del tapón, lo que sube el balance entre 0,4 y 0,7 cm hacia la cabeza y hace la pala notablemente más cabezona. Por el contrario, añadir un overgrip (5–6 g) o un Hesacore en el puño baja el balance entre 0,3 y 0,5 cm hacia la mano."
+      ]
+    },
+    {
+      "id": "por-que-importa-mas-que-el-peso",
+      "heading": "Por qué el balance importa a veces más que los gramos totales",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común escuchar a jugadores decir que una pala de 365 gramos les pesa muchísimo más que otra de 372 gramos. La explicación física está en el momento de inercia: cuanto más lejos de tu mano se encuentre el centro de masa (balance alto de 27 cm), mayor palanca ejerce contra tu muñeca en cada frenada o cambio de dirección.",
+        "Por eso, si sufres molestias en el codo o notas que llegas tarde a las voleas rápidas, bajar el balance medio centímetro quitando un protector pesado o añadiendo peso en el puño suele aportar más alivio que buscar una pala simplemente más ligera."
+      ]
+    },
+    {
+      "id": "como-ajustar-balance-en-casa",
+      "heading": "Cómo corregir un balance demasiado alto sin cambiar de pala",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una pala que sientes algo cabezona y quieres volverla más manejable, tienes tres soluciones sencillas. La primera es sustituir un protector grueso de TPU por uno transparente ultrafino (o retirarlo si juegas con cuidado), ahorrando 5–7 gramos en la punta.",
+        "La segunda es instalar un grip ergonómico como Hesacore o un segundo overgrip para sumar masa cerca de la mano. Y la tercera, usada por muchos profesionales, es colocar tiras de plomo o tungsteno adhesivo justo encima del tapón del puño (bajo el overgrip) para bajar el balance manteniendo la estabilidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué balance elegir en tu próxima pala según tu estilo",
+    "paragraphs": [
+      "Si juegas en la derecha, priorizas la defensa, sufres de epicondilitis o llevas menos de dos años jugando, busca un balance bajo real por debajo de los 25,5 cm. Te permitirá reaccionar mucho antes en la red y llegar fresco al tercer set.",
+      "Si eres un jugador polivalente cómodo en ambos lados, la franja de 25,5 a 26,3 cm ofrece el equilibrio perfecto. Reserva los balances superiores a 26,5 cm únicamente para perfiles ofensivos con buena técnica de remate y brazo entrenado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el balance ideal para evitar la epicondilitis?",
+      "answer": "Un balance bajo o medio-bajo situado entre 24,5 y 25,5 cm medidos desde el tapón. Al acercar el peso a la mano, se reduce la palanca que castiga los tendones extensores del antebrazo."
+    },
+    {
+      "question": "¿Cuánto sube el balance al poner un protector de marco?",
+      "answer": "Un protector estándar de 7 a 9 gramos suele subir el balance entre 0,4 y 0,6 centímetros hacia la cabeza, lo que equivale aproximadamente a notar la pala como si pesara 10 o 12 gramos más al moverla."
+    },
+    {
+      "question": "¿Todas las palas redondas tienen balance bajo?",
+      "answer": "La gran mayoría sí (entre 24,5 y 25,5 cm), pero existen excepciones de palas redondas de potencia o con refuerzos en la cabeza que alcanzan balances medios de 26 cm. Por eso siempre conviene medirlo en casa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-palas-padel-control",
+    "mejores-palas-padel-epicondilitis-codo",
+    "nox-ml10-pro-cup-analisis",
+    "mejores-palas-padel-mujer",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

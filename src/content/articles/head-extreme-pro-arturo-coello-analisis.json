@@ -1,0 +1,222 @@
+{
+  "id": 208,
+  "slug": "head-extreme-pro-arturo-coello-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "palas-potencia-ataque",
+  "title": "Head Extreme Pro: Análisis de la Pala de Potencia Head",
+  "metaDescription": "Análisis real de Head Extreme Pro: peso, balance alto, goma Power Foam, pros y contras en pista, comparativa con Head Extreme Motion y Bullpadel Hack 04 en Amazon.",
+  "primaryKeyword": "head extreme pro analisis",
+  "secondaryKeywords": [
+    "head extreme pro analisis amazon",
+    "Head Extreme Pro opiniones",
+    "comparativa head extreme pro y head extreme motion"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar head extreme pro analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Head Extreme Pro",
+    "Head Extreme Motion",
+    "Bullpadel Hack 04"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "370 g",
+    "idealShapeOrBalance": "Diamante · Balance alto (272 mm)",
+    "recommendedLevel": "Avanzado / Competición",
+    "armSafetyTip": "Sus 370 gramos y balance en cabeza exigen buen tono muscular en hombro y antebrazo; si prefieres moverla más rápido, valora la Extreme Motion de 360 g.",
+    "keyAlert": "No es una pala ligera: al añadir overgrip y protector supera fácilmente los 382–385 g, multiplicando la inercia en la red."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1497,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Head Extreme Pro es la pala de diamante más potente de Head, diseñada para jugadores avanzados que buscan remates demoledores y peso de bola en la red. Con 370 gramos, balance de 272 mm, tecnología Auxetic y espuma Power Foam, genera una pegada espectacular sin resultar tan seca como otras palas de carbono duro, aunque exige buena preparación física en defensa.",
+  "comparisonTable": {
+    "caption": "Head Extreme Pro frente a Head Extreme Motion y Bullpadel Hack 04",
+    "headers": [
+      "Modelo",
+      "Peso Real",
+      "Forma / Balance",
+      "Caras y Goma",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Head Extreme Pro",
+        "370 g",
+        "Diamante · Balance alto (272 mm)",
+        "Carbono híbrido · Power Foam · Auxetic",
+        "Pegador avanzado que busca masa y potencia fácil"
+      ],
+      [
+        "Head Extreme Motion",
+        "360 g",
+        "Diamante · Balance medio-alto (268 mm)",
+        "Carbono híbrido · Power Foam · Auxetic",
+        "Atacante intermedio-avanzado que busca más agilidad"
+      ],
+      [
+        "Bullpadel Hack 04",
+        "365–375 g",
+        "Diamante híbrido · Balance medio-alto",
+        "Tricarbon · MultiEva · Total Channel",
+        "Jugador ofensivo que quiere aerodinámica y tacto más seco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Extreme Pro",
+      "badge": "Protagonista · Análisis Completo",
+      "bestFor": "Jugadores de revés de nivel avanzado y pegadores que buscan máxima inercia en remates y voleas pesadas",
+      "weightGrams": "370 g",
+      "shapeAndBalance": "Diamante · Balance alto (272 mm)",
+      "materialOrTech": "Superficie híbrida carbono/vidrio · Power Foam · Auxetic · Soft Butt Cap · Extreme Spin",
+      "priceRange": "185 – 265 € / $",
+      "keySpecs": [
+        "Peso de 370 g y balance a 272 mm para máxima palanca aérea",
+        "Tecnología Auxetic que optimiza la respuesta según la fuerza del golpe",
+        "Núcleo Power Foam de alta reactividad y tacto elástico",
+        "Tapón Soft Butt Cap que filtra vibraciones en el puño"
+      ],
+      "pros": [
+        "Potencia descomunal en remates planos, por tres y bajadas de pared",
+        "Tacto más amable y con mayor salida que palas de goma EVA dura",
+        "Muy estable cuando bloqueas golpes fuertes gracias a su masa"
+      ],
+      "cons": [
+        "Pesa 370 g de serie: lenta de mover si llegas tarde en defensa",
+        "El rugoso tipo calcomanía Extreme Spin es discreto frente a acabados arenosos"
+      ],
+      "analysis": "La Head Extreme Pro (la pala asociada al juego explosivo de Arturo Coello en su gama comercial) tiene una personalidad muy definida dentro del segmento de potencia: en lugar de recurrir a una goma durísima imposible de mover para el jugador amateur, combina un molde diamante cabezón de 370 gramos con el núcleo Power Foam y la cara híbrida de carbono y vidrio. ¿Qué significa esto en la cancha? Que cuando armas el brazo arriba en el remate o en una víbora tensa, la inercia de la cabeza hace gran parte del trabajo y la espuma despide la bola con una velocidad asombrosa sin dejarte el codo vibrando. En la volea, su peso transmite mucha autoridad hacia la reja con un gesto corto. Sin embargo, esos 370 gramos con balance a 272 mm pasan factura en el fondo de la pista si no tienes piernas activas y buen tono en el antebrazo: en bolas bajas rápidas al cristal lateral cuesta un poco más levantar la punta de la pala a tiempo. El tapón blando Soft Butt Cap cumple muy bien amortiguando el agarre, haciendo que sea una de las palas cabezonas más cómodas de golpear si tienes brazo para moverla.",
+      "queryES": "Head Extreme Pro pala padel",
+      "queryUS": "Head Extreme Pro padel racket"
+    },
+    {
+      "name": "Head Extreme Motion",
+      "badge": "Alternativa Más Manejable",
+      "bestFor": "Jugadores de nivel intermedio-alto que quieren el molde Extreme pero con 10 gramos menos",
+      "weightGrams": "360 g",
+      "shapeAndBalance": "Diamante · Balance medio-alto (268 mm)",
+      "materialOrTech": "Superficie híbrida · Power Foam · Auxetic · Soft Butt Cap",
+      "priceRange": "170 – 245 € / $",
+      "keySpecs": [
+        "10 gramos más ligera que la versión Pro (360 g)",
+        "Balance ligeramente más contenido (268 mm)",
+        "Misma tecnología Auxetic y espuma Power Foam",
+        "Mayor velocidad de reacción en choques de volea"
+      ],
+      "pros": [
+        "Mucho más fácil de mover en defensa y duelos rápidos en red",
+        "Conserva un 85–90% de la potencia de la Pro",
+        "Menor fatiga en partidos largos a tres sets"
+      ],
+      "cons": [
+        "Un punto menos de masa bruta en bloqueos pesados",
+        "Menor inercia si eres rematador puro de 1,90 m"
+      ],
+      "analysis": "La comparación entre Head Extreme Pro y Head Extreme Motion es obligatoria antes de comprar. Comparten exactamente los mismos materiales y tecnologías, pero esos 10 gramos menos y 4 mm menos de balance en la Motion marcan una diferencia enorme para el jugador amateur. Si no estás acostumbrado a palas de 380+ gramos con overgrip, la Extreme Motion te permitirá acelerar más rápido el brazo y defender mucho mejor sin perder pegada.",
+      "queryES": "Head Extreme Motion pala padel",
+      "queryUS": "Head Extreme Motion padel racket"
+    },
+    {
+      "name": "Bullpadel Hack 04",
+      "badge": "Alternativa Más Aerodinámica",
+      "bestFor": "Atacantes que buscan un tacto algo más firme (Tricarbon + MultiEva) y mayor velocidad de swing",
+      "weightGrams": "365–375 g",
+      "shapeAndBalance": "Diamante híbrido · Balance medio-alto",
+      "materialOrTech": "Tricarbon · MultiEva · Total Channel · Ease Vibe · Custom Weight",
+      "priceRange": "220 – 310 € / $",
+      "keySpecs": [
+        "Canal perimetral Total Channel que reduce la resistencia al aire",
+        "Núcleo MultiEva de doble densidad",
+        "Personalización de peso mediante sistema Custom Weight",
+        "Amortiguadores Ease Vibe en los agujeros"
+      ],
+      "pros": [
+        "Más rápida atravesando el aire que la Extreme Pro",
+        "Tacto más seco en bloqueos rápidos y voleas tensas",
+        "Permite ajustar peso y balance con placas"
+      ],
+      "cons": [
+        "Precio habitualmente más alto",
+        "Menos salida gratuita en defensa lenta que el Power Foam de Head"
+      ],
+      "analysis": "Frente a la Head Extreme Pro, la Bullpadel Hack 04 ofrece una sensación más rígida y aerodinámica. Mientras la Head apuesta por la masa en cabeza y la elasticidad del Power Foam para generar potencia fácil, la Hack 04 corta el aire con más soltura gracias al Total Channel y responde con mayor firmeza en bolas muy rápidas. Si prefieres tacto elástico y peso de bola natural, elige Head; si quieres tacto seco y ajuste de placas, Bullpadel.",
+      "queryES": "Bullpadel Hack 04 pala padel",
+      "queryUS": "Bullpadel Hack 04 padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "auxetic-y-power-foam-en-potencia",
+      "heading": "Auxetic + Power Foam: por qué la Extreme Pro pega tan fuerte sin ser una tabla",
+      "level": 2,
+      "paragraphs": [
+        "Muchas palas de potencia del mercado logran su pegada a base de láminas de carbono ultra rígidas y gomas duras que resultan ingobernables en días fríos. Head resuelve la ecuación combinando la arquitectura Auxetic en el puente —que se expande al aplicar tracción para igualar la respuesta en impactos descentrados— con la espuma Power Foam.",
+        "El resultado es un tacto medio-firme con una salida muy viva: cuando golpeas una bajada de pared o un remate por tres, sientes cómo la pala acompaña la pelota y la catapulta con una velocidad final altísima, sin transmitir ese golpeo seco y metálico que castiga las articulaciones."
+      ],
+      "bullets": [
+        "Power Foam: excelente salida en invierno frente a gomas EVA High Memory.",
+        "Soft Butt Cap: el tapón blando bicomponente reduce vibraciones en el agarre.",
+        "Punto dulce optimizado: más generoso que en diamantes rígidos tradicionales."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Dado que la Head Extreme Pro ya pesa 370 gramos de fábrica y tiene el balance en 272 mm, evita añadirle un protector grueso de marco en la punta si quieres mantener una mínima agilidad en la red."
+      }
+    },
+    {
+      "id": "comportamiento-defensa-y-transicion",
+      "heading": "El reto de los 370 gramos: cómo defender con la Head Extreme Pro",
+      "level": 2,
+      "paragraphs": [
+        "No conviene engañarse: mover 370 gramos con balance alto durante 90 minutos exige preparación física. En el fondo de la pista, la espuma Power Foam ayuda mucho cuando bloqueas o sacas un globo con el brazo armado a tiempo, porque la bola sale con facilidad.",
+        "El problema aparece cuando te sorprenden con una bola rápida a los pies o cuando tienes que rectificar la muñeca en el último instante tras un rebote extraño en la esquina. En esas situaciones, la Extreme Pro se siente más lenta que una Extreme Motion o una Speed Pro. La clave es jugar con armado corto y empuñadura relajada en la espera."
+      ]
+    },
+    {
+      "id": "en-la-red-volea-vibora-y-smash",
+      "heading": "En la red: donde la Extreme Pro marca diferencias reales",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto ganas la zona de ataque, la Head Extreme Pro se transforma en una apisonadora. La volea sale pesada y profunda con apenas bloquear por delante del cuerpo, y la víbora gana una velocidad natural que obliga al defensor a jugar por debajo de la cintura.",
+        "En el remate plano y liftado por tres es donde brilla con luz propia: el balance a 272 mm multiplica la velocidad de la cabeza de la pala en el último tramo del swing, haciendo que la bola salga muy alta tras botar en campo contrario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Extreme Pro o Extreme Motion: la decisión clave antes de comprar",
+    "paragraphs": [
+      "Si mides más de 1,78 m, tienes buena fuerza en hombro y antebrazo, juegas en el revés y buscas la máxima pegada de la marca Head con un tacto cómodo de Power Foam, la Head Extreme Pro es tu pala. Su peso de 370 gramos te dará un plus de autoridad en cada remate y bloqueo ofensivo.",
+      "Sin embargo, si eres jugador de nivel intermedio, juegas en la derecha o simplemente valoras llegar fresco al tercer set sin notar el brazo cargado, hazte un favor y elige la Head Extreme Motion de 360 gramos: conservarás casi toda la potencia con una manejabilidad muy superior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Head Extreme Pro es recomendable para nivel intermedio?",
+      "answer": "Solo si tienes buena condición física y técnica de armado corto. Para la mayoría de jugadores de nivel intermedio, la Head Extreme Motion (360 g) o la Head Speed Pro resultan más manejables y regulares durante todo el partido."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Head Extreme Pro y la Head Delta Pro anterior?",
+      "answer": "La Extreme Pro sustituyó a la antigua Delta Pro añadiendo el tapón blando Soft Butt Cap para reducir vibraciones, una estética renovada y una ligera mejora en aerodinámica y sensaciones gracias a la evolución del Auxetic."
+    },
+    {
+      "question": "¿Cómo es el rugoso Extreme Spin de la Head Extreme Pro?",
+      "answer": "Es un relieve circular en calcomanía aplicado sobre la zona central de la cara. Aporta un agarre discreto para el efecto cortado, más suave que el arenoso grueso de otras marcas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-palas-padel-potencia",
+    "bullpadel-vertex-04-analisis",
+    "adidas-metalbone-3-4-analisis",
+    "bullpadel-hack-04-analisis",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

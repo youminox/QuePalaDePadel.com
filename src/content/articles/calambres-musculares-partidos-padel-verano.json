@@ -1,0 +1,209 @@
+{
+  "id": 252,
+  "slug": "calambres-musculares-partidos-padel-verano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "entrenamiento-lesiones-mantenimiento",
+  "title": "Calambres en Partidos de Pádel con Calor: Sodio y Prevención",
+  "metaDescription": "Guía técnica verificada sobre calambres en partidos de pádel con calor: explicación paso a paso, errores habituales, tabla práctica y suplementación recomendada.",
+  "primaryKeyword": "como evitar calambres jugando al padel en verano",
+  "secondaryKeywords": [
+    "como evitar calambres jugando al padel en verano padel",
+    "guia como evitar calambres jugando al padel en verano",
+    "226ers hydrazero recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como evitar calambres jugando al padel en verano con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "226ERS Hydrazero",
+    "Crown Sport Nutrition Isodrink"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "500–750 ml por hora de partido",
+    "idealShapeOrBalance": "400–600 mg de sodio por litro en verano",
+    "recommendedLevel": "Todos los niveles (clima cálido/húmedo)",
+    "armSafetyTip": "La fatiga neuromuscular por deshidratación también reduce la coordinación y aumenta el riesgo de tirones en gemelos e isquios.",
+    "keyAlert": "Beber solo agua en partidos de más de 90 minutos con mucho sudor diluye el sodio y empeora el riesgo de calambres."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1247,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los calambres jugando al pádel en verano aparecen por la combinación de fatiga muscular acumulada y pérdida de electrolitos (especialmente sodio) a través del sudor. Para prevenirlos, bebe entre 500 y 750 ml de líquido por hora con sales minerales (no solo agua), hidrátate desde las horas previas al partido y dosifica el esfuerzo en pistas al sol.",
+  "comparisonTable": {
+    "caption": "Plan de hidratación y electrolitos para partidos de pádel en verano",
+    "headers": [
+      "Momento",
+      "Cantidad Líquido",
+      "Qué Tomar",
+      "Objetivo Fisiológico",
+      "Error a Evitar"
+    ],
+    "rows": [
+      [
+        "2 horas antes",
+        "400–500 ml",
+        "Agua + pizca de sal o comida ligera",
+        "Entrar a pista bien hidratado",
+        "Llegar deshidratado desde la oficina"
+      ],
+      [
+        "Durante el partido (cada cambio)",
+        "150–200 ml cada 15 min",
+        "Bebida con sodio (sales o isotónica)",
+        "Reponer sodio y evitar fatiga neural",
+        "Beber 1 litro de golpe solo al final"
+      ],
+      [
+        "Tercer set / > 90 min",
+        "200 ml + carbohidratos",
+        "Isotónica con glucosa/maltodextrina",
+        "Sostener energía en gemelos y cuádriceps",
+        "Tomar solo agua fría del grifo"
+      ],
+      [
+        "Post-partido",
+        "150% del peso perdido",
+        "Agua + sales + proteína/fruta",
+        "Recuperar fibras y balance hídrico",
+        "Sustituir la hidratación solo por cerveza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "226ERS Hydrazero",
+      "badge": "Sales Sin Azúcar · Muy Ligero",
+      "bestFor": "Jugadores que buscan reponer sodio y magnesio en verano sin añadir calorías ni azúcares pesados",
+      "weightGrams": "225 g (bote polvo)",
+      "shapeAndBalance": "Bebida hipotónica de rápida absorción",
+      "materialOrTech": "497 mg de sodio por toma · Sin azúcares añadidos · Con estevia",
+      "priceRange": "15 – 22 € / $",
+      "keySpecs": [
+        "Cerca de 500 mg de sodio por dosis de 7,5 g en 750 ml de agua",
+        "Aporta potasio y magnesio para la función muscular",
+        "Sin azúcares añadidos y digestión muy ligera en pista",
+        "Disponible en sabores cítricos refrescantes (limón, lima, naranja)"
+      ],
+      "pros": [
+        "No empalaga ni produce pesadez estomacal con el calor",
+        "Aporte alto de sodio real frente a bebidas comerciales azucaradas",
+        "Muy fácil de preparar en el bidón antes de salir de casa"
+      ],
+      "cons": [
+        "No aporta carbohidratos si juegas torneos de más de 2 horas seguidas",
+        "El toque de edulcorante puede no gustar a todo el mundo"
+      ],
+      "analysis": "226ERS Hydrazero es una de las opciones más limpias y efectivas para partidos de pádel de verano de 60 a 90 minutos. Su fórmula hipotónica se absorbe rapidísimo en el estómago y aporta casi 500 mg de sodio por bidón, exactamente el mineral que más pierdes al sudar en pistas calurosas o indoor sin ventilación y cuya falta dispara los calambres en gemelos e isquios.",
+      "queryES": "226ERS Hydrazero sales minerales",
+      "queryUS": "226ERS Hydrazero hydration powder"
+    },
+    {
+      "name": "Crown Sport Nutrition Isodrink",
+      "badge": "Isotónica Completa con Energía",
+      "bestFor": "Jugadores de torneos largos o partidos intensos de más de 90 minutos al sol",
+      "weightGrams": "420 g (bote polvo)",
+      "shapeAndBalance": "Bebida isotónica con matriz 2:1 carbohidratos",
+      "materialOrTech": "Carbohidratos + Sodio + Potasio + Aminoácidos BCAA",
+      "priceRange": "18 – 26 € / $",
+      "keySpecs": [
+        "Combina hidratación con sales y energía rápida de carbohidratos",
+        "Certificado antidopaje Informed-Sport",
+        "Buena tolerancia gástrica incluso a alta intensidad",
+        "Incluye electrolitos clave para el tercer set"
+      ],
+      "pros": [
+        "Evita la pájara energética además de reponer sales",
+        "Ideal para jornadas de torneo con dos partidos en el mismo día",
+        "Disolución rápida sin grumos"
+      ],
+      "cons": [
+        "Aporta calorías (carbohidratos) frente a las sales sin azúcar",
+        "Algo más dulce al paladar en días de calor extremo"
+      ],
+      "analysis": "Cuando el partido se alarga al tercer set bajo el sol o disputas dos encuentros en un torneo de fin de semana, solo las sales pueden quedarse cortas porque tus músculos también agotan el glucógeno. Crown Sport Nutrition Isodrink resuelve ambos frentes aportando sodio junto a una mezcla equilibrada de carbohidratos de rápida absorción.",
+      "queryES": "Crown Sport Nutrition Isodrink",
+      "queryUS": "Crown Sport Nutrition Isodrink"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-dan-calambres-verano",
+      "heading": "Por qué aparecen los calambres en el tercer set cuando hace calor",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas se pensó que los calambres se debían únicamente a la falta de potasio (de ahí el famoso mito del plátano en pista). Hoy la fisiología deportiva demuestra que influyen dos factores combinados: la fatiga neuromuscular local por movimientos explosivos repetidos y la pérdida masiva de agua y sodio a través del sudor.",
+        "En una pista de pádel al aire libre en julio o agosto, un jugador puede perder fácilmente entre 1 y 1,5 litros de sudor por hora, arrastrando consigo cientos de miligramos de sodio. Cuando el músculo está cansado y la concentración de sodio baja, las terminaciones nerviosas se vuelven hiperexcitables y provocan esa contracción involuntaria y dolorosa en gemelos, cuádriceps o dedos de la mano."
+      ],
+      "bullets": [
+        "El sodio es el electrolito principal perdido en el sudor, muy por encima del potasio.",
+        "Las pistas acristaladas concentran el calor por efecto invernadero.",
+        "La falta de entrenamiento específico de fuerza en piernas acelera la fatiga."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Si notas esas primeras pequeñas descargas o 'aviso' en el gemelo en un cambio de lado, no esperes a quedarte clavado: bebe 200 ml de bebida con sales de inmediato y suelta el músculo con un masaje suave."
+      }
+    },
+    {
+      "id": "error-beber-solo-agua",
+      "heading": "El error clásico de beber solo agua en partidos muy largos",
+      "level": 2,
+      "paragraphs": [
+        "Beber abundante agua sola durante un partido de dos horas con sudoración profusa puede resultar contraproducente. Al reponer únicamente líquido sin electrolitos, diluyes todavía más el poco sodio que te queda en la sangre y empeoras la señal eléctrica hacia los músculos.",
+        "Por eso notarás que muchos jugadores que beben dos litros de agua del grifo en verano siguen acalambrándose en el tie-break del tercer set. La clave está en incluir sales minerales (o bebidas isotónicas con al menos 400–600 mg de sodio por litro) en tu bidón desde el primer cambio de campo."
+      ]
+    },
+    {
+      "id": "preparacion-previa-y-ropa",
+      "heading": "Hidratación previa, gorra y gestión de los cambios de lado",
+      "level": 2,
+      "paragraphs": [
+        "La batalla contra el calor empieza dos horas antes de entrar a la pista. Si llegas al partido ya ligeramente deshidratado, es casi imposible recuperar el déficit mientras sudas jugando. Bebe medio litro de agua poco a poco durante las dos horas previas y lleva dos bidones al partido: uno con agua fresca y otro con tu bebida de sales.",
+        "Además, utiliza ropa técnica transpirable de colores claros, gorra ligera para evitar el golpe de calor directo en la cabeza y aprovecha cada cambio de lado (90 segundos por reglamento) para sentarte a la sombra, mojarte la nuca y dar sorbos cortos en lugar de tragar medio litro de golpe."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-tienes-calambre",
+      "heading": "Cómo actuar si te da un calambre en mitad del partido",
+      "level": 2,
+      "paragraphs": [
+        "Si el calambre ya ha aparecido, detén el punto o pide tiempo si es posible y realiza un estiramiento suave y mantenido del músculo afectado (por ejemplo, llevando la punta del pie hacia ti si es en el gemelo), sin rebotes bruscos. Aplica frío húmedo con una toalla o agua sobre la zona.",
+        "Toma de inmediato una bebida con sodio o una cápsula de sales con agua, y durante los siguientes juegos acorta los puntos subiendo a la red con globos más tácticos en lugar de correr detrás de cada bola en defensa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre sales sin azúcar e isotónico completo",
+    "paragraphs": [
+      "Para partidos habituales de 60 a 90 minutos por la tarde, unas sales minerales sin azúcar como 226ERS Hydrazero son la opción más práctica, ligera y saludable para tu estómago.",
+      "Reserva las bebidas isotónicas con carbohidratos (como Crown Isodrink) para partidos de competición muy intensos de más de hora y media o jornadas de torneo con varios encuentros seguidos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve comer un plátano durante el partido para evitar calambres?",
+      "answer": "El plátano aporta energía rápida (carbohidratos) y algo de potasio, lo cual ayuda a combatir la fatiga, pero no contiene apenas sodio. Para prevenir calambres por sudor en verano necesitas reponer sodio y agua de forma constante."
+    },
+    {
+      "question": "¿Cuánta agua con sales debo beber en cada cambio de lado?",
+      "answer": "Lo ideal son entre 150 y 200 ml (unos 3 o 4 sorbos largos) cada 15–20 minutos en cada cambio de pista, repartidos de manera regular para facilitar la absorción sin notar pesadez."
+    },
+    {
+      "question": "¿Las bebidas isotónicas de supermercado sirven para el pádel en verano?",
+      "answer": "Pueden ayudar algo frente al agua sola, pero muchas marcas comerciales llevan exceso de azúcar y muy poco sodio real. Los polvos técnicos específicos para deporte ofrecen una proporción de electrolitos mucho más efectiva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-recuperacion-lesiones-padel",
+    "theraband-flexbar-epicondilitis-padel-analisis",
+    "epicondilitis-codo-tenista-padel-rehabilitacion",
+    "calentamiento-10-minutos-antes-jugar-padel"
+  ]
+}

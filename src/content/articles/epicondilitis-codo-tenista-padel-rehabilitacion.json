@@ -1,0 +1,202 @@
+{
+  "id": 37,
+  "slug": "epicondilitis-codo-tenista-padel-rehabilitacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "entrenamiento-lesiones-mantenimiento",
+  "title": "Epicondilitis en Pádel: Causas, Ejercicios Excéntricos y Vuelta",
+  "metaDescription": "Guía técnica verificada sobre epicondilitis en pádel: explicación paso a paso, errores habituales, tabla práctica y equipamiento recomendado para pádel.",
+  "primaryKeyword": "epicondilitis codo de tenista en padel ejercicios",
+  "secondaryKeywords": [
+    "epicondilitis codo de tenista en padel ejercicios padel",
+    "guia epicondilitis codo de tenista en padel ejercicios",
+    "theraband flexbar verde recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver epicondilitis codo de tenista en padel ejercicios con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "TheraBand FlexBar Verde",
+    "Royal Padel M27 Poly"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "350–365 g (peso recomendado en vuelta)",
+    "idealShapeOrBalance": "Redonda · Balance bajo (<26 cm)",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "El tendón extensor se recupera con carga excéntrica progresiva y corrigiendo el revés y el grosor del grip, no solo con reposo.",
+    "keyAlert": "Volver a la pista con la misma pala cabezona y el mismo grip fino garantiza una recaída en menos de tres partidos."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La epicondilitis o codo de tenista en pádel es una tendinopatía por sobrecarga de los extensores de la muñeca, provocada habitualmente por pegar el revés tarde con la muñeca caída, usar un grip demasiado fino o jugar con palas cabezonas y duras. Su rehabilitación más eficaz combina ejercicios excéntricos diarios (Tyler Twist) con ajuste del material y vuelta progresiva a pista.",
+  "comparisonTable": {
+    "caption": "Fases de recuperación de la epicondilitis y protocolo práctico para jugadores de pádel",
+    "headers": [
+      "Modelo / Factor",
+      "Peso / Spec",
+      "Forma / Uso",
+      "Material / Clave",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Fase 1: Aguda (Semanas 1-2)",
+        "Dolor >5/10 en reposo",
+        "Parón de golpes secos",
+        "Isométricos suaves + movilidad",
+        "Reducción de carga sin inmovilizar"
+      ],
+      [
+        "Fase 2: Excéntrica (Semanas 3-6)",
+        "Dolor leve <3/10",
+        "Tyler Twist 3x15/día",
+        "Barra elástica o mancuerna 1-2 kg",
+        "Reorganización del colágeno tendinoso"
+      ],
+      [
+        "Fase 3: Readaptación (Semanas 6-8)",
+        "Peloteo 30-45 min",
+        "Pala <365 g · Balance bajo",
+        "Grip ajustado + cero remates",
+        "Vuelta progresiva sin partidos a 3 sets"
+      ],
+      [
+        "Fase 4: Prevención continua",
+        "Juego normal",
+        "Calentamiento + descarga",
+        "Overgrips nuevos + técnica limpia",
+        "Mantenimiento 2 veces por semana"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TheraBand FlexBar Verde",
+      "badge": "Herramienta de Rehabilitación",
+      "bestFor": "Realizar el protocolo excéntrico Tyler Twist en casa durante 5 minutos al día",
+      "weightGrams": "380 g (6,8 kg resistencia)",
+      "shapeAndBalance": "Barra estriada 30 cm · Ø 4,4 cm",
+      "materialOrTech": "Caucho natural texturizado antideslizante",
+      "priceRange": "22 – 30 € / $",
+      "keySpecs": [
+        "Permite aislar la fase excéntrica de los extensores del antebrazo",
+        "Diámetro de 4,4 cm similar a un puño de pala con overgrips",
+        "Protocolo clínico validado: 3 series de 15 repeticiones",
+        "Durabilidad indefinida y fácil de llevar en el paletero"
+      ],
+      "pros": [
+        "Mucho más específica que una mancuerna tradicional",
+        "Actúa directamente sobre el tendón del epicóndilo lateral",
+        "Sirve también para calentar el antebrazo antes de jugar"
+      ],
+      "cons": [
+        "Puede resultar dura en fase inflamatoria aguda (en ese caso usar Roja)",
+        "Exige constancia diaria durante 4 a 6 semanas"
+      ],
+      "analysis": "La TheraBand FlexBar Verde es el accesorio doméstico con mayor respaldo en fisioterapia deportiva para resolver la epicondilitis del jugador de pádel. Al retorcer la barra con la mano sana y frenar el desenrollado lentamente durante cuatro segundos con el brazo lesionado en extensión, sometes al tendón extensor radial a la tensión exacta que necesita para regenerarse sin irritar la inserción ósea.",
+      "queryES": "TheraBand FlexBar verde epicondilitis",
+      "queryUS": "TheraBand FlexBar green tennis elbow"
+    },
+    {
+      "name": "Royal Padel M27 Poly",
+      "badge": "Pala Amiga del Codo",
+      "bestFor": "Jugadores en readaptación o con codo sensible que buscan máxima absorción de vibraciones",
+      "weightGrams": "360–375 g",
+      "shapeAndBalance": "Redonda · Balance bajo",
+      "materialOrTech": "Carbono 3K · Núcleo 100 % Polietileno · Shock Absorption",
+      "priceRange": "200 – 270 € / $",
+      "keySpecs": [
+        "Núcleo blando de polietileno que disipa ondas de choque",
+        "Puente abierto Shock Absorption antivibraciones",
+        "Amplio punto dulce que perdona golpes descentrados",
+        "Balance bajo de fácil manejo en defensa"
+      ],
+      "pros": [
+        "Silencia las vibraciones secas mejor que las gomas EVA duras",
+        "Facilita sacar la bola desde el fondo sin forzar la muñeca",
+        "Nivel de control y precisión de gama alta"
+      ],
+      "cons": [
+        "Menor potencia máxima en el remate plano que una diamante rígida",
+        "Tacto muy elástico si vienes de carbono 18K seco"
+      ],
+      "analysis": "Cambiar a una pala como la Royal Padel M27 Poly suele ser el punto de inflexión para jugadores que recaen cada dos meses. Su núcleo de polietileno combinado con el sistema Shock Absorption absorbe la energía del impacto en golpes descentrados, evitando que la vibración viaje directamente al epicóndilo lateral.",
+      "queryES": "Royal Padel M27 Poly pala padel",
+      "queryUS": "Royal Padel M27 Poly padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparece-epicondilitis-padel",
+      "heading": "Por qué aparece la epicondilitis en el pádel (y no solo por la pala)",
+      "level": 2,
+      "paragraphs": [
+        "La epicondilitis lateral es la lesión más frecuente del brazo en el pádel amateur. Aunque popularmente se culpa solo a la pala, casi siempre nace de la suma de tres factores: un fallo biomecánico en el revés o en el bloqueo de volea, una empuñadura mal ajustada y un pico de volumen de juego (pasar de un partido semanal a cuatro en un torneo de fin de semana).",
+        "Cuando golpeas el revés tarde —detrás de la línea del cuerpo— o con el codo pegado y la muñeca flexionada hacia abajo, los músculos extensores del antebrazo tienen que frenar bruscamente la inercia de una pala de 370 gramos en el momento del impacto. Esa tracción repetida miles de veces genera microrroturas degenerativas en la inserción del tendón en el epicóndilo."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Revisa tu empuñadura de espera: si ves los nudillos blancos de tanto apretar el puño entre golpes, tu antebrazo llega ya fatigado al impacto."
+      }
+    },
+    {
+      "id": "ejercicios-excentricos-paso-a-paso",
+      "heading": "Protocolo de ejercicios excéntricos para regenerar el tendón en casa",
+      "level": 2,
+      "paragraphs": [
+        "El reposo absoluto quita el dolor temporalmente, pero debilita aún más el tendón. Para recuperar la tolerancia a la carga necesitas trabajo excéntrico: contraer el músculo mientras se alarga lentamente bajo tensión controlada. El ejercicio rey es el Tyler Twist con barra elástica, o en su defecto extensiones excéntricas de muñeca con una mancuerna de 1 a 2 kilos apoyando el antebrazo en el muslo.",
+        "La ejecución debe ser lenta y sin prisas: sube el peso ayudándote con la mano sana, suelta la ayuda y tarda cuatro segundos completos en bajar la muñeca hasta el final del recorrido. Realiza 3 series de 15 repeticiones una vez al día. Una molestia leve de 2 o 3 sobre 10 es normal; si el dolor supera el 4 o empeora a la mañana siguiente, reduce la carga."
+      ],
+      "bullets": [
+        "Isométrico analgésico inicial: mantén la muñeca extendida contra una resistencia suave 30-45 segundos (4 series) si hay dolor agudo.",
+        "Tyler Twist diario: 3 series x 15 repeticiones con descenso controlado de 4 segundos.",
+        "Fortalecimiento escapular: añade rotaciones externas de hombro con banda para que el brazo trabaje en cadena."
+      ]
+    },
+    {
+      "id": "ajustes-material-pala-y-grip",
+      "heading": "Qué revisar en tu pala, overgrips y pelotas antes de volver a jugar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pisar la pista tras la rehabilitación, pasa tu pala por la báscula de cocina. Si pesa más de 380 gramos reales con overgrips y protector o tiene balance alto en forma de diamante con carbono 18K duro, estás multiplicando el brazo de palanca sobre el codo. Busca temporalmente o de forma definitiva una pala redonda de 355-365 g con goma blanda o polietileno.",
+        "Comprueba también el grosor del puño: si al empuñar la pala con tu mano dominante los dedos tocan la base de la palma o queda menos de un dedo de separación, el grip es demasiado fino. Añade un overgrip adicional o instala un grip ergonómico para reducir la fuerza de cierre de los dedos."
+      ]
+    },
+    {
+      "id": "plan-vuelta-progresiva-pista",
+      "heading": "Plan de vuelta progresiva a la pista sin recaídas",
+      "level": 2,
+      "paragraphs": [
+        "El error clásico es pasar de cero partidos a jugar un partido intenso de hora y media con pelotas nuevas rápidas. La primera semana de vuelta limita la sesión a 30-40 minutos de peloteo suave desde el fondo y bandejas controladas sin rematar fuerte. Si al día siguiente te despiertas sin rigidez ni dolor punzante al coger una taza, puedes ampliar a 60 minutos en la segunda semana.",
+        "Durante el primer mes evita jugar con bolas muy pesadas y mojadas en pistas húmedas, y dedica siempre diez minutos previos a calentar muñecas, antebrazos y hombros fuera de la pista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo seguir jugando al pádel si tengo epicondilitis leve?",
+      "answer": "Si el dolor es leve (2-3/10), solo aparece al enfriar y no empeora semana a semana, a veces se puede reducir la frecuencia a un partido semanal ajustando pala y grip mientras haces ejercicios excéntricos. Si te duele al coger objetos cotidianos, para de jugar 2-3 semanas."
+    },
+    {
+      "question": "¿Sirve la cincha epicondílea para curar el codo de tenista?",
+      "answer": "No cura el tendón, pero reduce temporalmente la tracción sobre la inserción dolorosa al cambiar el punto de tensión muscular. Úsala solo como apoyo puntual al volver a pista, nunca como excusa para seguir jugando con dolor agudo."
+    },
+    {
+      "question": "¿Cuánto tarda en curarse una epicondilitis por pádel?",
+      "answer": "Una tendinopatía leve tratada a tiempo con carga excéntrica y corrección de material suele mejorar en 4 a 6 semanas. Los casos crónicos que llevan meses arrastrándose pueden requerir de 8 a 12 semanas de readaptación constante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-recuperacion-lesiones-padel",
+    "theraband-flexbar-epicondilitis-padel-analisis",
+    "calentamiento-10-minutos-antes-jugar-padel",
+    "como-limpiar-pala-padel-mate-brillo-rugoso"
+  ]
+}

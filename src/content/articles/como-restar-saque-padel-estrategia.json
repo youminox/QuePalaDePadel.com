@@ -1,0 +1,206 @@
+{
+  "id": 123,
+  "slug": "como-restar-saque-padel-estrategia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-tactica-reglamento",
+  "title": "El Resto en Pádel: Cuándo Tirar Globo, Chiquita o Paralelo",
+  "metaDescription": "Guía técnica verificada sobre el resto en pádel: explicación paso a paso, errores habituales, tabla práctica y equipamiento recomendado para pádel.",
+  "primaryKeyword": "como hacer un buen resto en padel",
+  "secondaryKeywords": [
+    "como hacer un buen resto en padel padel",
+    "guia como hacer un buen resto en padel",
+    "nox ml10 pro cup recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como hacer un buen resto en padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Nox ML10 Pro Cup",
+    "Bullpadel Ionic Control"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "360–370 g",
+    "idealShapeOrBalance": "Redonda o Lágrima · Balance bajo-medio",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Prepara el resto con armado corto y bloqueando con las piernas; dar un backswing amplio en el resto genera errores y sobrecarga el codo.",
+    "keyAlert": "Tu objetivo al restar no es ganar el punto en un tiro, sino impedir que el sacador volee cómodo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1277,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un buen resto en pádel debes reducir el armado al mínimo, golpear por delante del cuerpo y elegir el tiro según el saque rival: usa globo alto cruzado si el sacador sube rápido y agresivo, chiquita al centro o a los pies si se queda atrás o llega tarde, y paralelo rápido solo ante un segundo servicio corto y flotado.",
+  "comparisonTable": {
+    "caption": "Matriz táctica de decisión para el resto según tipo de saque",
+    "headers": [
+      "Tipo de saque recibido",
+      "Posición del sacador",
+      "Opción de resto ideal",
+      "Zona objetivo",
+      "Porcentaje de riesgo"
+    ],
+    "rows": [
+      [
+        "Primer saque fuerte y cortado al cristal",
+        "Sube rápido a la red",
+        "Globo alto o bola tensa al medio",
+        "Sobre el hombro no dominante del rival",
+        "Bajo-Medio (priorizar altura)"
+      ],
+      [
+        "Saque al cuerpo / T",
+        "Avanza hacia línea de volea",
+        "Chiquita suave por abajo",
+        "Pies del sacador en transición",
+        "Bajo (evita que volee arriba)"
+      ],
+      [
+        "Segundo saque corto y lento",
+        "Atrasado en zona media",
+        "Resto paralelo agresivo o globo profundo",
+        "Pasillo del jugador de la red o fondo",
+        "Medio-Alto (sorpresa táctica)"
+      ],
+      [
+        "Saque abierto con mucho efecto",
+        "Cubre el centro rápido",
+        "Globo paralelo sobre el jugador de red",
+        "Esquina profunda de su lado",
+        "Medio (obliga a retroceder)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nox ML10 Pro Cup",
+      "badge": "Precisión en el Resto",
+      "bestFor": "Restadores constantes que buscan un punto dulce inmenso para bloquear saques rápidos",
+      "weightGrams": "360–375 g",
+      "shapeAndBalance": "Redonda · Balance bajo-medio",
+      "materialOrTech": "Fibra de vidrio aluminizada · Goma HR3",
+      "priceRange": "135 – 175 € / $",
+      "keySpecs": [
+        "Formato redondo clásico con control sobresaliente",
+        "Goma HR3 que absorbe saques potentes sin perder salida",
+        "Balance contenido para preparar la pala en décimas de segundo",
+        "Cordón Smartstrap higiénico y reemplazable"
+      ],
+      "pros": [
+        "Bloquea primeros saques rápidos al cristal con total limpieza",
+        "Facilita lanzar globos profundos y chiquitas sin esfuerzo de muñeca",
+        "Muy tolerante si impactas algo descentrado al abrirte hacia la pared"
+      ],
+      "cons": [
+        "Plano liso menos agresivo en restos paralelos planos",
+        "No ofrece la potencia bruta de una pala diamante"
+      ],
+      "analysis": "La Nox ML10 Pro Cup es una garantía absoluta en la faceta del resto, donde apenas dispones de tiempo para armar el golpe. Su amplio punto dulce y su balance bajo-medio permiten colocar la cara de la pala delante del cuerpo al instante cuando el sacador busca un servicio rápido a la T o un corte cerrado al vidrio lateral. La combinación de fibra de vidrio aluminizada y núcleo HR3 amortigua la velocidad del saque y devuelve una bola profunda o una chiquita suave a los pies con enorme regularidad.",
+      "queryES": "Nox ML10 Pro Cup pala padel",
+      "queryUS": "Nox ML10 Pro Cup padel racket"
+    },
+    {
+      "name": "Bullpadel Ionic Control",
+      "badge": "Agilidad y Tacto Medio",
+      "bestFor": "Jugadores de nivel intermedio que alternan restos de globo, chiquita y paralelo agresivo",
+      "weightGrams": "365–375 g",
+      "shapeAndBalance": "Redonda · Balance bajo",
+      "materialOrTech": "Glaphite (carbono + fibra de vidrio) · MultiEva",
+      "priceRange": "115 – 155 € / $",
+      "keySpecs": [
+        "Caras híbridas Glaphite para combinar tacto y firmeza",
+        "Núcleo MultiEva de doble densidad",
+        "Puente XForce que estabiliza bloqueos descentrados",
+        "Acabado rugoso 3D Grain en el plano"
+      ],
+      "pros": [
+        "Rugosidad eficaz para restar por abajo con efecto liftado o cortado",
+        "Muy manejable para corregir el resto cuando el saque bota raro",
+        "Excelente relación prestaciones-precio en gama media-alta"
+      ],
+      "cons": [
+        "Algo más exigente en brazo que una pala 100 % blanda",
+        "Potencia contenida si buscas definir puntos desde atrás"
+      ],
+      "analysis": "La Bullpadel Ionic Control destaca por su versatilidad a la hora de variar el resto. Gracias a su núcleo MultiEva y al plano híbrido Glaphite, responde suave en chiquitas lentas a los pies del sacador, pero aporta un punto extra de firmeza cuando decides castigar un segundo servicio corto con un paralelo rápido. Su acabado 3D Grain ayuda a que la bola caiga justo después de pasar la cinta de la red, complicando la volea del rival en transición.",
+      "queryES": "Bullpadel Ionic Control pala padel",
+      "queryUS": "Bullpadel Ionic Control padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "posicion-espera-y-armado-corto",
+      "heading": "Posición de espera, split step y regla del armado corto",
+      "level": 2,
+      "paragraphs": [
+        "Un buen resto empieza antes de que el rival golpee la pelota. Colócate un paso por detrás de la línea de saque (o medio paso más atrás si el sacador tiene un servicio muy potente y plano), centrado respecto a su ángulo de saque para cubrir tanto la T como el cristal lateral.",
+        "Justo cuando la pelota abandona la mano del sacador, realiza un pequeño salto de activación (split step) para caer sobre las punteras con las rodillas flexionadas. A partir de ahí, olvida los armados largos de tenis: en pádel el tiempo es mínimo, así que lleva la pala ligeramente atrás a la altura de la cintura y bloquea acompañando hacia adelante con el peso del cuerpo."
+      ],
+      "bullets": [
+        "Sujeta la pala con la mano no dominante en el corazón para preparar más rápido.",
+        "Si el saque va al vidrio lateral, deja pasar la bola solo si ves que el bote te supera.",
+        "Mantén la vista fija en la pelota hasta el momento exacto del impacto."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "En el resto, el 70 % de los errores vienen por preparar la pala demasiado atrás. Piensa en bloquear y empujar, no en pegar un latigazo."
+      }
+    },
+    {
+      "id": "cuando-tirar-globo-chiquita-o-paralelo",
+      "heading": "Cuándo restar de globo, chiquita o paralelo",
+      "level": 2,
+      "paragraphs": [
+        "Elegir bien la dirección del resto desactiva la ventaja natural de la pareja que saca. El globo cruzado o paralelo es la opción prioritaria ante un primer saque exigente o cuando el sacador sube a toda velocidad hacia la red: un globo alto y profundo le obliga a retroceder y te abre la puerta para ganar la iniciativa.",
+        "La chiquita (bola suave y baja justo sobre la red) es letal cuando el sacador avanza tarde o se queda en zona de nadie. Al caer por debajo de la cinta cerca de sus pies, le fuerzas a volear hacia arriba dejando una bola fácil para tu compañero. Reserva el resto paralelo rápido para segundos saques cortos donde el jugador de la red deja un pasillo abierto junto a la malla."
+      ],
+      "bullets": [
+        "Globo: cuando necesitas tiempo para colocarte o los rivales están muy pegados a la red.",
+        "Chiquita al centro: cuando el sacador llega en carrera y le cuesta flexionar.",
+        "Paralelo agresivo: recurso sorpresa ante segundos saques lentos o rivales muy volcados al medio."
+      ]
+    },
+    {
+      "id": "errores-habituales-al-restar",
+      "heading": "Tres errores habituales que regalan puntos gratis al resto",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es intentar un resto ganador plano en el primer juego del set. La pareja rival está en posición de red y cualquier bola rápida a media altura les facilita un bloqueo definitivo. El resto es un golpe de construcción, no de definición.",
+        "El segundo fallo es no moverse hacia adelante o hacia atrás según la profundidad del bote, golpeando encogido sobre los talones. El tercer error consiste en jugar siempre al mismo lado: alternar chiquitas bajas al centro con globos profundos mantiene la duda en la pareja contraria durante todo el partido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué características de pala ayudan a restar mejor",
+    "paragraphs": [
+      "En el resto no hay tiempo para buscar un punto dulce minúsculo. Si notas que en partidos rápidos tus restos se quedan cortos en la red o salen disparados hacia el cristal, probablemente estés usando una pala demasiado cabezona o rígida para tu velocidad de reacción.",
+      "Un formato redondo o lágrima con balance bajo-medio y un núcleo de goma de densidad media te dará la agilidad necesaria para poner la pala delante del cuerpo ante saques rápidos al cuerpo, y la sensibilidad justa para amortiguar chiquitas suaves cerca de la cinta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Dónde debo colocarme exactamente para restar un saque en pádel?",
+      "answer": "La referencia estándar es un paso por detrás de la línea de saque y centrado en tu cuadrante. Si el rival saca muy fuerte hacia el cristal lateral, puedes dar medio paso hacia ese lado sin descuidar la T."
+    },
+    {
+      "question": "¿Es mejor restar siempre de globo en nivel amateur?",
+      "answer": "El globo es un recurso muy seguro, pero abusar de él permite que el rival se anticipe y remate. Alterna globos profundos con bolas bajas al centro o a los pies del sacador para obligarlo a volear por debajo de la red."
+    },
+    {
+      "question": "¿Cuándo conviene restar paralelo en lugar de cruzado?",
+      "answer": "Principalmente ante segundos saques lentos o flotados, o cuando el compañero del sacador se cierra demasiado hacia el centro de la pista dejando libre el pasillo junto a la verja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-entrenamiento-pista-padel",
+    "ropa-tecnica-padel-transpirable-bolsillo-pelotas",
+    "reglamento-oficial-padel-fip-resumen",
+    "empunadura-continental-padel-como-agarrar",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

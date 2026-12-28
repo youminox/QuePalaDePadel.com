@@ -1,0 +1,256 @@
+{
+  "id": 131,
+  "slug": "relojes-deportivos-gps-modo-padel",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tecnica-tactica-reglamento",
+  "title": "Mejores Relojes Deportivos con Perfil Pádel y Contador",
+  "metaDescription": "Comparativa actualizada: Mejores Relojes Deportivos con Perfil Pádel y Contador. Analizamos Garmin Forerunner 165, Garmin Vivoactive 5, Amazfit Active por pes",
+  "primaryKeyword": "relojes deportivos con modo padel",
+  "secondaryKeywords": [
+    "relojes deportivos con modo padel amazon",
+    "Garmin Forerunner 165 opiniones",
+    "comparativa garmin forerunner 165 y garmin vivoactive 5"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar relojes deportivos con modo padel con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Garmin Forerunner 165",
+    "Garmin Vivoactive 5",
+    "Amazfit Active",
+    "Apple Watch SE + Padel Tracker"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "24–39 g (muy ligeros en muñeca)",
+    "idealShapeOrBalance": "Perfil Pádel nativo o app de marcador de puntos",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Lleva el reloj en la muñeca no dominante para no interferir con la muñequera ni recibir golpes de la pala.",
+    "keyAlert": "En pistas cubiertas el GPS no mide distancia real; elige relojes que midan pulsaciones, calorías y marcador por botón."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1479,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores relojes deportivos para pádel combinan ligereza en la muñeca, sensor cardíaco preciso en cambios de ritmo y perfil específico para registrar partidos o llevar el marcador. Destacan el Garmin Vivoactive 5 por su perfil nativo de pádel y autonomía, el Garmin Forerunner 165 por botones físicos cómodos, el Amazfit Active por precio y el Apple Watch SE por apps de marcador.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores relojes deportivos con modo pádel y marcador",
+    "headers": [
+      "Reloj",
+      "Peso aprox.",
+      "Perfil Pádel / Marcador",
+      "Autonomía",
+      "Perfil de jugador ideal"
+    ],
+    "rows": [
+      [
+        "Garmin Forerunner 165",
+        "39 g",
+        "Perfil Raqueta / Apps Connect IQ",
+        "Hasta 11 días",
+        "Jugadores que también corren y prefieren botones"
+      ],
+      [
+        "Garmin Vivoactive 5",
+        "36 g",
+        "Perfil Pádel nativo Garmin",
+        "Hasta 11 días",
+        "Uso diario + métrica de recuperación y pádel"
+      ],
+      [
+        "Amazfit Active",
+        "24 g",
+        "Modo Pádel nativo Zepp OS",
+        "Hasta 14 días",
+        "Mejor calidad-precio ultraligero"
+      ],
+      [
+        "Apple Watch SE + Padel Tracker",
+        "26–33 g",
+        "Apps dedicadas (Padel Keeper / SwingVision)",
+        "18–24 horas",
+        "Usuarios iPhone que quieren tanteo en vivo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garmin Forerunner 165",
+      "badge": "Mejor Botones Físicos",
+      "bestFor": "Jugadores que combinan pádel con running o gimnasio y odian la pantalla táctil sudada",
+      "weightGrams": "39 g",
+      "shapeAndBalance": "43 mm · Pantalla AMOLED + 5 botones",
+      "materialOrTech": "Garmin Elevate v4 + Body Battery + Connect IQ",
+      "priceRange": "220 – 275 € / $",
+      "keySpecs": [
+        "Cinco botones físicos para operar con las manos sudadas",
+        "Pantalla AMOLED brillante muy legible bajo el sol de la pista",
+        "Compatible con apps gratuitas de marcador de pádel en Connect IQ",
+        "Métricas avanzadas de recuperación, sueño y Body Battery"
+      ],
+      "pros": [
+        "Botones físicos rapidísimos para anotar punto sin mirar apenas",
+        "Sensor óptico muy fiable en picos cardíacos de intervalos",
+        "Autonomía real de más de una semana sin cargar"
+      ],
+      "cons": [
+        "Requiere descargar app de marcador en Connect IQ para tanteo punto a punto",
+        "Precio superior a relojes básicos de fitness"
+      ],
+      "analysis": "El Garmin Forerunner 165 es una maravilla ergonómica dentro de la pista de pádel. Al pesar solo 39 gramos y contar con cinco botones físicos laterales, no dependes de una pantalla táctil que falla cuando tienes los dedos mojados de sudor o arena. Puedes registrar tus sesiones de pádel con control exacto de zonas cardíacas, calorías y tiempo de recuperación sugerido, e instalar en dos minutos una aplicación de Connect IQ para llevar el tanteo de sets, juegos y punto de oro directamente en la muñeca.",
+      "queryES": "Garmin Forerunner 165 reloj deportivo",
+      "queryUS": "Garmin Forerunner 165 GPS watch"
+    },
+    {
+      "name": "Garmin Vivoactive 5",
+      "badge": "Mejor Perfil Pádel Nativo",
+      "bestFor": "Jugadores que buscan modo pádel integrado de fábrica, diseño elegante y control de estrés",
+      "weightGrams": "36 g",
+      "shapeAndBalance": "42 mm · Bisel aluminio ligero",
+      "materialOrTech": "Modo Pádel nativo + Body Battery + AMOLED",
+      "priceRange": "230 – 285 € / $",
+      "keySpecs": [
+        "Perfil de actividad Pádel incluido de serie en el reloj",
+        "Peso pluma de 36 gramos que ni se nota al volear",
+        "Control de carga de entrenamiento y calidad del sueño",
+        "Pagos Garmin Pay y almacenamiento de música offline"
+      ],
+      "pros": [
+        "Listo para jugar al pádel nada más sacarlo de la caja",
+        "Estética versátil para llevar también a la oficina",
+        "Autonomía sobresaliente de hasta 11 días en modo smartwatch"
+      ],
+      "cons": [
+        "Solo tiene dos botones físicos (apoyo táctil en menús)",
+        "No incluye altímetro barométrico para deportes de montaña"
+      ],
+      "analysis": "El Garmin Vivoactive 5 incluye de forma nativa el perfil específico de pádel dentro de su catálogo de deportes de raqueta, evitando tener que usar perfiles genéricos de cardio. Registra frecuencia cardíaca continua, picos de intensidad, calorías reales y tiempo de recuperación necesario antes de tu próximo partido. Con sus 36 gramos y perfil fino no choca con la muñequera ni molesta al armar el revés a dos manos, ofreciendo además una de las mejores autonomías del segmento AMOLED.",
+      "queryES": "Garmin Vivoactive 5 reloj padel",
+      "queryUS": "Garmin Vivoactive 5 smartwatch"
+    },
+    {
+      "name": "Amazfit Active",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Jugadores que buscan modo pádel nativo, peso mínimo y gran batería por menos de 130 €",
+      "weightGrams": "24 g (sin correa)",
+      "shapeAndBalance": "42 mm · Pantalla AMOLED 1,75 pulgadas",
+      "materialOrTech": "Zepp OS + Modo Pádel + GPS 5 satélites",
+      "priceRange": "99 – 130 € / $",
+      "keySpecs": [
+        "Modo deportivo Pádel integrado dentro de Zepp OS",
+        "Peso ultraligero de 24 g (apenas 35 g con correa)",
+        "Hasta 14 días de autonomía con uso típico",
+        "Compatible tanto con Android como con iPhone"
+      ],
+      "pros": [
+        "Relación precio-prestaciones difícil de superar",
+        "Pantalla grande muy clara para ver pulsaciones y tiempo de partido",
+        "Batería de casi dos semanas"
+      ],
+      "cons": [
+        "Menos ecosistema de apps de marcador de terceros que Garmin o Apple",
+        "Métricas de recuperación algo más básicas que Garmin"
+      ],
+      "analysis": "El Amazfit Active demuestra que no hace falta gastar 300 euros para monitorizar tus partidos de pádel con fiabilidad. Incluye el deporte Pádel directamente en su listado de entrenamientos, midiendo frecuencia cardíaca, zonas aeróbicas y consumo calórico durante todo el encuentro. Al ser extremadamente fino y ligero, desaparece en la muñeca desde el primer peloteo y su batería de dos semanas te evita estar pendiente del cargador antes de cada partido.",
+      "queryES": "Amazfit Active reloj deportivo",
+      "queryUS": "Amazfit Active smartwatch"
+    },
+    {
+      "name": "Apple Watch SE + Padel Tracker",
+      "badge": "Mejor Marcador de Puntos",
+      "bestFor": "Usuarios de iPhone que quieren llevar el marcador exacto de sets y juegos con un toque",
+      "weightGrams": "26–33 g (caja 40/44 mm)",
+      "shapeAndBalance": "40 o 44 mm · Pantalla Retina OLED",
+      "materialOrTech": "watchOS + Apps Padel Tracker / Padel Keeper",
+      "priceRange": "240 – 295 € / $",
+      "keySpecs": [
+        "Acceso a apps especializadas de tanteo de pádel (sets, tie-break, punto de oro)",
+        "Detección automática de entrenamientos de tenis/raqueta en Apple Fitness",
+        "Integración total con iPhone para notificaciones y llamadas",
+        "Correas deportivas fluoroelastómero o velcro muy seguras"
+      ],
+      "pros": [
+        "Las mejores aplicaciones del mercado para llevar el marcador en pista",
+        "Sensor cardíaco de altísima precisión en cambios bruscos de ritmo",
+        "Muy cómodo y personalizable con correas transpirables"
+      ],
+      "cons": [
+        "Requiere carga prácticamente diaria (18–24 h de batería)",
+        "Solo compatible con usuarios de iPhone"
+      ],
+      "analysis": "Si tu principal problema en partidos igualados es recordar si vais 40-30 o 30-40 y quieres llevar estadísticas reales de puntos ganados, el Apple Watch SE combinado con aplicaciones como Padel Keeper o Padel Tracker es imbatible. Con un simple toque en la pantalla sumas el punto para tu pareja o los rivales, gestionas el punto de oro y revisas al terminar la duración de cada set junto a tu frecuencia cardíaca media.",
+      "queryES": "Apple Watch SE reloj inteligente",
+      "queryUS": "Apple Watch SE smartwatch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-mide-realmente-un-reloj-en-padel",
+      "heading": "Qué mide realmente un reloj deportivo en un partido de pádel",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del running o el ciclismo, el pádel se juega en una caja de 20x10 metros con paredes y techos frecuentes. Por eso el GPS no es el protagonista en pista (en clubs indoor apenas tiene señal y en exteriores los rebotes entre cristales distorsionan el trazado): lo que de verdad aporta valor es el sensor óptico de frecuencia cardíaca, la medición de picos anaeróbicos y el cálculo de carga de entrenamiento.",
+        "Un buen reloj te muestra cuándo estás recuperado para el siguiente partido y te permite llevar un contador fiable de puntos, juegos y sets sin interrumpir el ritmo del encuentro discutiendo el tanteo."
+      ],
+      "bullets": [
+        "Frecuencia cardíaca en tiempo real: el pádel combina picos del 85–90 % con descansos breves.",
+        "Contador de puntos/sets: evita olvidos en tie-breaks y partidos igualados.",
+        "Peso y grosor contenidos: imprescindible para no golpear la caja contra la pala o el cristal."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Lleva el reloj en la muñeca contraria a la pala y usa una correa de velcro o silicona ajustada un punto más firme durante el partido para que el sensor lea bien el pulso."
+      }
+    },
+    {
+      "id": "botones-fisicos-vs-pantalla-tactil-en-pista",
+      "heading": "Botones físicos vs pantalla táctil cuando sudas jugando",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a usar tu reloj para marcar cada punto que ganas en un partido, ten en cuenta que en el segundo set tendrás los dedos húmedos de sudor y polvo de sílice. Las pantallas puramente táctiles pueden fallar al primer toque o registrar pulsaciones fantasma con la manga.",
+        "Por eso modelos con botones físicos dedicados como el Garmin Forerunner 165 resultan tan cómodos en pista. Si optas por un smartwatch táctil como Apple Watch SE o Vivoactive 5, activa el bloqueo de agua o configura accesos simples de un solo toque para sumar puntos."
+      ]
+    },
+    {
+      "id": "proteccion-del-reloj-frente-a-cristales",
+      "heading": "Cómo proteger la pantalla del reloj de roces contra malla y vidrio",
+      "level": 2,
+      "paragraphs": [
+        "Al defender bolas pegadas al cristal lateral o lanzarse a por una dejada cerca de la verja metálica, es fácil rozar el reloj. Colocar un protector de hidrogel fino o una carcasa transparente de TPU de 2 gramos evita rayones irreversibles en la pantalla AMOLED sin sumar volumen."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué reloj deportivo con modo pádel elegir según tu uso",
+    "paragraphs": [
+      "Si buscas el mejor equilibrio entre perfil nativo de pádel, autonomía de más de diez días y métricas de recuperación corporal, el Garmin Vivoactive 5 es el ganador global. Si además corres habitualmente y prefieres botones físicos infalibles con las manos sudadas, el Garmin Forerunner 165 te dará un extra de control.",
+      "Para presupuestos ajustados que solo quieren registrar actividad de pádel sin gastar mucho, el Amazfit Active cumple con nota. Y si ya tienes iPhone y tu prioridad número uno es llevar el marcador punto a punto con las mejores apps de pádel, el Apple Watch SE es la herramienta más cómoda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿En qué muñeca debo llevar el reloj al jugar al pádel?",
+      "answer": "Siempre en la muñeca de la mano no dominante (la izquierda si eres diestro). Así evitas molestias al flexionar la muñeca de golpeo y reduces la distorsión del sensor cardíaco por la vibración de la pala."
+    },
+    {
+      "question": "¿Funciona el GPS de un reloj jugando al pádel indoor?",
+      "answer": "No con precisión bajo techo metálico o lona. En pistas cubiertas es mejor usar un perfil de pádel que desactive el GPS o no dependa de él, midiendo pulsaciones, tiempo y calorías sin gastar batería buscando satélites."
+    },
+    {
+      "question": "¿Cuántas calorías se queman en un partido de pádel de 90 minutos?",
+      "answer": "Según la intensidad del partido, peso corporal y nivel de juego, un encuentro de 90 minutos suele rondar entre 500 y 850 kcal reales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-entrenamiento-pista-padel",
+    "ropa-tecnica-padel-transpirable-bolsillo-pelotas",
+    "reglamento-oficial-padel-fip-resumen",
+    "empunadura-continental-padel-como-agarrar",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

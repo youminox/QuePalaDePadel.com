@@ -1,0 +1,203 @@
+{
+  "id": 219,
+  "slug": "diferencias-pista-padel-indoor-vs-outdoor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-tactica-reglamento",
+  "title": "Pista Indoor vs Outdoor en Pádel: Altura, Bola y Táctica",
+  "metaDescription": "Guía técnica verificada sobre pista indoor vs outdoor en pádel: explicación paso a paso, errores habituales, tabla práctica y equipamiento recomendado para pá",
+  "primaryKeyword": "diferencias jugar padel indoor vs outdoor",
+  "secondaryKeywords": [
+    "diferencias jugar padel indoor vs outdoor padel",
+    "guia diferencias jugar padel indoor vs outdoor",
+    "head padel pro recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver diferencias jugar padel indoor vs outdoor con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Head Padel Pro",
+    "Bullpadel Next Pro"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "360–375 g",
+    "idealShapeOrBalance": "Adaptar presión de pelota y altura del globo",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "En outdoor con frío o viento, calienta más tiempo el hombro antes de rematar bolas descentradas.",
+    "keyAlert": "En indoor los globos altos deben medir la altura del techo; en outdoor el sol, el viento y la humedad cambian el bote en cada set."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1107,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal entre jugar al pádel indoor y outdoor está en la previsibilidad del entorno: en pista cubierta no hay viento ni sol, los cristales mantienen temperatura estable y el límite lo marca la altura del techo; al aire libre el viento desvía los globos, el sol deslumbra en el remate y la humedad o el calor alteran drásticamente la velocidad de la pelota.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas y tácticas entre pista indoor y pista outdoor",
+    "headers": [
+      "Factor",
+      "Pista Indoor (Cubierta)",
+      "Pista Outdoor (Exterior)",
+      "Ajuste Táctico",
+      "Impacto en Juego"
+    ],
+    "rows": [
+      [
+        "Viento y sol",
+        "Nulos · Luz artificial fija",
+        "Presentes · Deslumbramiento",
+        "Globo más bajo con viento en contra",
+        "Alto"
+      ],
+      [
+        "Altura del globo",
+        "Limitada por techo (6–10 m)",
+        "Ilimitada hacia el cielo",
+        "En outdoor puedes defender muy alto",
+        "Muy alto"
+      ],
+      [
+        "Humedad en cristales",
+        "Estable (salvo condensación)",
+        "Rocío nocturno hace resbalar la bola",
+        "Bloquear en vez de esperar rebote bajo",
+        "Alto"
+      ],
+      [
+        "Velocidad de pelota",
+        "Regular todo el año",
+        "Muy rápida con sol, lenta con frío",
+        "Elegir pelota Pro S+ o Pro según clima",
+        "Medio-alto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Padel Pro",
+      "badge": "Control en Exterior",
+      "bestFor": "Partidos outdoor con calor o pistas rápidas donde necesitas que la pelota no se descontrole.",
+      "weightGrams": "56–59 g",
+      "shapeAndBalance": "Velocidad media · Control",
+      "materialOrTech": "Núcleo presurizado estándar · Fieltro clásico",
+      "priceRange": "5,00 – 7,00 € / $ (bote)",
+      "keySpecs": [
+        "Velocidad moderada que facilita el control con viento",
+        "Fieltro visible amarillo de contraste estándar",
+        "Bote predecible en pistas calientes",
+        "Ideal para niveles iniciación e intermedio"
+      ],
+      "pros": [
+        "No se desboca en tardes calurosas al aire libre",
+        "Permite defender globos con mayor margen de error",
+        "Fácil de encontrar en packs económicos"
+      ],
+      "cons": [
+        "Se queda algo lenta en indoor frío o invierno húmedo",
+        "Pierde presión más rápido que las versiones S+ o Next Pro"
+      ],
+      "analysis": "Cuando juegas al aire libre en días cálidos y secos, una pelota demasiado viva convierte el partido en un intercambio de remates imposibles de defender. La Head Padel Pro modera ese exceso de bote para que puedas trabajar el punto con globos y bandejas controladas.",
+      "queryES": "Head Padel Pro pelotas padel",
+      "queryUS": "Head Padel Pro padel balls"
+    },
+    {
+      "name": "Bullpadel Next Pro",
+      "badge": "Estabilidad Indoor/Outdoor",
+      "bestFor": "Jugadores de club que alternan pistas cubiertas y exteriores buscando respuesta homogénea.",
+      "weightGrams": "56–59,4 g",
+      "shapeAndBalance": "Velocidad media-alta · Fieltro natural",
+      "materialOrTech": "Caucho alta densidad · Fieltro natural FIP",
+      "priceRange": "5,50 – 7,50 € / $ (bote)",
+      "keySpecs": [
+        "Homologación FIP para competición",
+        "Fieltro compacto resistente a la humedad y la abrasión",
+        "Presión estable durante varios partidos",
+        "Buen equilibrio entre salida y control"
+      ],
+      "pros": [
+        "Rinde con fiabilidad tanto en nave indoor como en exterior",
+        "Rebote muy limpio en cristales secos",
+        "No se esponja rápido con humedad ligera"
+      ],
+      "cons": [
+        "Precio algo superior al de pelotas básicas",
+        "Requiere presurizador para estirar al cuarto partido"
+      ],
+      "analysis": "Si cambias a menudo entre club cubierto y pistas al aire libre, la Bullpadel Next Pro ofrece un comportamiento muy equilibrado en ambos escenarios. Su fieltro natural aguanta mejor las variaciones de humedad que otros modelos sintéticos.",
+      "queryES": "Bullpadel Next Pro pelotas padel",
+      "queryUS": "Bullpadel Next Pro padel balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "techo-y-globos-indoor-vs-outdoor",
+      "heading": "El techo y la altura del globo: cómo cambia tu defensa",
+      "level": 2,
+      "paragraphs": [
+        "En una pista indoor, la arquitectura de la nave condiciona tu defensa desde el primer punto. Aunque la normativa FIP recomienda al menos 6 metros de altura libre (y 8 metros en pistas nuevas), muchos clubes cuentan con vigas, focos o techos bajos a 6 o 7 metros. Tocar el techo o sus luminarias con un globo implica punto perdido automáticamente, lo que obliga a tirar globos más tensos y con menor margen.",
+        "Al aire libre no existe límite superior: puedes defender lanzando globos altísimos al cielo para ganar tiempo de recuperación cuando estás muy forzado en la esquina. Además, un globo muy alto obliga al rival a mirar contra el sol o el cielo abierto, dificultando enormemente el cálculo del remate."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "En pistas indoor con techo bajo, practica el globo tenso a media altura sobre el revés del rival en lugar de buscar parabólicas altísimas."
+      }
+    },
+    {
+      "id": "viento-sol-y-sombras-outdoor",
+      "heading": "Viento, sol y sombras: la táctica invisible del pádel exterior",
+      "level": 2,
+      "paragraphs": [
+        "Jugar al aire libre introduce variables que no existen bajo techo. Con viento a favor, tus globos tienden a pasarse al cristal de fondo y tus bandejas aceleran en el aire; con viento en contra, la bola se frena en seco y cae corta en mitad de pista, regalando remates fáciles al rival. Aprender a leer la dirección del aire antes de cada cambio de lado es vital.",
+        "El sol también juega su partido: cuando sacas o rematas mirando al sol de tarde, conviene usar gorra o visera y optar por bandejas seguras o chiquitas en lugar de buscar remates planos a ciegas."
+      ],
+      "bullets": [
+        "Con viento en contra: juega más bolas por abajo y globos más largos.",
+        "Con viento a favor: aprieta la volea y reduce la fuerza del globo.",
+        "Con sol de frente: prioriza el globo al lado donde el rival tenga peor ángulo."
+      ]
+    },
+    {
+      "id": "cristales-humedad-y-salida-por-puerta",
+      "heading": "Cristales húmedos y salidas por la puerta en ambos entornos",
+      "level": 2,
+      "paragraphs": [
+        "En pistas outdoor por la noche o en zonas costeras, la condensación forma una película invisible de humedad sobre los cristales. Cuando la pelota impacta contra un vidrio húmedo, no rebota hacia arriba: resbala hacia abajo y sale muerta casi a ras de suelo. En esas noches, esperar la bola detrás es suicida; debes anticipar el bote y golpear antes de que toque la pared.",
+        "Respecto al juego exterior (salida por la puerta), las pistas indoor suelen tener pasillos amplios y suelo uniforme para correr fuera, aunque algunas naves tienen columnas cercanas. En outdoor hay que vigilar el cambio de pavimento o desniveles fuera de la puerta antes de lanzarse a por un remate por tres."
+      ]
+    },
+    {
+      "id": "iluminacion-y-ruido-acustico",
+      "heading": "Visibilidad de la bola, focos y acústica en pistas cubiertas",
+      "level": 2,
+      "paragraphs": [
+        "Las pistas indoor garantizan visibilidad estable a cualquier hora, pero si los focos están mal orientados o tienen poca potencia, las bolas altas que cruzan por delante de la luminaria pueden cegar un instante al rematador. Fijar la vista en la pelota desde que sale de la pala rival ayuda a no perderla en el aire.",
+        "Por último, el eco de las naves cubiertas amplifica el sonido del impacto, lo que a veces engaña al oído haciéndote creer que el rival pegó más fuerte de lo real. Mantén la calma visual y confía en la trayectoria real de la pelota."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es más fácil jugar al pádel indoor o outdoor?",
+      "answer": "En indoor es más fácil mantener la regularidad técnica porque no hay viento, sol ni humedad en los cristales. El outdoor exige mayor capacidad de adaptación táctica y lectura de las condiciones ambientales."
+    },
+    {
+      "question": "¿Qué pasa si la pelota toca una viga o foco del techo en indoor?",
+      "answer": "Según el reglamento oficial, si la pelota en juego toca el techo, vigas, focos o cualquier elemento ajeno a la pista, el punto termina automáticamente y lo pierde el jugador que golpeó la bola."
+    },
+    {
+      "question": "¿Por qué en outdoor por la noche la bola cae muerta en el cristal?",
+      "answer": "Por el rocío y la condensación nocturna sobre el vidrio. La humedad reduce la fricción y hace que la pelota patine hacia abajo en lugar de rebotar hacia delante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-entrenamiento-pista-padel",
+    "ropa-tecnica-padel-transpirable-bolsillo-pelotas",
+    "reglamento-oficial-padel-fip-resumen",
+    "empunadura-continental-padel-como-agarrar",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

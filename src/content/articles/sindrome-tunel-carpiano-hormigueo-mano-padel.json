@@ -1,0 +1,193 @@
+{
+  "id": 276,
+  "slug": "sindrome-tunel-carpiano-hormigueo-mano-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "entrenamiento-lesiones-mantenimiento",
+  "title": "Hormigueo en la Mano al Jugar al Pádel: Agarre y Prevención",
+  "metaDescription": "Guía técnica verificada sobre hormigueo en la mano al jugar al pádel: explicación paso a paso, errores habituales, tabla práctica y equipamiento recomendado p",
+  "primaryKeyword": "hormigueo en la mano jugando al padel causas",
+  "secondaryKeywords": [
+    "hormigueo en la mano jugando al padel causas padel",
+    "guia hormigueo en la mano jugando al padel causas",
+    "hesacore tour grip bullpadel recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver hormigueo en la mano jugando al padel causas con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Hesacore Tour Grip Bullpadel",
+    "ShockOut Dual Pro Grip"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "Grosor de puño adaptado a tu mano",
+    "idealShapeOrBalance": "Agarre relajado (4/10 de presión) + Continental",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Si sientes hormigueo en pulgar, índice y corazón, revisa el grosor del grip y evita flexionar la muñeca al bloquear.",
+    "keyAlert": "El hormigueo persistente o pérdida de fuerza al agarrar requiere valoración médica para descartar compresión nerviosa."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1134,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El hormigueo en la mano al jugar al pádel suele deberse a una compresión del nervio mediano (túnel carpiano) o del nervio cubital provocada por un puño demasiado fino o grueso, un agarre excesivamente tenso entre puntos y vibraciones repetidas en golpes descentrados. Ajustar el grosor del grip con un overgrip adecuado y relajar la mano entre golpes reduce drásticamente el problema.",
+  "comparisonTable": {
+    "caption": "Diagnóstico práctico según los dedos con hormigueo y ajuste de agarre recomendado",
+    "headers": [
+      "Zona de Hormigueo",
+      "Causa Habitual en Pádel",
+      "Ajuste Técnico",
+      "Ajuste de Material",
+      "Cuándo Parar"
+    ],
+    "rows": [
+      [
+        "Pulgar, índice y dedo medio",
+        "Compresión túnel carpiano + muñeca doblada",
+        "Muñeca firme sin quiebre en volea",
+        "Grip ergonómico (Hesacore) + grosor correcto",
+        "Si aparece adormecimiento nocturno"
+      ],
+      [
+        "Anular y meñique",
+        "Presión del tapón en palma o nervio cubital",
+        "No apoyar el canto sobre tapón duro",
+        "Overgrip acolchado o tapón blando",
+        "Si pierdes fuerza al cerrar la mano"
+      ],
+      [
+        "Toda la mano tras peloteo",
+        "Tensión continua de agarre + sudor",
+        "Soltar dedos al 3/10 entre golpes",
+        "Overgrip seco fresco cada 3–4 partidos",
+        "Si persiste más de 24 h tras jugar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hesacore Tour Grip Bullpadel",
+      "badge": "Solución Ergonómica en Puño",
+      "bestFor": "Jugadores que aprietan demasiado la pala y sufren fatiga palmar, calambres o sobrecarga en muñeca y codo",
+      "weightGrams": "15 g (aprox.)",
+      "shapeAndBalance": "Grip hexagonal de silicona · Talla estándar",
+      "materialOrTech": "Silicona alveolar antideslizante",
+      "priceRange": "18 – 24 € / $",
+      "keySpecs": [
+        "Diseño en panal hexagonal que encaja las falanges de forma natural",
+        "Reduce la fuerza de prensión necesaria para evitar que la pala gire",
+        "Amortigua vibraciones de alta frecuencia antes de llegar a la muñeca",
+        "Se instala directamente sobre el puño desnudo bajo un overgrip"
+      ],
+      "pros": [
+        "Disminuye notablemente la contracción continua de los flexores de los dedos",
+        "Mejora la estabilidad en bloqueos descentrados",
+        "Muy duradero: resiste toda la vida útil de varias palas"
+      ],
+      "cons": [
+        "Engorda ligeramente el puño y añade unos 12–15 g al mango",
+        "Requiere un partido de adaptación si nunca has usado relieve hexagonal"
+      ],
+      "analysis": "El Hesacore Tour Grip Bullpadel ataca una de las causas principales del hormigueo palmar: la tensión muscular sostenida. Al ofrecer apoyo anatómico en sus hexágonos, tus dedos no necesitan apretar el mango con tanta fuerza para sujetar la pala, descomprimiendo el túnel carpiano y reduciendo las vibraciones en cada impacto.",
+      "queryES": "Hesacore Tour Grip Bullpadel",
+      "queryUS": "Bullpadel Hesacore Tour Grip"
+    },
+    {
+      "name": "ShockOut Dual Pro Grip",
+      "badge": "Alternativa Acolchada + Antivibración",
+      "bestFor": "Jugadores con mano sensible que prefieren tacto cilíndrico blando con banda interior amortiguadora",
+      "weightGrams": "12 g",
+      "shapeAndBalance": "Grip con banda de EVA interior",
+      "materialOrTech": "Poliuretano + tira de espuma EVA",
+      "priceRange": "12 – 18 € / $",
+      "keySpecs": [
+        "Incorpora una banda interna de EVA en espiral que absorbe impactos",
+        "Mantiene una forma más tradicional que el Hesacore",
+        "Superficie adherente agradable al tacto",
+        "Fácil instalación con adhesivo base"
+      ],
+      "pros": [
+        "Muy cómodo para quien siente golpes secos en la palma o el meñique",
+        "No cambia radicalmente la geometría de la empuñadura",
+        "Buen precio"
+      ],
+      "cons": [
+        "Se desgasta antes que la silicona del Hesacore si se usa sin overgrip",
+        "Aumenta un poco el diámetro del puño"
+      ],
+      "analysis": "Si el relieve hexagonal del Hesacore no te convence pero necesitas amortiguar la vibración que duerme tu mano, el ShockOut Dual Pro Grip ofrece un acolchado continuo muy agradable que suaviza la presión del mango sobre los nervios palmares.",
+      "queryES": "ShockOut Dual Pro Grip padel",
+      "queryUS": "ShockOut Dual Pro Grip padel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-biomecanicas-del-hormigueo-en-la-mano",
+      "heading": "Por qué se duerme la mano jugando al pádel",
+      "level": 2,
+      "paragraphs": [
+        "La sensación de hormigueo, pinchazos eléctricos o adormecimiento en los dedos durante un partido es una señal clara de irritación nerviosa o compresión vascular temporal. En pádel, el origen casi nunca está en la pala por sí sola, sino en la combinación entre cómo agarras el puño y cuánta vibración recibe tu muñeca.",
+        "Cuando el mango es demasiado fino para tu mano, los flexores de los dedos deben cerrarse en exceso, aumentando la presión interna dentro del túnel carpiano por donde pasa el nervio mediano. Si por el contrario el puño es demasiado grueso, no puedes rodearlo con comodidad y acabas forzando el pulgar y la base de la palma contra el tapón."
+      ]
+    },
+    {
+      "id": "como-medir-el-grosor-ideal-del-puño",
+      "heading": "La prueba del dedo índice para saber si tu grip tiene el grosor correcto",
+      "level": 2,
+      "paragraphs": [
+        "Existe una regla sencilla y muy fiable para comprobar si el diámetro de tu empuñadura es el adecuado. Empuña tu pala con agarre continental normal y observa el espacio libre que queda entre las yemas de los dedos (anular y corazón) y la base del pulgar (eminencia tenar).",
+        "En ese hueco debería caber exactamente el grosor del dedo índice de tu mano contraria (alrededor de 8 a 10 milímetros). Si tus dedos tocan la palma, el puño es demasiado fino y necesitas añadir un overgrip más; si queda mucho más de un dedo de separación, el puño es demasiado grueso y debes retirar capas."
+      ],
+      "bullets": [
+        "Puño demasiado fino: provoca exceso de cierre muscular y compresión carpiana.",
+        "Puño demasiado grueso: impide soltar la muñeca y sobrecarga el antebrazo.",
+        "Espacio ideal: cabe justo un dedo índice entre yemas y palma."
+      ]
+    },
+    {
+      "id": "habitos-en-pista-y-prevencion-fuera-de-ella",
+      "heading": "Hábitos técnicos en pista para liberar la presión de la mano",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores mantienen la mano apretada al 8 sobre 10 durante los 90 minutos del partido, incluso mientras caminan a recoger las pelotas. Entrena el hábito de sujetar la pala con una presión relajada (3 o 4 sobre 10) en posición de espera y apretar únicamente en el instante del impacto.",
+        "Además, evita quebrar la muñeca hacia atrás o hacia abajo al bloquear voleas rápidas; mantén la articulación neutra y absorbe el golpe con el antebrazo y las piernas. Si el hormigueo aparece también fuera de la pista, por las noches al dormir o al sujetar el teléfono, consulta con un fisioterapeuta o médico especialista."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Entre punto y punto, cambia la pala a la mano no dominante durante cinco segundos y abre y cierra los dedos de la mano golpeadora para reactivar la circulación."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo adaptar tu pala si sufres hormigueo recurrente",
+    "paragraphs": [
+      "Empieza por lo más barato y efectivo: retira los overgrips viejos y aplastados, mide tu grosor ideal con la prueba del dedo índice y monta un grip ergonómico como el Hesacore o un grip acolchado ShockOut con un overgrip fresco encima.",
+      "Si además juegas con una pala muy dura de carbono 18K o 24K y balance alto, valora probar antivibradores en los agujeros o cambiar a una pala de goma blanda y balance bajo que reduzca la vibración en cada impacto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es peligroso jugar al pádel si se me duerme la mano?",
+      "answer": "Un hormigueo puntual por apretar demasiado un grip gastado suele resolverse ajustando el agarre, pero si el adormecimiento se repite en cada partido, persiste después de jugar o te despierta por la noche, debes acudir al médico para descartar síndrome del túnel carpiano."
+    },
+    {
+      "question": "¿Un overgrip muy fino puede causar hormigueo?",
+      "answer": "Sí. Si tu mano es grande y llevas solo un overgrip fino sobre un grip estrecho, tendrás que cerrar demasiado los dedos para sujetar la pala, aumentando la presión sobre el túnel carpiano y fatigando el antebrazo."
+    },
+    {
+      "question": "¿Ayudan los manguitos compresivos o muñequeras en estos casos?",
+      "answer": "Una muñequera deportiva clásica puede estabilizar ligeramente la muñeca, pero si aprieta en exceso justo sobre el pliegue palmar puede empeorar la compresión del nervio. Es mejor corregir primero el grosor del puño y la relajación del agarre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-recuperacion-lesiones-padel",
+    "theraband-flexbar-epicondilitis-padel-analisis",
+    "epicondilitis-codo-tenista-padel-rehabilitacion",
+    "calentamiento-10-minutos-antes-jugar-padel"
+  ]
+}

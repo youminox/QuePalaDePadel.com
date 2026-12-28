@@ -1,0 +1,205 @@
+{
+  "id": 140,
+  "slug": "lumbalgia-dolor-espalda-baja-remate-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "entrenamiento-lesiones-mantenimiento",
+  "title": "Lumbalgia en Pádel: Por Qué Duele al Rematar y Cómo Corregirlo",
+  "metaDescription": "Guía técnica verificada sobre lumbalgia en pádel: explicación paso a paso, errores habituales, tabla práctica y equipamiento recomendado para pádel.",
+  "primaryKeyword": "dolor de espalda baja lumbalgia jugando padel",
+  "secondaryKeywords": [
+    "dolor de espalda baja lumbalgia jugando padel padel",
+    "guia dolor de espalda baja lumbalgia jugando padel",
+    "foam roller triggerpoint recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver dolor de espalda baja lumbalgia jugando padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Foam Roller TriggerPoint",
+    "Asics Gel-Resolution 9 Padel"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "Calzado con buena amortiguación + rodillo liberación miofascial",
+    "idealShapeOrBalance": "Evitar hiperextensión lumbar al rematar",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "La mayoría de lumbalgias al rematar nacen por golpear la bola por detrás de la cabeza arqueando la espalda hacia atrás.",
+    "keyAlert": "Calienta caderas y core antes de rematar en frío; un psoas acortado tira directamente de la zona lumbar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1204,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lumbalgia al rematar en pádel se produce principalmente por una hiperextensión lumbar forzada: cuando el globo te queda ligeramente atrás y arqueas la espalda en lugar de retroceder con los pies para impactar delante del cuerpo. A esto se suman la rigidez de cadera, un core débil y zapatillas con amortiguación vencida sobre pistas de hormigón.",
+  "comparisonTable": {
+    "caption": "Causas biomecánicas de lumbalgia en pádel y correcciones prácticas",
+    "headers": [
+      "Factor desencadenante",
+      "Qué ocurre en la columna",
+      "Error habitual",
+      "Corrección técnica o material",
+      "Resultado en pista"
+    ],
+    "rows": [
+      [
+        "Rematar detrás de la cabeza",
+        "Compresión de carillas articulares lumbares",
+        "No ajustar con pasos atrás",
+        "Retroceder 1 paso más y golpear delante",
+        "Descarga la espalda y da más potencia"
+      ],
+      [
+        "Psoas y glúteos rígidos",
+        "Basculación pélvica y tensión lumbar",
+        "Entrar a pista directo desde la silla",
+        "Foam roller + movilidad de cadera 5 min",
+        "Rotación fluida sin tirón lumbar"
+      ],
+      [
+        "Core abdominal pasivo",
+        "La espalda absorbe toda la rotación",
+        "Arquear sin activar el abdomen",
+        "Planchas y antirotaciones 2 días/sem",
+        "Estabilidad al saltar y aterrizar"
+      ],
+      [
+        "Zapatillas sin amortiguación",
+        "Impacto seco en cada caída de salto",
+        "Usar calzado desgastado >1 año",
+        "Zapatilla con GEL o espuma reactiva",
+        "Menor choque axial en vértebras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Foam Roller TriggerPoint",
+      "badge": "Descarga Lumbar y Cadera",
+      "bestFor": "Jugadores con sobrecarga en espalda baja, glúteos e isquiotibiales tras partidos intensos",
+      "weightGrams": "660 g aprox. (33 cm)",
+      "shapeAndBalance": "Cilindro Grid con núcleo hueco rígido",
+      "materialOrTech": "Espuma EVA Grid multidimensional de alta densidad",
+      "priceRange": "28 – 42 € / $",
+      "keySpecs": [
+        "Superficie Grid patentada que imita la presión de manos y dedos",
+        "Núcleo interno rígido que no se deforma con el peso corporal",
+        "Tamaño compacto de 33 cm ideal para llevar o tener en casa",
+        "Perfecto para liberar glúteos, piramidal, dorsales y cuádriceps"
+      ],
+      "pros": [
+        "Libera la tensión de glúteos y caderas que tira de la zona lumbar",
+        "Durabilidad de años sin hundirse",
+        "Muy útil tanto en el calentamiento suave como tras el partido"
+      ],
+      "cons": [
+        "No debe pasarse directamente apretando fuerte sobre las vértebras lumbares",
+        "Requiere constancia de 5–8 minutos tras jugar para notar mejoría"
+      ],
+      "analysis": "El Foam Roller TriggerPoint GRID es una herramienta excelente para combatir la rigidez de caderas y espalda asociada al pádel. Cuando pasas ocho horas sentado antes del partido, los flexores de cadera y los glúteos llegan acortados y obligan a la zona lumbar a compensar cada giro y remate. Rodar cinco minutos sobre glúteos, piramidal, banda iliotibial y espalda dorsal antes o después de jugar devuelve movilidad a la pelvis y alivia la sobrecarga en la espalda baja.",
+      "queryES": "Foam Roller TriggerPoint Grid",
+      "queryUS": "TriggerPoint GRID Foam Roller"
+    },
+    {
+      "name": "Asics Gel-Resolution 9 Padel",
+      "badge": "Máxima Amortiguación Axial",
+      "bestFor": "Jugadores que sufren dolor lumbar tras saltar y caer sobre pistas de hormigón poroso",
+      "weightGrams": "380–400 g",
+      "shapeAndBalance": "Chasis estable · GEL delantero y trasero",
+      "materialOrTech": "Tecnología GEL + FlyteFoam + Dynawall",
+      "priceRange": "115 – 155 € / $",
+      "keySpecs": [
+        "Cápsulas de GEL en talón y antepié para absorber aterrizajes",
+        "Mediasuela FlyteFoam de recuperación constante sin apelmazarse",
+        "Estabilidad lateral Dynawall para evitar gestos bruscos de tronco",
+        "Suela específica de pádel de gran durabilidad"
+      ],
+      "pros": [
+        "Reduce notablemente el impacto seco que sube hacia la columna al rematar",
+        "Mantiene su capacidad de amortiguación durante muchos meses",
+        "Estabilidad total en frenadas bajas de defensa"
+      ],
+      "cons": [
+        "Peso algo superior a zapatillas ultraligeras",
+        "Horma firme que necesita un par de usos para adaptarse"
+      ],
+      "analysis": "Aunque parezca sorprendente, unas zapatillas con la mediasuela cedida son una causa frecuente de lumbalgia en pádel. Cada vez que saltas para ejecutar un remate por tres o un smash plano y aterrizas sobre una losa de hormigón, el impacto viaja desde el talón directo a los discos lumbares. Las Asics Gel-Resolution 9 Padel combinan cápsulas de GEL con espuma FlyteFoam para disipar esa onda de choque, protegiendo tu espalda baja en cada apoyo.",
+      "queryES": "Asics Gel Resolution 9 Padel zapatillas",
+      "queryUS": "Asics Gel Resolution 9 Padel shoes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-lumbalgia-en-el-remate",
+      "heading": "Por qué duele la espalda baja exactamente al rematar en pádel",
+      "level": 2,
+      "paragraphs": [
+        "El remate (especialmente el remate por tres o el liftado) es el gesto más exigente para la columna lumbar en el pádel. Para imprimir efecto liftado o golpear fuerte cuando la pelota ha caído ligeramente detrás de ti, el jugador amateur tiende a arquear la espalda hacia atrás en una hiperextensión lumbar rápida seguida de una rotación brusca.",
+        "En esa posición arqueada, las carillas articulares posteriores de las vértebras lumbares chocan entre sí bajo compresión mientras los discos soportan fuerzas de cizallamiento. Repetir ese gesto diez o quince veces por partido —y más aún en frío en el primer juego— acaba desencadenando contracturas paravertebrales o lumbalgia mecánica aguda."
+      ],
+      "bullets": [
+        "Golpear detrás de la vertical de tu cabeza obliga a arquear la zona lumbar.",
+        "Si el globo te supera hacia atrás, es mejor usar bandeja, gancho o dejar botar.",
+        "Un remate potente nace de la rotación de caderas y piernas, no de doblar la espalda."
+      ],
+      "callout": {
+        "label": "Regla Biomecánica",
+        "text": "Da siempre un paso más hacia atrás de lo que crees necesario antes de rematar: impactar 20 cm por delante de tu frente protege la espalda y multiplica la potencia."
+      }
+    },
+    {
+      "id": "postura-defensiva-y-trabajo-de-oficina",
+      "heading": "El doble golpe: 8 horas sentado y flexión continua en defensa",
+      "level": 2,
+      "paragraphs": [
+        "El pádel no solo castiga la espalda por arriba; también la exige por abajo cuando defendemos bolas bajas doblando la cintura en lugar de flexionar rodillas y caderas. Si llegas al club directamente tras ocho horas sentado frente al ordenador, tu psoas ilíaco está acortado y tus glúteos están dormidos.",
+        "Al flexionar el tronco con las piernas casi estiradas para levantar una salida de pared baja, los músculos erectores lumbares asumen todo el peso del torso como una grúa sobrecargada."
+      ],
+      "bullets": [
+        "Baja el centro de gravedad flexionando rodillas y tobillos, manteniendo la espalda neutra.",
+        "Dedica 5 minutos antes de entrar a pista a rotaciones suaves de cadera y gato-camello.",
+        "Usa un rodillo de espuma sobre glúteos e isquiotibiales después de jugar para soltar la pelvis."
+      ]
+    },
+    {
+      "id": "plan-prevencion-core-y-calzado",
+      "heading": "Plan práctico de 3 pasos para jugar sin dolor lumbar",
+      "level": 2,
+      "paragraphs": [
+        "Primero, corrige tu selección de remate: reserva el smash potente solo para globos cortos que puedas impactar delante de ti. Segundo, fortalece tu faja abdominal dos días por semana con planchas frontales, planchas laterales y ejercicios antirotación (como Pallof press), que actúan como un cinturón natural protegiendo las vértebras.",
+        "Tercero, vigila la suela y la mediasuela de tus zapatillas: si notas los talones duros o planos, renuévalas para que el calzado absorba el impacto de los saltos antes de que llegue a tu espalda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento de apoyo para prevenir la lumbalgia en pádel",
+    "paragraphs": [
+      "Ningún accesorio sustituye a una buena técnica de pies y un core fuerte, pero dos elementos marcan una diferencia real en la prevención diaria: unas zapatillas con amortiguación sólida en talón y antepié (como las Asics Gel-Resolution 9 Padel) para amortiguar las caídas tras el remate, y un rodillo de liberación miofascial como el Foam Roller TriggerPoint para descargar glúteos y espalda dorsal en casa.",
+      "Si el dolor lumbar irradia hacia la pierna, provoca hormigueo o persiste en reposo tras varios días, consulta siempre con un médico o fisioterapeuta antes de volver a competir."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es bueno usar faja lumbar para jugar al pádel?",
+      "answer": "Solo de forma puntual si un profesional lo indica en una fase de recuperación. Usarla de forma crónica debilita la musculatura profunda del abdomen; es mucho mejor fortalecer el core y corregir la técnica de remate."
+    },
+    {
+      "question": "¿Puedo pasar el foam roller directamente sobre la espalda baja?",
+      "answer": "No se recomienda presionar directamente con un rodillo rígido sobre las vértebras lumbares. Es mucho más seguro y eficaz trabajar glúteos, piramidal, caderas, isquiotibiales y espalda alta (dorsal)."
+    },
+    {
+      "question": "¿El peso de la pala influye en el dolor de espalda baja?",
+      "answer": "Indirectamente sí: una pala demasiado pesada o cabezona te hace llegar tarde al remate y te obliga a arquear más la espalda para compensar la falta de aceleración."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-recuperacion-lesiones-padel",
+    "theraband-flexbar-epicondilitis-padel-analisis",
+    "epicondilitis-codo-tenista-padel-rehabilitacion",
+    "calentamiento-10-minutos-antes-jugar-padel"
+  ]
+}

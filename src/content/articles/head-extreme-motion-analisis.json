@@ -1,0 +1,238 @@
+{
+  "id": 224,
+  "slug": "head-extreme-motion-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "palas-potencia-ataque",
+  "title": "Head Extreme Motion: Análisis de Potencia Manejable",
+  "metaDescription": "Análisis real de Head Extreme Motion: peso, balance, goma, pros y contras en pista, comparativa con Head Extreme Pro y Head Speed Motion y precios en Amazon E",
+  "primaryKeyword": "head extreme motion analisis",
+  "secondaryKeywords": [
+    "head extreme motion analisis amazon",
+    "Head Extreme Motion opiniones",
+    "comparativa head extreme motion y head extreme pro"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar head extreme motion analisis con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Head Extreme Motion",
+    "Head Extreme Pro",
+    "Head Speed Motion"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "360 g (±10 g)",
+    "idealShapeOrBalance": "Diamante · Balance medio-alto (268 mm)",
+    "recommendedLevel": "Intermedio-Avanzado / Competición",
+    "armSafetyTip": "Su peso contenido de 360 g reduce la carga en el hombro al rematar respecto a diamantes de 375 g, aunque su balance sigue siendo alto.",
+    "keyAlert": "Es la pala de Paula Josemaría: combina molde diamante y Power Foam en un peso ágil de 360 gramos para atacar sin perder velocidad en volea."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1480,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Head Extreme Motion es una pala de potencia en formato diamante diseñada para jugadores intermedios-avanzados y de competición que quieren pegada arriba sin sufrir el peso excesivo de una pala de 375 gramos. Con sus 360 gramos, tecnología Auxetic y núcleo Power Foam, acelera muy rápido en la red y facilita el remate con comodidad.",
+  "comparisonTable": {
+    "caption": "Comparativa de ataque manejable: Head Extreme Motion frente a sus rivales",
+    "headers": [
+      "Modelo",
+      "Peso / Balance",
+      "Forma / Nivel",
+      "Caras / Núcleo",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Head Extreme Motion",
+        "360 g · Medio-alto (268 mm)",
+        "Diamante · Avanzado",
+        "Híbrido Carbono/Fibra · Power Foam",
+        "Potencia ágil y rápida"
+      ],
+      [
+        "Head Extreme Pro",
+        "370 g · Alto (272 mm)",
+        "Diamante · Competición",
+        "Híbrido Carbono/Fibra · Power Foam",
+        "Potencia bruta y brazo fuerte"
+      ],
+      [
+        "Head Speed Motion",
+        "360 g · Medio (270 mm)",
+        "Lágrima · Intermedio-Avanzado",
+        "Híbrido Carbono/Fibra · Power Foam",
+        "Polivalencia ligera"
+      ],
+      [
+        "Bullpadel Vertex 04 Woman",
+        "345–360 g · Alto",
+        "Diamante · Avanzado",
+        "Fibrix · MultiEva",
+        "Potencia ligera con tacto elástico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Head Extreme Motion",
+      "badge": "Protagonista · Potencia Ágil",
+      "bestFor": "Jugadores agresivos (hombres o mujeres) que buscan formato diamante con velocidad de muñeca para volear rápido y rematar sin fatiga.",
+      "weightGrams": "360 g",
+      "shapeAndBalance": "Diamante · Balance medio-alto (268 mm)",
+      "materialOrTech": "Superficie Híbrida (Carbono + Fibra) · Power Foam · Auxetic",
+      "priceRange": "175 – 245 € / $",
+      "keySpecs": [
+        "Peso oficial de 360 gramos para máxima aceleración de brazo",
+        "Tecnología Auxetic en el puente que optimiza la sensación de impacto",
+        "Caras híbridas de carbono y fibra de vidrio con rugosidad Extreme Spin",
+        "Tapón blando Soft Butt Cap en la base del puño para filtrar vibraciones"
+      ],
+      "pros": [
+        "Acelera en el remate con mucha menos fatiga de hombro que la Extreme Pro",
+        "Salida de bola muy viva gracias al Power Foam",
+        "Muy rápida en duelos de volea refleja cerca de la red"
+      ],
+      "cons": [
+        "Menor estabilidad que una pala de 375 g al bloquear remates muy violentos",
+        "La pintura mate y el acabado rugoso requieren protector ante roces"
+      ],
+      "analysis": "La Head Extreme Motion resuelve el mayor dilema de los jugadores ofensivos de club: querer el mordiente de una pala diamante sin acabar el tercer set con el antebrazo cargado. Al situarse en torno a los 360 gramos, te permite armar la víbora y la bandeja agresiva en menos tiempo, generando velocidad de cabeza de pala por pura aceleración en lugar de masa bruta. Su goma Power Foam ofrece una salida alegre y elástica que ayuda muchísimo en defensa cuando estás agobiado en la esquina, mientras que el tejido híbrido de carbono y fibra de vidrio evita que se sienta como un ladrillo. El tapón blando Soft Butt Cap remata un conjunto sorprendentemente cómodo para ser una diamante. Si juegas en revés o eres un jugador de derecha con vocación ofensiva, esta Extreme Motion te da potencia real con margen de error.",
+      "queryES": "Head Extreme Motion pala padel",
+      "queryUS": "Head Extreme Motion padel racket"
+    },
+    {
+      "name": "Head Extreme Pro",
+      "badge": "Más Potencia Bruta",
+      "bestFor": "Pegadores físicos de nivel avanzado con buena técnica que buscan la máxima masa e inercia en el remate plano.",
+      "weightGrams": "370 g",
+      "shapeAndBalance": "Diamante · Balance alto (272 mm)",
+      "materialOrTech": "Superficie Híbrida · Power Foam · Auxetic",
+      "priceRange": "185 – 260 € / $",
+      "keySpecs": [
+        "10 gramos extra y balance más alto que la Motion",
+        "Misma tecnología Auxetic y goma Power Foam",
+        "Mayor inercia en la cabeza para aplastar la bola arriba",
+        "Soft Butt Cap en el puño"
+      ],
+      "pros": [
+        "Mayor pegada definitiva en remates planos y por tres",
+        "Estabilidad superior al bloquear pelotazos duros",
+        "Tacto muy sólido al impactar en la zona alta"
+      ],
+      "cons": [
+        "Más lenta de mover en defensa baja y chiquitas rápidas",
+        "Exige más físico en partidos largos de tres sets"
+      ],
+      "analysis": "La Head Extreme Pro es la pala de Arturo Coello y comparte prácticamente toda la tecnología de la Motion, salvo en dos cifras decisivas: pesa 10 gramos más (370 g) y tiene el balance cuatro milímetros más alto. En pista eso se traduce en un martillo más pesado para definir puntos desde arriba, pero mucho más exigente en defensa y en transiciones rápidas. Para la mayoría de jugadores amateurs de nivel intermedio-alto, la Extreme Motion es más rentable durante todo el partido.",
+      "queryES": "Head Extreme Pro pala padel",
+      "queryUS": "Head Extreme Pro padel racket"
+    },
+    {
+      "name": "Head Speed Motion",
+      "badge": "Alternativa Polivalente",
+      "bestFor": "Jugadores que priorizan la defensa y el juego de transición en formato lágrima manteniendo un peso ligero de 360 g.",
+      "weightGrams": "360 g",
+      "shapeAndBalance": "Lágrima · Balance medio (270 mm)",
+      "materialOrTech": "Superficie Híbrida · Power Foam · Auxetic",
+      "priceRange": "170 – 235 € / $",
+      "keySpecs": [
+        "Molde lágrima con punto dulce ligeramente más centrado",
+        "Peso ligero de 360 g ideal para maniobrabilidad total",
+        "Tecnología Auxetic y Power Foam",
+        "Acabado liso o microtexturizado según edición"
+      ],
+      "pros": [
+        "Más noble en defensa y globos desde el fondo",
+        "Punto dulce más amplio en golpes descentrados",
+        "Excelente equilibrio para juego todoterreno"
+      ],
+      "cons": [
+        "Un punto menos de palanca en remates por encima de la cabeza",
+        "Menor mordida en efectos cortados sin la rugosidad Extreme Spin"
+      ],
+      "analysis": "Si dudas dentro de la propia Head entre la Speed Motion y la Extreme Motion, la elección depende de dónde construyas tus puntos. La Speed Motion (formato lágrima) es más equilibrada para defender y pasar horas en el fondo; la Extreme Motion (formato diamante) coloca el punto dulce un poco más arriba y añade la rugosidad circular Extreme Spin para apretar más en la red.",
+      "queryES": "Head Speed Motion pala padel",
+      "queryUS": "Head Speed Motion padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-equilibrio-entre-diamante-y-360-gramos",
+      "heading": "Por qué una diamante de 360 gramos funciona mejor para el jugador de club",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores amateurs compran palas diamante de 375 gramos buscando sacar la bola por tres como los profesionales, pero descubren en el segundo set que llegan tarde a todas las bolas rápidas en la red y que su hombro empieza a protestar. La física es clara: la potencia del remate depende tanto de la masa como de la velocidad de aceleración del brazo.",
+        "Al bajar a 360 gramos con un balance medio-alto de 268 milímetros, la Head Extreme Motion te permite acelerar la cabeza de la pala mucho más rápido con menos desgaste muscular. Ganas velocidad en la víbora y en la volea agresiva, manteniendo la inercia necesaria arriba para definir cuando te dejan un globo corto."
+      ],
+      "bullets": [
+        "360 g reales: ágil para mover en voleas rápidas al cuerpo.",
+        "Superficie híbrida: mezcla carbono y fibra para no resultar una tabla rígida.",
+        "Extreme Spin: rugosidad circular en relieve que agarra bien el efecto."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Para exprimir la Extreme Motion, no intentes frenar el brazo en las bandejas: aprovecha su ligereza para terminar el gesto largo hacia el hombro contrario."
+      }
+    },
+    {
+      "id": "auxetic-power-foam-y-soft-butt-cap",
+      "heading": "Tecnología Auxetic, Power Foam y Soft Butt Cap al detalle",
+      "level": 2,
+      "paragraphs": [
+        "Head combina tres tecnologías clave en este modelo. La estructura Auxetic en el puente se deforma de manera inteligente según la fuerza del impacto, mejorando la sensación de golpeo limpio incluso cuando la bola toca algo alejada del centro exacto.",
+        "El núcleo Power Foam aporta una salida elástica muy agradecida, mientras que el tapón blando Soft Butt Cap en la base del puño amortigua las vibraciones que llegan a la palma de la mano y reduce el riesgo de rozaduras o ampollas en la zona del talón de la mano."
+      ]
+    },
+    {
+      "id": "comportamiento-en-defensa-y-ataque",
+      "heading": "Comportamiento en defensa desde atrás y definición en la red",
+      "level": 2,
+      "paragraphs": [
+        "En defensa, sorprende positivamente para ser una diamante. Su goma Power Foam ayuda a despedir la bola en bloqueos bajos y salidas de pared sin obligarte a hacer un swing enorme, aunque lógicamente no tiene el punto dulce infinito de una pala redonda.",
+        "En la red es donde brilla con luz propia: es rápida para cruzar voleas al ángulo, muerde muy bien la pelota en la víbora gracias a su rugosidad circular y permite ejecutar remates liftados o planos con mucha soltura."
+      ]
+    },
+    {
+      "id": "a-quien-se-la-recomendamos",
+      "heading": "Perfil ideal para la Head Extreme Motion",
+      "level": 2,
+      "paragraphs": [
+        "Encaja de maravilla con jugadores de nivel intermedio-avanzado que juegan en el revés o son drives ofensivos que buscan dar el salto a una pala diamante sin sacrificar la velocidad de manos. También es una de las mejores palas ofensivas del mercado para jugadoras avanzadas con buen brazo.",
+        "Si eres principiante o buscas exclusivamente control pasivo desde el fondo, te sentirás más cómodo con una pala redonda de balance bajo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar la Head Extreme Motion",
+    "paragraphs": [
+      "Al tratarse de una pala ligera dentro del segmento diamante, puedes personalizarla con un protector de marco ligero y un overgrip estándar sin que supere los 372-375 gramos totales. Ten en cuenta que Head suele ofrecer variaciones mínimas de peso en fábrica (±10 g), por lo que en Amazon conviene revisar las opiniones de compradores sobre el peso recibido.",
+      "Si encuentras la edición de temporada anterior con descuento importante, las diferencias estructurales frente a la última actualización son mínimas en pista, manteniendo el mismo molde diamante, goma Power Foam y tecnología Auxetic."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es la Head Extreme Motion una pala solo para mujeres?",
+      "answer": "No. Aunque la utiliza Paula Josemaría en el circuito profesional, es una pala unisex de 360 gramos muy utilizada por hombres de nivel intermedio y avanzado que prefieren una diamante manejable frente a los 370-375 g de la Extreme Pro."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Head Extreme Motion y Extreme Pro?",
+      "answer": "Comparten molde diamante, goma Power Foam y carbono híbrido, pero la Extreme Motion pesa unos 360 g (más rápida y manejable) mientras que la Extreme Pro pesa 370 g y tiene el balance más alto para mayor potencia bruta."
+    },
+    {
+      "question": "¿Tiene buen control la Head Extreme Motion en defensa?",
+      "answer": "Para ser una pala diamante, su defensa es muy buena gracias al peso contenido y la salida del Power Foam, aunque exige algo más de atención técnica que una pala redonda de control puro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-palas-padel-potencia",
+    "bullpadel-vertex-04-analisis",
+    "adidas-metalbone-3-4-analisis",
+    "bullpadel-hack-04-analisis",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

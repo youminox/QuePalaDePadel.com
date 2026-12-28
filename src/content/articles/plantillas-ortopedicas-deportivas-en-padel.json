@@ -1,0 +1,203 @@
+{
+  "id": 231,
+  "slug": "plantillas-ortopedicas-deportivas-en-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "zapatillas-calzado-padel",
+  "title": "Plantillas Deportivas y Amortiguación en Pádel: Cuándo Usarlas",
+  "metaDescription": "Guía técnica verificada sobre plantillas deportivas y amortiguación en pádel: explicación paso a paso, errores habituales, tabla práctica y equipamiento recom",
+  "primaryKeyword": "plantillas deportivas para jugar al padel",
+  "secondaryKeywords": [
+    "plantillas deportivas para jugar al padel padel",
+    "guia plantillas deportivas para jugar al padel",
+    "nox at10 lux recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver plantillas deportivas para jugar al padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Nox AT10 Lux",
+    "Babolat Movea"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "350–380 g (calzado compatible)",
+    "idealShapeOrBalance": "Plantilla deportiva de soporte de arco + talón estable",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Una pisada inestable o con fascitis plantar altera la transferencia de fuerza desde las piernas en el remate, cargando la zona lumbar y el hombro.",
+    "keyAlert": "Si usas plantillas ortopédicas a medida, retira SIEMPRE la plantilla original de la zapatilla antes de introducirla o perderás altura en el talón."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 1036,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las plantillas deportivas específicas para pádel son recomendables cuando sufres sobrecarga en el talón, fascitis plantar, pie plano o cavo, o cuando tus zapatillas han perdido amortiguación interna pero conservan la suela intacta. Busca modelos con soporte firme en el arco y buena absorción en el talón (evitando geles demasiado blandos e inestables en apoyos laterales).",
+  "comparisonTable": {
+    "caption": "Tipos de plantillas para pádel: cuándo elegir cada una y precauciones",
+    "headers": [
+      "Tipo de Plantilla",
+      "Indicada Para",
+      "Estabilidad Lateral",
+      "Amortiguación",
+      "Duración Media"
+    ],
+    "rows": [
+      [
+        "Deportiva técnica (EVA + soporte arco)",
+        "Fatiga plantar y mejora de confort",
+        "Alta (mantiene el pie firme)",
+        "Media-alta",
+        "6–9 meses"
+      ],
+      [
+        "Ortopédica a medida (Podólogo)",
+        "Fascitis, dismetrías, pies cavos/planos",
+        "Muy alta (adaptada al pie)",
+        "Personalizada",
+        "12–24 meses"
+      ],
+      [
+        "De gel blando genérica (farmacia)",
+        "Uso diario de paseo",
+        "Baja (el pie resbala dentro)",
+        "Alta en parado",
+        "3–4 meses"
+      ],
+      [
+        "Plantilla original desgastada",
+        "Sustituir en cuanto esté plana",
+        "Media",
+        "Baja tras 50 partidos",
+        "4–6 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nox AT10 Lux",
+      "badge": "Ergonomía Certificada",
+      "bestFor": "Jugadores con molestias plantares o que buscan una zapatilla compatible con plantillas ortopédicas y gran confort de serie.",
+      "weightGrams": "360 g aprox.",
+      "shapeAndBalance": "Horma amplia · Suela mixta",
+      "materialOrTech": "Plantilla Ortholite · Phylon · AbraXone",
+      "priceRange": "95 – 130 € / $",
+      "keySpecs": [
+        "Aval clínico de ergonomía para reducir riesgo de lesiones plantares",
+        "Plantilla extraíble Ortholite de buen grosor y transpiración",
+        "Horma cómoda con espacio suficiente para plantillas personalizadas",
+        "Estabilizador lateral AbraXone que no cede en apoyos"
+      ],
+      "pros": [
+        "Gran amortiguación en el talón desde el primer partido",
+        "Fácil de adaptar si necesitas meter tu propia plantilla podológica",
+        "Muy confortable para jugadores con pie ancho"
+      ],
+      "cons": [
+        "Menos ajustada en el mediopié que una zapatilla estrecha",
+        "Estética clásica"
+      ],
+      "analysis": "Cuando juegas con plantillas deportivas o hechas a medida, necesitas una zapatilla con horma algo generosa y talón profundo para que el pie no quede demasiado alto. Las Nox AT10 Lux cumplen con creces ese requisito y, además, incorporan de serie una plantilla Ortholite muy superior a la media de su segmento.",
+      "queryES": "Nox AT10 Lux zapatillas padel",
+      "queryUS": "Nox AT10 Lux padel shoes"
+    },
+    {
+      "name": "Babolat Movea",
+      "badge": "Sujeción y Confort",
+      "bestFor": "Jugadores que buscan amortiguación extra en el talón (KPRS-X) y sujeción firme con correas laterales.",
+      "weightGrams": "355 g aprox.",
+      "shapeAndBalance": "Sistema KPRS-X · Suela Michelin Padel",
+      "materialOrTech": "Plantilla Ortholite moldeada · Power Straps",
+      "priceRange": "85 – 120 € / $",
+      "keySpecs": [
+        "Inserto de espuma EVA de alta absorción KPRS-X bajo el talón",
+        "Plantilla Ortholite moldeada extraíble de serie",
+        "Dos correas laterales Power Straps que estabilizan el mediopié",
+        "Suela 100 % pádel desarrollada con Michelin"
+      ],
+      "pros": [
+        "Protege muy bien el talón en saltos y bajadas de pared",
+        "Sujeción segura que evita que el pie baile sobre la plantilla",
+        "Buena relación calidad-precio"
+      ],
+      "cons": [
+        "Las correas laterales pueden notarse algo rígidas al principio",
+        "Transpirabilidad media en días muy calurosos"
+      ],
+      "analysis": "Las Babolat Movea combinan una plantilla Ortholite moldeada con el sistema KPRS-X específico para proteger el calcáneo tras los saltos de remate. Si las combinas con una plantilla deportiva de soporte de arco, sus correas Power Straps mantienen el pie perfectamente anclado sin deslizamientos.",
+      "queryES": "Babolat Movea zapatillas padel",
+      "queryUS": "Babolat Movea padel shoes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-necesitas-plantillas-deportivas",
+      "heading": "Cuándo conviene usar plantillas deportivas en pádel (y cuándo no)",
+      "level": 2,
+      "paragraphs": [
+        "Las plantillas que traen de serie muchas zapatillas de gama media son láminas finas de espuma de 3 o 4 milímetros que se aplastan por completo tras apenas treinta o cuarenta partidos. Cuando esa espuma pierde memoria, empiezas a notar ardor en el metatarso, pinchazos en el talón al levantarte al día siguiente o fatiga prematura en los gemelos.",
+        "Sustituir esa lámina vencida por una plantilla deportiva específica para deportes de raqueta devuelve la amortiguación y el soporte al arco plantar. Eso sí, si sientes dolor agudo recurrente en la fascia plantar, rodillas o tendón de Aquiles, una plantilla estándar comprada por internet no sustituye a un estudio biomecánico de la pisada realizado por un podólogo deportivo."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Saca las plantillas actuales de tus zapatillas y míralas a contraluz: si están completamente chafadas en el dedo gordo y el talón, es hora de cambiarlas."
+      }
+    },
+    {
+      "id": "por-que-evitar-plantillas-gel-blandas",
+      "heading": "El error de usar plantillas de gel demasiado blandas en pádel",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas compran en farmacia o supermercado plantillas gruesas de silicona o gel blando pensando que cuanto más mullidas sean, mejor protegerán sus articulaciones. En deportes de carrera lineal pueden aliviar algo, pero en pádel son contraproducentes.",
+        "Al realizar frenadas laterales violentas en moqueta, una base demasiado blanda de gel se deforma lateralmente como un flan, elevando el riesgo de torcedura de tobillo y restando reactividad en la arrancada. En pádel necesitas una plantilla con base firme en el arco (de polímero semirrígido o EVA de alta densidad) y amortiguación controlada solo en los puntos de impacto de talón y metatarso."
+      ],
+      "bullets": [
+        "Busca base semirrígida en el puente para evitar torsiones laterales.",
+        "Talonera ligeramente elevada (copa de talón) para centrar el calcáneo.",
+        "Tejido superior transpirable antideslizante para que el calcetín no patine."
+      ]
+    },
+    {
+      "id": "como-colocar-plantilla-sin-perder-talla",
+      "heading": "Cómo colocar una plantilla nueva sin quedarte sin espacio en la zapatilla",
+      "level": 2,
+      "paragraphs": [
+        "Antes de meter una plantilla deportiva u ortopédica en tus zapatillas de pádel, debes extraer siempre la plantilla original que venía pegada o suelta dentro. Dejar ambas puestas reduce el espacio vertical para los dedos —provocando uñas negras— y sube el talón por encima del collarín trasero, facilitando esguinces.",
+        "Si vas a comprar zapatillas nuevas sabiendo que usarás plantillas ortopédicas más gruesas, llévalas contigo para probarte el calzado o verifica que la zapatilla tenga horma con buen volumen de empeine y talonera profunda."
+      ]
+    },
+    {
+      "id": "mantenimiento-e-higiene-de-las-plantillas",
+      "heading": "Higiene y vida útil de las plantillas deportivas",
+      "level": 2,
+      "paragraphs": [
+        "El sudor ácido del pie degrada las espumas de poliuretano y EVA mucho antes de que se rompa el tejido superior. Después de cada partido, saca las plantillas de las zapatillas para que se sequen al aire libre (nunca sobre radiadores) y evita la proliferación de bacterias y mal olor.",
+        "En jugadores que disputan tres partidos por semana, lo recomendable es renovar las plantillas deportivas prefabricadas cada 6 a 8 meses, o revisar anualmente las plantillas ortopédicas a medida con tu especialista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven las plantillas de running para jugar al pádel?",
+      "answer": "Pueden servir puntualmente si tienen soporte firme de arco, pero las plantillas específicas de tenis/pádel suelen incluir refuerzos laterales y taloneras más estables para soportar frenadas y giros laterales."
+    },
+    {
+      "question": "¿Puedo recortar una plantilla deportiva para ajustarla a mi zapatilla?",
+      "answer": "Sí, casi todas las plantillas deportivas prefabricadas traen guías de corte en la puntera. Usa la plantilla original de tu zapatilla como molde para recortar con precisión y sin pasarte."
+    },
+    {
+      "question": "¿Las plantillas ayudan a curar la fascitis plantar jugando al pádel?",
+      "answer": "Ayudan a descargar la tensión de la fascia al sostener el arco interno y amortiguar el talón, pero si ya existe fascitis activa debes combinarlas con estiramientos, fisioterapia y revisión podológica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-zapatillas-padel-hombre-mujer",
+    "asics-gel-resolution-9-padel-analisis",
+    "babolat-jet-premura-2-analisis",
+    "mejores-zapatillas-asics-padel",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

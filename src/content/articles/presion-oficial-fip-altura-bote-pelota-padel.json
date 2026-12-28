@@ -1,0 +1,203 @@
+{
+  "id": 113,
+  "slug": "presion-oficial-fip-altura-bote-pelota-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pelotas-presurizadores-paleteros",
+  "title": "Presión Oficial FIP y Altura de Bote de las Pelotas de Pádel",
+  "metaDescription": "Guía técnica verificada sobre presión oficial fip y altura de bote de las pelotas de pádel: explicación paso a paso, errores habituales, tabla práctica y equi",
+  "primaryKeyword": "presion oficial fip pelota de padel bote",
+  "secondaryKeywords": [
+    "presion oficial fip pelota de padel bote padel",
+    "guia presion oficial fip pelota de padel bote",
+    "bullpadel next pro recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver presion oficial fip pelota de padel bote con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Bullpadel Next Pro",
+    "Wilson Premier Padel Speed"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "56,0–59,4 g (FIP)",
+    "idealShapeOrBalance": "Presión 10–11 PSI · Bote 135–145 cm desde 2,54 m",
+    "recommendedLevel": "Todos los niveles y competición",
+    "armSafetyTip": "Las pelotas despresurizadas (< 8 PSI) no rebotan en el cristal y te obligan a forzar el hombro y la muñeca para sacar la bola desde el fondo.",
+    "keyAlert": "Una pelota nueva fuera del bote pierde entre 1 y 2 PSI en la primera semana si no se guarda en un presurizador estanco."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1307,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El reglamento oficial de la FIP establece que una pelota de pádel homologada debe pesar entre 56,0 y 59,4 gramos, medir entre 6,35 y 6,77 cm de diámetro, tener una presión interna aproximada de 10 a 11 PSI (0,70–0,76 bar) y rebotar entre 135 y 145 cm al dejarla caer desde 2,54 metros sobre una superficie rígida a 20 °C.",
+  "comparisonTable": {
+    "caption": "Especificaciones oficiales FIP de la pelota de pádel y su comportamiento en pista",
+    "headers": [
+      "Parámetro Oficial FIP",
+      "Rango Reglamentario",
+      "Condición de Medición",
+      "Efecto si está fuera de rango",
+      "Cómo Comprobarlo"
+    ],
+    "rows": [
+      [
+        "Altura de bote estándar",
+        "135 – 145 cm",
+        "Caída libre desde 2,54 m sobre mármol/hormigón",
+        "< 125 cm: bola muerta; > 150 cm: bola incontrolable",
+        "Prueba visual en pared graduada a 140 cm"
+      ],
+      [
+        "Presión interna (sobre atmosférica)",
+        "10 – 11 PSI (4,6–5,2 kg/in² abs.)",
+        "Temperatura ambiente ~20 °C",
+        "Pierde 15–25 % tras 2–3 partidos sin presurizar",
+        "Manómetro de presurizador (Pascal Box / TuboPlus)"
+      ],
+      [
+        "Peso oficial",
+        "56,0 – 59,4 gramos",
+        "Bola seca sin humedad superficial",
+        "Con lluvia/rocío supera 62 g y vuela pesada",
+        "Secar pista o cambiar bote en humedad alta"
+      ],
+      [
+        "Diámetro exterior",
+        "6,35 – 6,77 cm",
+        "Medición sin compresión",
+        "Fieltro muy abierto frena la bola en el aire",
+        "Sustituir cuando pierda el pelo uniforme"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bullpadel Next Pro",
+      "badge": "Excelente Retención de Presión",
+      "bestFor": "Jugadores de club y competición que buscan bote constante y fieltro resistente durante varios sets",
+      "weightGrams": "58 g aprox.",
+      "shapeAndBalance": "Presión oficial FIP equilibrada",
+      "materialOrTech": "Núcleo de caucho de alta retención · Fieltro sintético premium",
+      "priceRange": "5,5 – 7,5 € / $ (bote de 3)",
+      "keySpecs": [
+        "Homologación oficial FIP para torneos",
+        "Mantiene la presión interna estable durante más partidos",
+        "Fieltro compacto que resiste el desgaste de arena de sílice",
+        "Bote vivo y predecible en salidas de pared"
+      ],
+      "pros": [
+        "Gran consistencia entre partidos sin bajones bruscos de bote",
+        "Muy buen equilibrio entre velocidad y control en volea",
+        "Fácil de re-presurizar en botes Pascal Box o Ball Rescuer"
+      ],
+      "cons": [
+        "En ciudades de mucha altitud sale algo más rápida que una bola lenta",
+        "Precio ligeramente superior a botes básicos de entrenamiento"
+      ],
+      "analysis": "La Bullpadel Next Pro destaca por su estabilidad de presión desde que abres el bote hasta el final del partido. Su núcleo de caucho natural de alta densidad frena la fuga microscópica de gas que sufre la goma con los impactos repetidos en remates y cristales. En pista ofrece un bote muy fiel a la horquilla oficial FIP (135–145 cm), permitiendo que las salidas de pared salgan con altura limpia y que el juego aéreo sea ágil sin perder control.",
+      "queryES": "Bullpadel Next Pro pelotas padel",
+      "queryUS": "Bullpadel Next Pro padel balls"
+    },
+    {
+      "name": "Wilson Premier Padel Speed",
+      "badge": "Oficial Circuito Premier Padel",
+      "bestFor": "Jugadores que juegan en pistas lentas, húmedas o a nivel del mar y buscan máxima viveza",
+      "weightGrams": "57,5 g aprox.",
+      "shapeAndBalance": "Presión FIP rápida · Fieltro Dura-Weave",
+      "materialOrTech": "Fieltro HiVis Dura-Weave · Núcleo presurizado de alta velocidad",
+      "priceRange": "6 – 8 € / $ (bote de 3)",
+      "keySpecs": [
+        "Pelota oficial diseñada para condiciones lentas de Premier Padel",
+        "Fieltro Dura-Weave de alta visibilidad y menor absorción de humedad",
+        "Bote alto y vivo tras el contacto con el vidrio",
+        "Cumple íntegramente normativa FIP"
+      ],
+      "pros": [
+        "Mantiene el ritmo de juego vivo incluso con humedad costera o frío",
+        "Excelente visibilidad con luz artificial indoor",
+        "Fieltro muy uniforme que no se esponja en exceso"
+      ],
+      "cons": [
+        "En pistas muy rápidas de verano o en altitud puede resultar demasiado rápida",
+        "Coste algo más elevado por bote"
+      ],
+      "analysis": "La Wilson Premier Padel Speed está formulada para contrarrestar pistas lentas, frío invernal o humedad elevada a nivel del mar sin salirse de los límites legales de la FIP. Su secreto no es solo estar en la parte alta de la presión permitida, sino combinar un núcleo muy elástico con el fieltro Dura-Weave, que repele mejor la humedad y reduce el rozamiento en el aire. Si en tu club notas que los puntos se vuelven interminables y cuesta sacar la bola por tres metros, esta pelota devuelve dinamismo inmediato al partido.",
+      "queryES": "Wilson Premier Padel Speed pelotas",
+      "queryUS": "Wilson Premier Padel Speed balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "parametros-oficiales-fip-explicados",
+      "heading": "Los cuatro parámetros oficiales FIP que debe cumplir cualquier pelota de pádel",
+      "level": 2,
+      "paragraphs": [
+        "El reglamento de la Federación Internacional de Pádel (FIP) no deja al azar el comportamiento de la pelota. Además de fijar un peso entre 56,0 y 59,4 gramos y un diámetro de 6,35 a 6,77 centímetros, establece una prueba estricta de rebote: al dejar caer la pelota desde 2,54 metros de altura sobre una superficie rígida y plana a 20 °C, el bote debe situarse exactamente entre 135 y 145 centímetros.",
+        "En altitud (por encima de 1.200 metros sobre el nivel del mar), la FIP contempla incluso una variación específica para permitir pelotas de rebote ligeramente inferior (121,92 a 135 cm en prueba estándar), evitando que la menor densidad del aire convierta el partido en un intercambio imposible de controlar."
+      ],
+      "bullets": [
+        "Presión interna habitual: 10–11 PSI (aproximadamente 0,70–0,76 bar sobre la presión atmosférica).",
+        "Deformación máxima regulada bajo carga estándar para asegurar tacto uniforme.",
+        "Color reglamentario: amarillo o blanco uniforme para máxima visibilidad frente a cristales."
+      ]
+    },
+    {
+      "id": "por-que-pierde-presion-una-pelota-nueva",
+      "heading": "Por qué pierde presión tan rápido una pelota en cuanto abres el bote",
+      "level": 2,
+      "paragraphs": [
+        "El bote metálico o plástico sellado de fábrica viene presurizado exactamente a la misma presión que el interior de las tres pelotas. Mientras el precinto está cerrado, no hay gradiente de presión y las bolas pueden conservarse meses en perfecto estado en la tienda.",
+        "En el instante en que abres la anilla y escuchas el clásico 'psss', el aire interior queda sometido a la presión atmosférica exterior (más baja). A través de los poros microscópicos del caucho —y acelerado por los cientos de golpes violentos de un partido—, el gas escapa de forma continua. Tras solo 90 minutos de juego intenso y una semana en el paletero, la bola puede perder un 20–25 % de su presión y caer por debajo de los 125 cm de bote."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Si quieres comprobar rápido en pista si un bote usado aún sirve, suelta la pelota desde la altura de tu cabeza: si el rebote no llega al menos a la altura de tu cintura-cadera, está muerta."
+      }
+    },
+    {
+      "id": "temperatura-y-presion-en-pista",
+      "heading": "Cómo cambian la presión y el bote entre invierno y verano",
+      "level": 2,
+      "paragraphs": [
+        "La ley de los gases ideales se nota en cada partido al aire libre. Con el calor del verano (32–38 °C), el aire encerrado dentro de la pelota se dilata, aumenta la presión efectiva y el caucho se vuelve más flexible: la bola bota más alto y viaja más rápido.",
+        "En invierno a 5 °C ocurre lo opuesto: la presión interna desciende ligeramente y la goma se endurece, reduciendo la altura de bote en varios centímetros. Por eso los clubes y fabricantes diferencian entre pelotas de control (para verano o altitud) y pelotas Speed o Pro S+ (para invierno o costa húmeda)."
+      ]
+    },
+    {
+      "id": "como-mantener-la-presion-oficial-con-presurizador",
+      "heading": "Cómo mantener la presión FIP durante semanas con un presurizador",
+      "level": 2,
+      "paragraphs": [
+        "La única forma física de frenar la pérdida de gas entre partidos es devolver las bolas a un entorno igual o ligeramente superior a su presión interna. Un presurizador con bomba manual y manómetro (como Pascal Box o Ball Rescuer) permite inyectar entre 14 y 18 PSI justo al terminar el partido.",
+        "De este modo, la pelota mantiene su bote oficial de 135–145 cm durante 4, 5 o incluso 6 partidos hasta que es el desgaste del fieltro —y no la pérdida de presión— lo que marca el final de su vida útil, ahorrando dinero y reduciendo residuos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es exactamente la presión oficial en PSI de una pelota de pádel?",
+      "answer": "La presión interna relativa de una pelota de pádel homologada FIP se sitúa entre 10 y 11 PSI (aproximadamente 0,70 a 0,76 bares), frente a los 12–14 PSI habituales en una pelota de tenis presurizada."
+    },
+    {
+      "question": "¿Se puede jugar un torneo oficial con pelotas de tenis si cumplen el peso?",
+      "answer": "No. Aunque el peso y el diámetro se solapan parcialmente, la presión interna y la curva de rebote de las pelotas de tenis son superiores, por lo que no están homologadas por la FIP para competición de pádel."
+    },
+    {
+      "question": "¿A cuántos PSI debo inflar el presurizador para recuperar pelotas de pádel?",
+      "answer": "Para mantener bolas nuevas en rango oficial FIP basta con cerrar el presurizador a unos 14–16 PSI tras el partido. Si intentas recuperar bolas que ya han perdido algo de presión, puedes subir puntualmente a 18–20 PSI durante 24–48 horas, sin superar nunca el límite máximo marcado por el fabricante del tubo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pelotas-padel-durabilidad-bote",
+    "mejores-presurizadores-pelotas-padel",
+    "mejores-paleteros-mochilas-padel",
+    "pascal-box-3b-presurizador-analisis",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

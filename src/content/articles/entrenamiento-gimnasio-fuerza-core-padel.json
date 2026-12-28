@@ -1,0 +1,209 @@
+{
+  "id": 172,
+  "slug": "entrenamiento-gimnasio-fuerza-core-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "entrenamiento-lesiones-mantenimiento",
+  "title": "Entrenamiento de Fuerza y Core en Gimnasio para Pádel",
+  "metaDescription": "Guía técnica verificada sobre entrenamiento de fuerza y core en gimnasio para pádel: explicación paso a paso, errores habituales, tabla práctica y equipamient",
+  "primaryKeyword": "rutina gimnasio entrenamiento fisico para padel",
+  "secondaryKeywords": [
+    "rutina gimnasio entrenamiento fisico para padel padel",
+    "guia rutina gimnasio entrenamiento fisico para padel",
+    "theraband set resistencia recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver rutina gimnasio entrenamiento fisico para padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "TheraBand Set Resistencia",
+    "Foam Roller TriggerPoint"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "2 sesiones/semana de 45 min",
+    "idealShapeOrBalance": "Fuerza unilateral + Estabilidad de core + Rotadores",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Fortalecer el manguito rotador y la musculatura escapular protege el hombro mucho más que bajar 10 gramos de pala.",
+    "keyAlert": "Evita hipertrofia lenta y pesada sin trabajo de velocidad: en pádel necesitas potencia explosiva y frenada unilateral."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1199,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una rutina eficaz de gimnasio para pádel debe priorizar la fuerza unilateral de piernas, la estabilidad anti-rotacional del core y el fortalecimiento del manguito rotador en el hombro. Con dos sesiones semanales de 40 a 50 minutos combinando zancadas laterales, press Pallof, rotaciones con banda elástica y saltos reactivos mejorarás tu velocidad de salida, la potencia del remate y la prevención de lesiones.",
+  "comparisonTable": {
+    "caption": "Rutina semanal de fuerza y prevención en gimnasio orientada al pádel",
+    "headers": [
+      "Bloque muscular",
+      "Ejercicio clave",
+      "Series x Reps",
+      "Transferencia a pista",
+      "Frecuencia"
+    ],
+    "rows": [
+      [
+        "Tren inferior unilateral",
+        "Zancada lateral + sentadilla búlgara",
+        "3 x 8–10 por pierna",
+        "Frenadas y salidas hacia dejadas",
+        "2 días / semana"
+      ],
+      [
+        "Core anti-rotacional",
+        "Press Pallof con goma o polea",
+        "3 x 12 por lado",
+        "Estabilidad en voleas y remates",
+        "2–3 días / semana"
+      ],
+      [
+        "Hombro y escápula",
+        "Rotación externa e interna con banda",
+        "3 x 15 por brazo",
+        "Salud del manguito en bandejas",
+        "2–3 días / semana"
+      ],
+      [
+        "Potencia rotacional",
+        "Lanzamiento lateral balón medicinal",
+        "3 x 8 explosivas",
+        "Aceleración de víbora y smash",
+        "1–2 días / semana"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TheraBand Set Resistencia",
+      "badge": "Esencial para Hombro y Core",
+      "bestFor": "Jugadores que quieren trabajar manguito rotador, escápula y rotaciones en gimnasio o casa",
+      "weightGrams": "Set ligero de 3 niveles",
+      "shapeAndBalance": "Bandas elásticas progresivas sin látex / látex natural",
+      "materialOrTech": "Resistencia elástica progresiva codificada por colores",
+      "priceRange": "18 – 28 € / $",
+      "keySpecs": [
+        "Tres niveles de tensión diferenciados",
+        "Fáciles de anclar en verja o espaldera",
+        "Aptas para calentamiento pre-partido y rehabilitación",
+        "Cabem en cualquier bolsillo del paletero"
+      ],
+      "pros": [
+        "Trabajo preciso de rotadores externos sin sobrecargar el tendón",
+        "Permite hacer press Pallof y activación escapular en cualquier sitio",
+        "Inversión mínima frente a maquinaria compleja"
+      ],
+      "cons": [
+        "No sustituye cargas pesadas de pierna en gimnasio",
+        "Requiere revisar periódicamente que no tenga microcortes"
+      ],
+      "analysis": "El TheraBand Set Resistencia es la herramienta más rentable para cualquier jugador de pádel que quiera blindar su hombro y su codo. Las bandejas y remates repetitivos generan un desequilibrio clásico: los rotadores internos se vuelven fuertes y rígidos mientras los externos se debilitan. Realizar tres series de rotaciones externas y retracciones escapulares con banda dos veces por semana corrige esa descompensación y te permite también activar la musculatura antes de saltar a pista.",
+      "queryES": "TheraBand set bandas resistencia",
+      "queryUS": "TheraBand resistance bands set"
+    },
+    {
+      "name": "Foam Roller TriggerPoint",
+      "badge": "Recuperación Miofascial",
+      "bestFor": "Jugadores con carga en gemelos, cuádriceps e isquios tras partidos intensos",
+      "weightGrams": "650 g aprox.",
+      "shapeAndBalance": "33 cm · Núcleo rígido con relieve multizona",
+      "materialOrTech": "Espuma EVA de alta densidad sobre tubo hueco resistente",
+      "priceRange": "30 – 45 € / $",
+      "keySpecs": [
+        "Superficie Grid que imita dedos y palma",
+        "No se deforma con el peso corporal",
+        "Ideal para gemelos, banda iliotibial y dorsal",
+        "Tamaño compacto para llevar de viaje"
+      ],
+      "pros": [
+        "Reduce la sensación de piernas pesadas al día siguiente",
+        "Muy duradero frente a rodillos blandos baratos",
+        "Ayuda a ganar movilidad torácica para el armado del remate"
+      ],
+      "cons": [
+        "Puede resultar intenso en los primeros usos si hay mucha carga",
+        "Precio superior a rodillos genéricos de espuma blanda"
+      ],
+      "analysis": "El pádel castiga especialmente los gemelos, el sóleo y la cadena posterior por las arrancadas constantes en flexión. Utilizar el Foam Roller TriggerPoint durante 8 minutos tras la sesión de gimnasio o después de un torneo mejora la movilidad del tobillo y la columna dorsal. Una buena extensión torácica lograda sobre el rodillo te permite armar el remate más atrás sin forzar la zona lumbar ni el hombro.",
+      "queryES": "TriggerPoint Grid Foam Roller",
+      "queryUS": "TriggerPoint Grid Foam Roller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-entrenar-fuerza-para-padel",
+      "heading": "Por qué jugar más partidos no sustituye al entrenamiento de fuerza",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aficionados piensan que jugar cuatro partidos semanales ya es suficiente preparación física. Sin embargo, el partido repite gestos asimétricos a alta intensidad sin dar al tendón ni al músculo la carga controlada necesaria para adaptarse. El resultado suele ser el estancamiento de la velocidad de piernas y la aparición de sobrecargas en rodilla, lumbar u hombro.",
+        "Entrenar fuerza en el gimnasio no significa volverse lento ni pesado. Al trabajar con cargas moderadas ejecutadas a buena velocidad y priorizar movimientos en un solo apoyo, aumentas la capacidad de frenar en seco antes de golpear una chiquita y de volver al centro en dos zancadas."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Si notas que llegas tarde a las dejadas en el tercer set, el problema rara vez es de reflejos: suele ser falta de fuerza reactiva en cuádriceps y gemelos."
+      }
+    },
+    {
+      "id": "tren-inferior-unilateral-y-frenada",
+      "heading": "Piernas de pádel: trabajo unilateral y cambios de dirección",
+      "level": 2,
+      "paragraphs": [
+        "En pista casi nunca saltas ni frenas con ambos pies simétricos como en una sentadilla tradicional; casi todo ocurre sobre una pierna adelantada o en desplazamiento lateral. Por eso la sentadilla búlgara, las zancadas laterales con mancuerna y las subidas explosivas a cajón transfieren mucho mejor al pádel que la prensa de piernas sentado.",
+        "Dedica además dos ejercicios breves al sóleo y al gemelo con elevaciones excéntricas lentas en escalón. Fortalecer el complejo tríceps sural-Aquiles es el mejor seguro de vida frente a las típicas roturas fibrilares del 'síndrome de la pedrada' en arrancadas bruscas."
+      ]
+    },
+    {
+      "id": "core-transmision-potencia",
+      "heading": "El core como puente de potencia: adiós a los abdominales clásicos",
+      "level": 2,
+      "paragraphs": [
+        "Hacer cientos de flexiones de tronco en el suelo apenas sirve para el pádel y puede irritar tus discos lumbares. La función real del core en pista es transferir la fuerza desde las piernas hacia el brazo durante la víbora y el remate, y frenar la rotación del tronco cuando bloqueas una volea dura.",
+        "Sustituye los encogimientos por planchas laterales, press Pallof con polea o banda elástica y giros controlados de tronco de pie. Un abdomen estable permite golpear equilibrado incluso cuando llegas estirado a una bola pegada al cristal."
+      ],
+      "bullets": [
+        "Press Pallof: enseña al tronco a resistir fuerzas laterales.",
+        "Plancha lateral con elevación de pierna: estabiliza cadera y rodilla.",
+        "Rotación con balón medicinal: entrena la cadena cinética del remate."
+      ]
+    },
+    {
+      "id": "blindaje-hombro-y-codo",
+      "heading": "Prevención de hombro y codo: rotadores y antebrazo",
+      "level": 2,
+      "paragraphs": [
+        "Cada bandeja y remate exige desacelerar el brazo a gran velocidad tras el impacto. Si los músculos posteriores del hombro (infraespinoso y redondo menor) no tienen fuerza excéntrica suficiente, la cabeza del húmero roza los tendones y aparece la tendinitis del manguito.",
+        "Incluye al final de cada sesión dos series de rotaciones externas con goma elástica, 'face pulls' en polea y curl excéntrico de muñeca con mancuerna ligera para proteger el epicóndilo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo organizar tus días de gimnasio sin llegar fatigado al partido",
+    "paragraphs": [
+      "El error más habitual es hacer una sesión destructiva de pierna el día anterior a un partido importante de liga o torneo. Programa tus dos sesiones de fuerza los días con al menos 24–36 horas de margen respecto al partido clave, manteniendo un volumen moderado (3 series por ejercicio sin llegar al fallo muscular extremo).",
+      "Si entrenas en casa o tienes poco tiempo, un juego de bandas elásticas progresivas y un foam roller te permiten completar el bloque de core, hombro y recuperación en menos de 25 minutos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos días a la semana conviene ir al gimnasio si juego 3 partidos de pádel?",
+      "answer": "Dos sesiones semanales de 40 a 50 minutos son el punto óptimo para la mayoría de jugadores amateurs. Te permiten ganar fuerza y prevenir lesiones sin acumular fatiga crónica que empeore tu juego en pista."
+    },
+    {
+      "question": "¿Hacer pesas de tren superior me hará perder tacto en la mano?",
+      "answer": "No, siempre que trabajes con rango completo de movimiento, buena técnica y evites cargar en exceso los flexores de muñeca justo antes de jugar. De hecho, un hombro estable mejora la precisión en la bandeja y la volea."
+    },
+    {
+      "question": "¿Es mejor entrenar fuerza antes o después de jugar al pádel?",
+      "answer": "Si coinciden el mismo día, lo ideal es separar ambas sesiones varias horas. Si tienes que juntarlas, realiza el partido primero con la musculatura fresca para no alterar tu técnica por fatiga, y haz un trabajo ligero de prevención después."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-recuperacion-lesiones-padel",
+    "theraband-flexbar-epicondilitis-padel-analisis",
+    "epicondilitis-codo-tenista-padel-rehabilitacion",
+    "calentamiento-10-minutos-antes-jugar-padel"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": 46,
+  "slug": "como-elegir-pala-padel-epicondilitis",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "palas-control-punto-dulce",
+  "title": "Cómo Elegir Pala de Pádel si Tienes Epicondilitis (Codo)",
+  "metaDescription": "Guía técnica verificada sobre cómo elegir pala de pádel si tienes epicondilitis (codo): explicación paso a paso, errores habituales, tabla práctica y equipami",
+  "primaryKeyword": "como elegir pala de padel para epicondilitis",
+  "secondaryKeywords": [
+    "como elegir pala de padel para epicondilitis padel",
+    "guia como elegir pala de padel para epicondilitis",
+    "royal padel m27 poly recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como elegir pala de padel para epicondilitis con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Royal Padel M27 Poly",
+    "Nox ML10 Pro Cup"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "350–365 g",
+    "idealShapeOrBalance": "Redonda · Balance bajo",
+    "recommendedLevel": "Todos los niveles (con molestias de codo)",
+    "armSafetyTip": "Prioriza núcleos blandos (Foam o Polietileno) y caras de fibra de vidrio o carbono flexible; evita el balance alto.",
+    "keyAlert": "La pala alivia la vibración, pero no cura una tendinopatía si mantienes una empuñadura pasada o golpeas tarde detrás del cuerpo."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1313,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir una pala de pádel si tienes epicondilitis (codo de tenista), busca un peso contenido entre 350 y 365 gramos, forma redonda con balance bajo cerca del puño, núcleo blando de Foam o polietileno (o goma EVA muy suave) y planos de fibra de vidrio. Completa la configuración con antivibradores o un grip ergonómico para reducir el pico de impacto.",
+  "comparisonTable": {
+    "caption": "Especificaciones recomendadas vs especificaciones a evitar con epicondilitis",
+    "headers": [
+      "Parámetro técnico",
+      "Recomendado para el codo",
+      "Evitar con molestias",
+      "Impacto biomecánico"
+    ],
+    "rows": [
+      [
+        "Peso total (con overgrip)",
+        "350 – 365 g",
+        "Más de 375 g",
+        "Menor carga en extensores de muñeca en golpes descentrados"
+      ],
+      [
+        "Forma y balance",
+        "Redonda · Balance bajo (< 26 cm)",
+        "Diamante · Balance alto (> 27 cm)",
+        "Reduce el brazo de palanca y la torsión en el codo"
+      ],
+      [
+        "Núcleo interior",
+        "Polietileno / Foam / EVA Soft",
+        "EVA Hard / High Recovery dura",
+        "Absorbe vibraciones de alta frecuencia en el impacto"
+      ],
+      [
+        "Material de las caras",
+        "Fibra de vidrio o híbrido suave",
+        "Carbono 18K/24K muy rígido",
+        "Mayor flexión elástica y salida de bola sin forzar el brazo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Royal Padel M27 Poly",
+      "badge": "Referencia Anti-Vibraciones",
+      "bestFor": "Jugadores con epicondilitis activa que necesitan máxima absorción de impacto sin perder control",
+      "weightGrams": "355–370 g (pedir peso ligero)",
+      "shapeAndBalance": "Redonda · Balance bajo",
+      "materialOrTech": "Núcleo de Polietileno · Refuerzos de carbono con fibra suave",
+      "priceRange": "190 – 260 € / $",
+      "keySpecs": [
+        "Núcleo de polietileno de alta recuperación que filtra las vibraciones secas",
+        "Sistema Shock Absorption integrado en el corazón de la pala",
+        "Punto dulce amplio en formato redondo para evitar golpes descentrados",
+        "Tacto elástico que ayuda a despedir la bola desde el fondo"
+      ],
+      "pros": [
+        "Una de las palas más respetuosas con el tendón extensor del codo",
+        "Salida de bola muy cómoda en defensa sin necesidad de acelerar fuerte",
+        "Estabilidad notable en bloqueos de volea"
+      ],
+      "cons": [
+        "En remates planos de potencia pura se queda por debajo de palas duras",
+        "El tacto de polietileno requiere un par de partidos de adaptación si vienes de EVA dura"
+      ],
+      "analysis": "La Royal Padel M27 Poly es un clásico entre monitores y jugadores que vuelven tras una tendinitis lateral. Su núcleo de polietileno trabaja como un amortiguador real: en lugar de devolver el golpe seco hacia el antebrazo cuando la bola impacta fuera del centro, la goma cede progresivamente y disipa gran parte de la vibración en el corazón abierto. Al tener formato redondo y balance contenido, no cabecea al preparar la volea, evitando ese microtirón constante en el epicóndilo.",
+      "queryES": "Royal Padel M27 Poly",
+      "queryUS": "Royal Padel M27 padel racket"
+    },
+    {
+      "name": "Nox ML10 Pro Cup",
+      "badge": "Mejor Equilibrio Control-Confort",
+      "bestFor": "Jugadores de nivel principiante a avanzado que buscan tacto cómodo y durabilidad",
+      "weightGrams": "360–375 g (disponible versión Light 350 g)",
+      "shapeAndBalance": "Redonda · Balance medio-bajo",
+      "materialOrTech": "Fiber Glass Silver · Núcleo HR3",
+      "priceRange": "120 – 175 € / $",
+      "keySpecs": [
+        "Caras de fibra de vidrio metalizada con gran elasticidad en el impacto",
+        "Formato redondo clásico con punto dulce muy generoso",
+        "Cordón Smartstrap intercambiable y estructura sólida",
+        "Versiones Light disponibles si necesitas bajar de 355 g"
+      ],
+      "pros": [
+        "Tacto muy noble y predecible en cualquier zona de la pista",
+        "Excelente relación calidad-precio y recambio fácil",
+        "No castiga la muñeca ni el codo en globos defensivos"
+      ],
+      "cons": [
+        "Si eliges unidad de 375 g puede resultar algo pesada en la red",
+        "Superficie lisa sin rugosidad agresiva de fábrica"
+      ],
+      "analysis": "La Nox ML10 Pro Cup sigue siendo una apuesta segura cuando buscas comodidad sin renunciar a sensaciones de pala seria. La combinación de fibra de vidrio en las caras con la goma HR3 ofrece una respuesta elástica que perdona los impactos ligeramente descentrados. Para jugadores con historial de epicondilitis, conviene elegir una unidad verificada por debajo de 360 gramos o acudir directamente a su variante ligera.",
+      "queryES": "Nox ML10 Pro Cup pala padel",
+      "queryUS": "Nox ML10 Pro Cup padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparece-epicondilitis",
+      "heading": "Por qué una mala pala dispara la epicondilitis en pádel",
+      "level": 2,
+      "paragraphs": [
+        "La epicondilitis lateral es una sobrecarga de los tendones extensores de la muñeca que se insertan en la cara externa del codo. En pádel se agrava por dos factores mecánicos directos: el peso en la punta de la pala (balance alto) y la rigidez del conjunto núcleo-cara. Cuando impactas una bola rápida fuera del punto dulce con una pala cabezona y de carbono rígido, la pala sufre una torsión brusca que tus músculos del antebrazo intentan frenar en milisegundos.",
+        "Repetir esa microfrenada cien veces por partido inflama el tendón mucho más rápido que el esfuerzo de un remate limpio. Por eso, cambiar de una pala diamante pesada a una redonda ligera de balance bajo reduce de inmediato el par de torsión que soporta tu codo en cada volea o resto."
+      ],
+      "bullets": [
+        "Un balance por debajo de 26 cm acerca la masa a tu mano y agiliza la preparación.",
+        "Un punto dulce amplio reduce la probabilidad de golpes descentrados con vibración."
+      ]
+    },
+    {
+      "id": "nucleo-foam-polietileno-vs-eva",
+      "heading": "Polietileno, Foam o EVA Soft: qué goma protege mejor el tendón",
+      "level": 2,
+      "paragraphs": [
+        "No todas las gomas reaccionan igual ante la pelota. Las gomas EVA de alta densidad (Hard o Pro) ofrecen precisión a velocidades altas, pero transmiten un impacto seco que viaja directo al codo si no golpeas delante del cuerpo con técnica depurada. En cambio, los núcleos de polietileno y Foam tienen una estructura celular más blanda y elástica que actúa como colchón.",
+        "Si prefieres el tacto tradicional de la goma EVA, busca etiquetas como EVA Soft, Ultra Soft o Low Density combinadas con caras de fibra de vidrio. La fibra de vidrio flexa más que el carbono de alto módulo, aumentando el tiempo de contacto con la pelota y suavizando el golpe."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Pide siempre en tienda que te pesen la pala en báscula digital antes de enviarla: entre unidades del mismo modelo suele haber diferencias de hasta 15 gramos."
+      }
+    },
+    {
+      "id": "grosor-puno-y-tecnica",
+      "heading": "Grosor del puño, antivibradores y errores técnicos que debes corregir",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve comprar la pala más blanda del mercado si juegas con un puño demasiado fino o demasiado grueso. Un puño fino te obliga a apretar los dedos en exceso para que la pala no baile; uno demasiado grueso bloquea la muñeca. La regla práctica es que entre la punta de tus dedos y la base del pulgar quepa justo el dedo índice de la otra mano al empuñar.",
+        "En el plano técnico, vigila el revés a una mano y la bandeja: golpear tarde, dejando que la bola te sobrepase detrás del hombro, multiplica la tensión en el epicóndilo. Ajusta tu empuñadura a continental neutra, prepara antes el armado y acompaña el golpe con el peso del cuerpo hacia delante."
+      ],
+      "bullets": [
+        "Añadir antivibradores en los agujeros o un grip ergonómico ayuda a filtrar frecuencias molestas.",
+        "Jugar con pelotas viejas y pesadas o pistas húmedas exige más fuerza de brazo y empeora la lesión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de comprar pala si te duele el codo",
+    "paragraphs": [
+      "Antes de decidirte por un modelo, verifica cuatro datos objetivos: peso real en báscula inferior a 365 gramos (345–355 g en jugadoras o jugadores de complexión ligera), forma redonda con puente cerrado o antivibrador estructural, caras de fibra de vidrio o carbono muy flexible y un núcleo blando. Desconfía de las palas etiquetadas como 'potencia extrema' aunque lleven un diseño atractivo.",
+      "Recuerda también que la recuperación de una epicondilitis requiere combinar material adecuado con descanso activo, trabajo excéntrico de antebrazo con mancuerna ligera o banda elástica y revisión de tu técnica con un entrenador si el dolor persiste al terminar los partidos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué peso de pala es mejor si tengo epicondilitis?",
+      "answer": "Lo más recomendable es moverse entre 350 y 365 gramos con el overgrip ya puesto. Bajar por debajo de 340 gramos tampoco es siempre ideal porque una pala ultraligera absorbe menos la inercia de las bolas rápidas y puede transmitir más vibración en bloqueos duros."
+    },
+    {
+      "question": "¿Sirven los antivibradores como Shockout o Hesacore para el codo?",
+      "answer": "Ayudan como complemento, pero no hacen milagros por sí solos. Los antivibradores reducen parte de la vibración de alta frecuencia en el plano y el Hesacore te permite sujetar la pala sin apretar tanto los dedos, aunque la base principal sigue siendo el peso, el balance bajo y la goma blanda."
+    },
+    {
+      "question": "¿Puedo jugar con pala de carbono si tengo epicondilitis?",
+      "answer": "Solo si es un carbono muy flexible (como 3K blando o mezcla con fibra de vidrio) combinado con goma EVA muy suave y balance bajo. En general, mientras tengas molestias activas, la fibra de vidrio o el núcleo de polietileno son opciones mucho más seguras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-palas-padel-control",
+    "mejores-palas-padel-epicondilitis-codo",
+    "nox-ml10-pro-cup-analisis",
+    "mejores-palas-padel-mujer",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 38,
+  "slug": "calentamiento-10-minutos-antes-jugar-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "entrenamiento-lesiones-mantenimiento",
+  "title": "Calentamiento de 10 Minutos Antes de Jugar al Pádel",
+  "metaDescription": "Guía técnica verificada sobre calentamiento de 10 minutos antes de jugar al pádel: explicación paso a paso, errores habituales, tabla práctica y equipamiento ",
+  "primaryKeyword": "calentamiento antes de jugar al padel rutina",
+  "secondaryKeywords": [
+    "calentamiento antes de jugar al padel rutina padel",
+    "guia calentamiento antes de jugar al padel rutina",
+    "theraband set resistencia recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver calentamiento antes de jugar al padel rutina con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "TheraBand Set Resistencia",
+    "Asics Gel-Resolution 9 Padel"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "10 min exactos (sin fatiga previa)",
+    "idealShapeOrBalance": "Movilidad + Activación elástica + Desplazamiento",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Nunca hagas estiramientos estáticos largos en frío antes de jugar; prioriza movilidad dinámica y activación del manguito rotador.",
+    "keyAlert": "Los 3 minutos de peloteo en pista no sustituyen el calentamiento de tobillos, gemelos, cadera y hombro: ahí ocurren la mayoría de roturas."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1161,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un calentamiento eficaz antes de jugar al pádel dura 10 minutos y se divide en tres bloques: 3 minutos de movilidad articular general (tobillos, cadera, columna torácica y hombros), 4 minutos de activación específica de manguito rotador, antebrazo y glúteo medio, y 3 minutos de desplazamientos laterales y splits cortos en pista antes de empezar el peloteo.",
+  "comparisonTable": {
+    "caption": "Rutina cronometrada de 10 minutos antes de entrar a la pista de pádel",
+    "headers": [
+      "Modelo / Factor",
+      "Peso / Spec",
+      "Forma / Uso",
+      "Material / Clave",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "Bloque 1: Movilidad articular",
+        "Minutos 0 a 3",
+        "Tobillos, cadera y hombros",
+        "Círculos amplios sin rebote",
+        "Lubricar articulaciones tras venir sentado"
+      ],
+      [
+        "Bloque 2: Activación tren superior",
+        "Minutos 3 a 6",
+        "Manguito rotador y antebrazo",
+        "Banda elástica suave (12-15 reps)",
+        "Proteger hombro en remates y codo en voleas"
+      ],
+      [
+        "Bloque 3: Activación tren inferior",
+        "Minutos 6 a 8",
+        "Gemelos, cuádriceps y glúteo",
+        "Sentadillas, zancadas y saltitos",
+        "Prevenir rotura de gemelo y esguince"
+      ],
+      [
+        "Bloque 4: Desplazamiento específico",
+        "Minutos 8 a 10",
+        "Pasos laterales y split-step",
+        "Cambios de dirección al 70 %",
+        "Entrar al peloteo con pulsaciones activas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TheraBand Set Resistencia",
+      "badge": "Accesorio de Activación",
+      "bestFor": "Activar el manguito rotador, escápulas y glúteo medio en 3 minutos junto al banco del club",
+      "weightGrams": "150 g (caben en cualquier bolsillo del paletero)",
+      "shapeAndBalance": "Bandas planas progresivas · Sin látex / látex",
+      "materialOrTech": "Elastómero progresivo de resistencia baja-media",
+      "priceRange": "15 – 24 € / $",
+      "keySpecs": [
+        "Set de 3 resistencias para adaptar a hombro y piernas",
+        "No pesa ni ocupa espacio en el paletero",
+        "Permite hacer rotaciones externas de hombro en cualquier verja",
+        "Útil también para prevención y rehabilitación"
+      ],
+      "pros": [
+        "Prepara el hombro en dos minutos antes de tirar el primer remate",
+        "Precio muy bajo y durabilidad alta",
+        "Versátil para entrenar fuera de pista los días de descanso"
+      ],
+      "cons": [
+        "Exige constancia para acordarse de sacarla antes de cada partido",
+        "Las bandas de látex pueden pegarse con el calor si no se guardan secas"
+      ],
+      "analysis": "Llevar un juego de bandas elásticas TheraBand en el paletero es la costumbre más barata y rentable para evitar lesiones de hombro y rodilla. Con dos series rápidas de rotaciones externas y aperturas escapulares de pie junto al banco, elevas la temperatura del manguito rotador antes de coger la pala, evitando ese pinchazo clásico al sacar o rematar frío en el primer juego.",
+      "queryES": "TheraBand bandas elasticas resistencia",
+      "queryUS": "TheraBand resistance bands set"
+    },
+    {
+      "name": "Asics Gel-Resolution 9 Padel",
+      "badge": "Base Segura en Apoyos",
+      "bestFor": "Jugadores que quieren máxima estabilidad de tobillo en arrancadas y frenadas desde el primer punto",
+      "weightGrams": "400 g (talla 42,5)",
+      "shapeAndBalance": "Suela específica Padel · Refuerzo Dynawall",
+      "materialOrTech": "Dynawall + Dynawrap + Gel",
+      "priceRange": "120 – 160 € / $",
+      "keySpecs": [
+        "Contención lateral reforzada para cambios de dirección",
+        "Amortiguación Gel que protege gemelos y talón",
+        "Puntos de giro en suela para evitar bloqueos de rodilla",
+        "Cordones Dynawrap de ajuste firme"
+      ],
+      "pros": [
+        "Reduce el riesgo de esguince si arrancas rápido en frío",
+        "Gran agarre en moqueta con o sin arena",
+        "Excelente durabilidad estructural"
+      ],
+      "cons": [
+        "Peso algo mayor que modelos minimalistas",
+        "Tacto firme en las primeras sesiones"
+      ],
+      "analysis": "Un buen calentamiento prepara tus músculos y ligamentos, pero necesita apoyarse en un calzado con tracción predecible. Las Asics Gel-Resolution 9 Padel ofrecen una plataforma lateral sumamente estable para ejecutar los split-steps, frenadas y salidas cruzadas sin que el pie baile dentro de la zapatilla.",
+      "queryES": "Asics Gel-Resolution 9 Padel zapatillas",
+      "queryUS": "Asics Gel-Resolution 9 padel shoes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-peloteo-no-basta",
+      "heading": "Por qué los 3 minutos de peloteo en pista no son un calentamiento real",
+      "level": 2,
+      "paragraphs": [
+        "El guion habitual en cualquier club es bajar del coche tras ocho horas sentado en la oficina, ponerse los calcetines, entrar a pista y empezar a pelotear de derecha y revés durante tres minutos antes de decir '¿echamos un saque y jugamos?'. En ese breve peloteo apenas te desplazas lateralmente ni aceleras el brazo por encima de la cabeza.",
+        "El resultado llega en el segundo o tercer juego del primer set: cuando corres hacia delante a por una dejada en frío aparece el famoso 'pedradazo' en el gemelo (rotura fibrilar), o al intentar un remate temprano notas un tirón en la cara anterior del hombro. Diez minutos de activación previa reducen drásticamente esas lesiones evitables y te hacen entrar al primer set con las piernas vivas."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Llega al club 12 minutos antes de la hora reservada: ganarás el primer set muchas más veces simplemente porque tu rival aún estará frío."
+      }
+    },
+    {
+      "id": "bloque-1-movilidad-articular",
+      "heading": "Minutos 0 a 3: movilidad articular de tobillos, cadera y columna",
+      "level": 2,
+      "paragraphs": [
+        "Empieza de abajo arriba sin necesidad de colchoneta ni material. Dedica 45 segundos a movilizar los tobillos haciendo círculos amplios y adelantando la rodilla sobre la punta del pie para despertar el tendón de Aquiles y el sóleo. Continúa con 10 rotaciones amplias de cadera hacia cada lado y 10 flexiones suaves de tronco con rotación torácica.",
+        "Termina este bloque con círculos amplios de brazos hacia delante y hacia atrás (10 repeticiones en cada sentido) y rotaciones suaves de muñecas mientras sostienes la pala por el cuello. El objetivo es lubricar las articulaciones, no estirar forzando."
+      ]
+    },
+    {
+      "id": "bloque-2-activacion-hombro-y-piernas",
+      "heading": "Minutos 3 a 8: activación de manguito rotador, antebrazo y tren inferior",
+      "level": 2,
+      "paragraphs": [
+        "Con una banda elástica suave atada a la verja o sujetada entre ambas manos, realiza 15 rotaciones externas de hombro pegando el codo al costado y 15 aperturas frontales a la altura del pecho. Si no llevas banda, haz 15 elevaciones en 'Y' y 'W' simulando el gesto de la bandeja sin pala. Añade 10 extensiones y flexiones rápidas de muñeca.",
+        "Para las piernas, haz 12 sentadillas aéreas profundas a ritmo controlado, 8 zancadas laterales hacia cada lado (simulando defender una bola abierta) y 15 elevaciones de talones en el sitio para activar gemelos y sóleos."
+      ],
+      "bullets": [
+        "Evita estiramientos estáticos pasivos de 30 segundos en frío: reducen temporalmente la fuerza explosiva.",
+        "Mantén el abdomen ligeramente activo durante las zancadas laterales para proteger la zona lumbar.",
+        "Si hace frío en pista exterior, deja puesta la sudadera durante estos primeros 8 minutos."
+      ]
+    },
+    {
+      "id": "bloque-3-desplazamiento-y-peloteo",
+      "heading": "Minutos 8 a 10: desplazamientos laterales, split-step y peloteo progresivo",
+      "level": 2,
+      "paragraphs": [
+        "Ya en la línea de fondo o fuera de la pista, haz 20 segundos de skipping suave en el sitio, seguido de dos series de desplazamientos laterales entre la línea central y la pared lateral terminando cada parada con un pequeño split-step (saltito de recepción con rodillas flexionadas).",
+        "Cuando empieces el peloteo con tu compañero, respeta la progresión: primero bolas suaves al centro sin acelerar, luego globos y bajadas de pared fáciles, y deja las primeras bandejas y remates al 60-70 % para el último minuto antes de cantar el primer punto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo estirar los gemelos o isquios antes de jugar al pádel?",
+      "answer": "Los estiramientos estáticos largos (mantener 30-45 segundos en tensión máxima) en frío reducen la capacidad de reacción elástica del músculo y aumentan ligeramente el riesgo de lesión. Es mucho mejor hacer movilidad dinámica y activación antes de jugar, dejando los estiramientos estáticos para después del partido."
+    },
+    {
+      "question": "¿Qué hago si tengo poco tiempo y solo dispongo de 4 minutos?",
+      "answer": "Prioriza lo que más se lesiona en pádel: 1 minuto de elevaciones de talón y zancadas laterales para gemelos y rodillas, 1 minuto de círculos de hombro y rotaciones de muñeca, y 2 minutos de desplazamientos cortos con split-step."
+    },
+    {
+      "question": "¿Debo calentar también si voy a jugar un partido suave entre amigos?",
+      "answer": "Sí. De hecho, muchas roturas de gemelo y esguinces ocurren en partidos amistosos precisamente porque el jugador entra confiado, sin activar la musculatura, y hace un arranque brusco a por una bola corta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-recuperacion-lesiones-padel",
+    "theraband-flexbar-epicondilitis-padel-analisis",
+    "epicondilitis-codo-tenista-padel-rehabilitacion",
+    "como-limpiar-pala-padel-mate-brillo-rugoso"
+  ]
+}

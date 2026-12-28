@@ -1,0 +1,202 @@
+{
+  "id": 220,
+  "slug": "se-puede-jugar-padel-lloviendo-cuidar-pala",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "entrenamiento-lesiones-mantenimiento",
+  "title": "¿Qué Pasa Si Juegas al Pádel con Lluvia? Daños en Goma EVA",
+  "metaDescription": "Guía técnica verificada sobre ¿qué pasa si juegas al pádel con lluvia? daños en goma eva: explicación paso a paso, errores habituales, tabla práctica y equipa",
+  "primaryKeyword": "se puede jugar al padel con lluvia dano pala",
+  "secondaryKeywords": [
+    "se puede jugar al padel con lluvia dano pala padel",
+    "guia se puede jugar al padel con lluvia dano pala",
+    "bullpadel vertex bpp recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver se puede jugar al padel con lluvia dano pala con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Bullpadel Vertex BPP",
+    "Tourna Grip Original XL"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "Pala húmeda +10 a 25 g extra",
+    "idealShapeOrBalance": "Evitar filtración por taladrado y grietas",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Jugar con pelotas empapadas y moqueta resbaladiza multiplica el riesgo de epicondilitis y caídas en frenadas.",
+    "keyAlert": "La goma EVA de celda cerrada resiste salpicaduras leves, pero el agua que entra por los agujeros y microfisuras del carbono pudre las fibras y deslaminar las caras."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1112,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No es recomendable jugar al pádel bajo lluvia intensa. Aunque la goma EVA moderna es impermeable en superficie, las pelotas empapadas pesan casi el doble y el agua penetra por los agujeros del troquelado y microfisuras del marco, aumentando el peso de la pala, deslaminando el carbono o la fibra de vidrio y elevando el riesgo de lesiones musculares y resbalones.",
+  "comparisonTable": {
+    "caption": "Riesgos reales de jugar al pádel según el nivel de lluvia o humedad",
+    "headers": [
+      "Condición",
+      "Efecto en la Pala",
+      "Efecto en Pelota y Pista",
+      "Riesgo de Lesión",
+      "Veredicto"
+    ],
+    "rows": [
+      [
+        "Llovizna muy fina (5 min)",
+        "Overgrip húmedo, agua superficial",
+        "Cristal algo resbaladizo",
+        "Bajo si secas rápido",
+        "Aceptable con precaución"
+      ],
+      [
+        "Lluvia moderada continua",
+        "Entrada de agua por taladros y núcleo",
+        "Pelota pesada (+30 % peso), charcos",
+        "Alto en hombro, codo y tobillos",
+        "Desaconsejado · Suspender"
+      ],
+      [
+        "Pista mojada sin lluvia",
+        "Salpicaduras de arena húmeda",
+        "Bote irregular y resbalones",
+        "Medio-alto en arrancadas",
+        "Solo si el césped drena bien"
+      ],
+      [
+        "Humedad ambiental alta (rocío)",
+        "Bajada de agarre en el puño",
+        "Cristal muerto (bola desliza)",
+        "Medio por apretar el puño",
+        "Jugable con grip seco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bullpadel Vertex BPP",
+      "badge": "Protección Térmica",
+      "bestFor": "Proteger tus palas de cambios bruscos de humedad y temperatura al transportarlas en días de lluvia.",
+      "weightGrams": "1,1 kg aprox.",
+      "shapeAndBalance": "Compartimentos Thermo acolchados",
+      "materialOrTech": "Poliéster técnico resistente + aislante térmico",
+      "priceRange": "75 – 105 € / $",
+      "keySpecs": [
+        "Dos compartimentos térmicos Thermo con capacidad para 4 palas",
+        "Compartimento ventilado independiente para calzado y ropa mojada",
+        "Tejido exterior repelente a salpicaduras ligeras",
+        "Espaldera acolchada para transporte cómodo"
+      ],
+      "pros": [
+        "Aísla la goma EVA de la humedad exterior y el frío",
+        "Separa zapatillas húmedas del resto del equipo",
+        "Gran capacidad para toalla de secado y recambio de grips"
+      ],
+      "cons": [
+        "Tamaño voluminoso para taquillas pequeñas",
+        "No es sumergible ante diluvios sin funda de lluvia"
+      ],
+      "analysis": "Si sales de casa con amenaza de lluvia, llevar la pala en una funda simple de tela deja expuestos el núcleo y el overgrip a la humedad. Un paletero térmico como el Bullpadel Vertex BPP crea una barrera aislante para tus palas y te permite guardar por separado zapatillas o ropa empapada sin humedecer la goma EVA.",
+      "queryES": "Bullpadel Vertex BPP paletero",
+      "queryUS": "Bullpadel Vertex BPP padel bag"
+    },
+    {
+      "name": "Tourna Grip Original XL",
+      "badge": "Agarre en Humedad",
+      "bestFor": "Mantener el control de la pala cuando la humedad ambiental o una llovizna ligera mojan el puño.",
+      "weightGrams": "5–6 g por unidad",
+      "shapeAndBalance": "Tejido seco absorbente XL",
+      "materialOrTech": "Fibra absorbente mate",
+      "priceRange": "15 – 32 € / $ (pack)",
+      "keySpecs": [
+        "Absorbe agua y sudor sin volverse resbaladizo",
+        "Longitud XL para cubrir todo el mango",
+        "Fricción estable en condiciones húmedas",
+        "Fácil sustitución rápida entre sets"
+      ],
+      "pros": [
+        "Evita que la pala salga disparada con el puño húmedo",
+        "Mejora el control en noches con rocío",
+        "Económico en packs de 10 o 30 unidades"
+      ],
+      "cons": [
+        "Si se empapa bajo lluvia fuerte hay que cambiarlo",
+        "Durabilidad menor que un grip liso"
+      ],
+      "analysis": "Aunque nunca conviene jugar bajo lluvia fuerte, en partidos con rocío o llovizna pasajera el primer problema de seguridad es que la pala resbale de la mano. Llevar un Tourna Grip Original XL en el paletero te asegura fricción estable cuando la humedad arruina los overgrips convencionales.",
+      "queryES": "Tourna Grip Original XL overgrip",
+      "queryUS": "Tourna Grip Original XL overgrip"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-le-pasa-a-la-goma-eva-y-al-carbono",
+      "heading": "Qué le ocurre realmente a la goma EVA, al foam y al carbono con el agua",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que la goma EVA se deshace al instante al tocar una gota de agua. En realidad, el etileno acetato de vinilo (EVA) es un polímero de celda cerrada bastante resistente al agua en superficie. El verdadero peligro está en los bordes de los agujeros del troquelado y en las pequeñas microfisuras de pintura o resina epoxi que toda pala acumula tras varios golpes.",
+        "Cuando golpeas pelotas empapadas bajo la lluvia, la presión del impacto inyecta agua a través de esos poros hacia el interior de las capas de fibra de vidrio o carbono. Si usas una pala con núcleo Foam (espuma de polietileno de celda más abierta), la absorción es aún mayor: la pala gana peso, pierde salida, se vuelve desequilibrada y la resina que une la cara con la goma acaba deslaminándose."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Si empieza a llover y la pelota deja una estela de agua al impactar en tu pala, detén el partido de inmediato: cada remate siguiente puede estar metiendo humedad en el núcleo."
+      }
+    },
+    {
+      "id": "el-peligro-de-las-pelotas-empapadas",
+      "heading": "Pelotas empapadas: el enemigo silencioso de tu codo y tu marco",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si tu pala estuviera perfectamente sellada, las pelotas de pádel actúan como esponjas. El fieltro absorbe agua en cuestión de minutos y la pelota pasa de pesar unos 58 gramos a superar los 80 o 90 gramos, volviéndose pesada como una piedra.",
+        "Impactar repetidamente contra una pelota casi un 50 % más pesada multiplica la energía que debe absorber el marco de carbono —favoreciendo grietas en el puente o en la zona superior— y transmite una vibración seca directa a tu muñeca, codo y manguito rotador."
+      ],
+      "bullets": [
+        "La bola mojada pesa mucho más y sobrecarga el epicóndilo.",
+        "El fieltro húmedo pierde bote y obliga a flexionar en exceso.",
+        "El cristal mojado hace que la bola caiga muerta sin rebote."
+      ]
+    },
+    {
+      "id": "riesgo-de-caidas-en-moqueta-humeda",
+      "heading": "Moqueta resbaladiza y lesiones por frenadas en falso",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del material, el mayor riesgo de jugar lloviendo es físico. La mezcla de agua, arena de sílice y fibras de césped sintético convierte la pista en una superficie impredecible. Aunque las pistas panorámicas drenan bien en los primeros minutos, en cuanto aparecen pequeños charcos la suela de espiga pierde tracción.",
+        "Un resbalón al ir a por una dejada o al girar para buscar una doble pared suele terminar en esguinces de tobillo, roturas fibrilares de gemelo o caídas contra el cristal y la reja."
+      ]
+    },
+    {
+      "id": "que-hacer-si-te-sorprende-la-lluvia",
+      "heading": "Protocolo rápido si te sorprende un chaparrón en mitad del partido",
+      "level": 2,
+      "paragraphs": [
+        "Si comienza a llover, seca la pala de inmediato con una toalla de microfibra seca antes de guardarla en el compartimento térmico del paletero. Nunca dejes la pala mojada dentro de una funda cerrada de plástico ni en el maletero del coche durante horas.",
+        "Al llegar a casa, retira el overgrip empapado para que el puño respire y deja la pala en un lugar ventilado a temperatura ambiente durante 24 horas, lejos de estufas, radiadores o secadores de pelo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se rompe la pala de pádel si se moja una vez?",
+      "answer": "Por una llovizna puntual de unos minutos no suele romperse si la secas bien después. El daño grave aparece al jugar partidos completos bajo lluvia con pelotas empapadas, ya que el agua penetra por los agujeros y microfisuras."
+    },
+    {
+      "question": "¿Cubre la garantía una pala dañada por jugar con lluvia?",
+      "answer": "No. Las marcas consideran el uso bajo lluvia o el exceso de humedad como un mal uso del producto, y los peritajes detectan fácilmente si el núcleo o las fibras se han deteriorado por filtración de agua."
+    },
+    {
+      "question": "¿Qué goma sufre más con el agua, EVA o Foam?",
+      "answer": "El Foam (polietileno) suele sufrir más si entra agua porque es más blando y poroso, pero en ambos casos la unión entre la goma y las capas de carbono o fibra de vidrio puede despegarse con la humedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-recuperacion-lesiones-padel",
+    "theraband-flexbar-epicondilitis-padel-analisis",
+    "epicondilitis-codo-tenista-padel-rehabilitacion",
+    "calentamiento-10-minutos-antes-jugar-padel"
+  ]
+}

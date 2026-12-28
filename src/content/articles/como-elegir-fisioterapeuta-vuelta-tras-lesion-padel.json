@@ -1,0 +1,203 @@
+{
+  "id": 340,
+  "slug": "como-elegir-fisioterapeuta-vuelta-tras-lesion-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "entrenamiento-lesiones-mantenimiento",
+  "title": "Guía Progresiva para Volver a la Pista tras una Lesión",
+  "metaDescription": "Guía técnica verificada sobre guía progresiva para volver a la pista tras una lesión: explicación paso a paso, errores habituales, tabla práctica y equipamien",
+  "primaryKeyword": "cuando volver a jugar al padel tras una lesion",
+  "secondaryKeywords": [
+    "cuando volver a jugar al padel tras una lesion padel",
+    "guia cuando volver a jugar al padel tras una lesion",
+    "royal padel m27 poly recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver cuando volver a jugar al padel tras una lesion con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Royal Padel M27 Poly",
+    "TheraBand FlexBar Verde"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "Retorno en 4 fases",
+    "idealShapeOrBalance": "Progresión sin dolor ni inflamación",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Volver directo a un partido de 90 minutos tras semanas parado es la vía más rápida hacia la recaída; empieza por peloteos de 20 minutos.",
+    "keyAlert": "El criterio clave para volver a la pista no es 'que ya no duela en reposo', sino superar pruebas de fuerza excéntrica y gestos reales sin molestia a las 24 horas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1206,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Puedes volver a jugar al pádel tras una lesión cuando recuperes el rango completo de movilidad sin dolor, alcances al menos un 85–90 % de fuerza respecto al lado sano en gestos excéntricos y no aparezca inflamación ni dolor al día siguiente de simular los impactos. El regreso debe ser escalonado en cuatro fases: peloteo suave sin red, medio partido controlado, partido completo suave y vuelta al ritmo competitivo.",
+  "comparisonTable": {
+    "caption": "Hoja de ruta en 4 fases para volver a la pista tras una lesión de pádel",
+    "headers": [
+      "Fase",
+      "Duración y Formato",
+      "Golpes Permitidos / Restricciones",
+      "Criterio para Avanzar"
+    ],
+    "rows": [
+      [
+        "Fase 1: Toma de contacto",
+        "20–25 min de peloteo suave en pista",
+        "Solo golpes de fondo suaves; cero remates",
+        "0 dolor durante la sesión y a las 24 h"
+      ],
+      [
+        "Fase 2: Red y movilidad controlada",
+        "35–40 min con cesto o peloteo",
+        "Voleas suaves y bandejas bajas; sin saltos",
+        "Buena sensación de estabilidad y fuerza"
+      ],
+      [
+        "Fase 3: Set de prueba",
+        "1 set o partido amistoso a ritmo medio",
+        "Evitar forzar remates límite o carreras extremas",
+        "Sin sobrecarga ni rigidez al despertar"
+      ],
+      [
+        "Fase 4: Alta competitiva",
+        "Partido completo de 3 sets / liga",
+        "Todos los golpes, manteniendo calentamiento previo",
+        "Confianza total y rutina preventiva activa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Royal Padel M27 Poly",
+      "badge": "Pala de Retorno Seguro",
+      "bestFor": "Jugadores que vuelven tras epicondilitis o tendinitis de muñeca y necesitan cero vibraciones en la fase de retorno",
+      "weightGrams": "360–370 g",
+      "shapeAndBalance": "Redonda · Balance medio-bajo",
+      "materialOrTech": "Núcleo Polietileno · Carbono 3K · Shock Absorption",
+      "priceRange": "200 – 270 € / $",
+      "keySpecs": [
+        "Núcleo de polietileno suave de alta absorción",
+        "Sistema Shock Absorption en el puente",
+        "Amplio punto dulce redondo",
+        "Minimiza vibraciones en golpes descentrados"
+      ],
+      "pros": [
+        "Reduce drásticamente el impacto seco en el tendón recuperado",
+        "Permite pelotear con confianza desde la Fase 1",
+        "Muy manejable por su balance contenido"
+      ],
+      "cons": [
+        "Inversión elevada si solo la quieres como pala temporal",
+        "Menos potencia bruta que un diamante duro"
+      ],
+      "analysis": "Si tu lesión ha sido en el codo, muñeca o hombro, volver a la pista con la misma pala pesada y dura que te lesionó es un error habitual. La Royal Padel M27 Poly ofrece el núcleo de polietileno más amable del mercado junto al puente Shock Absorption, filtrando las vibraciones de alta frecuencia cuando todavía estás recuperando la tolerancia de carga del tendón.",
+      "queryES": "Royal Padel M27 Poly pala padel",
+      "queryUS": "Royal Padel M27 Poly padel racket"
+    },
+    {
+      "name": "TheraBand FlexBar Verde",
+      "badge": "Rehabilitación Excéntrica",
+      "bestFor": "Completar el trabajo de fuerza excéntrica de antebrazo (codo de tenista/golfista) antes y durante la vuelta a pista",
+      "weightGrams": "450 g aprox.",
+      "shapeAndBalance": "Barra flexible resistencia media (6,8 kg)",
+      "materialOrTech": "Caucho natural estriado de alta durabilidad",
+      "priceRange": "22 – 32 € / $",
+      "keySpecs": [
+        "Resistencia media ideal para hombres y mujeres en fase intermedia-avanzada",
+        "Permite ejecutar el protocolo Tyler Twist validado clínicamente",
+        "Superficie estriada antideslizante",
+        "Portátil para calentar antes del partido"
+      ],
+      "pros": [
+        "Fortalece el tendón extensor en contracción excéntrica controlada",
+        "Excelente para mantener la salud del codo tras el alta",
+        "Compacta y duradera durante años"
+      ],
+      "cons": [
+        "Si estás en fase muy aguda de dolor, mejor empezar por la roja (suave)",
+        "Requiere constancia diaria de 5 minutos"
+      ],
+      "analysis": "El descanso absoluto rara vez cura una tendinopatía de pádel: en cuanto vuelves a golpear, el tendón débil vuelve a inflamarse. La TheraBand FlexBar Verde permite realizar ejercicios excéntricos progresivos (como el Tyler Twist) en casa antes de pisar la pista, asegurando que el tendón extensor soporte la carga real de voleas y bandejas sin recaer.",
+      "queryES": "TheraBand FlexBar Verde",
+      "queryUS": "TheraBand FlexBar Green"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-basta-con-que-deje-de-doler-en-reposo",
+      "heading": "Por qué no basta con que deje de doler en reposo para volver a jugar",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno de los jugadores lesionados (ya sea por epicondilitis, rotura fibrilar de gemelo o esguince de tobillo) es esperar dos semanas en el sofá hasta que desaparece el dolor al caminar o coger una taza, y reservar inmediatamente un partido de hora y media con los amigos.",
+        "En reposo, un tejido lesionado deja de molestar mucho antes de recuperar su capacidad elástica y su fuerza máxima. Cuando lo sometes de golpe a 80 arrancadas explosivas o 150 impactos de pelota, la estructura cede y sufres una recaída más larga que la lesión inicial."
+      ]
+    },
+    {
+      "id": "como-elegir-fisioterapeuta-y-criterios-de-alta",
+      "heading": "Cómo elegir un buen fisioterapeuta deportivo y qué pruebas pedir antes del alta",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas fisioterapeuta para volver al pádel, prioriza un profesional actualizado en readaptación deportiva que no se limite a darte masaje y corrientes en camilla. Un buen fisio deportivo evaluará tu lesión con pruebas de carga progresiva, te pautará ejercicios de fuerza específicos (excéntricos para tendones, propiocepción para tobillo o estabilidad escapular para hombro) y diseñará contigo el calendario de retorno a pista.",
+        "Antes de darte el alta deportiva, deberías poder completar sin dolor saltos unipodales (en lesiones de pierna) o ejercicios de fuerza resistida de muñeca y hombro (en lesiones de brazo) sin notar inflamación al día siguiente."
+      ],
+      "bullets": [
+        "Desconfía si solo te recomiendan 'reposo absoluto y antiinflamatorios' sin plan de ejercicios.",
+        "La regla de las 24 horas: una leve molestia de 2/10 durante el entreno es aceptable si al despertar al día siguiente ha desaparecido por completo."
+      ]
+    },
+    {
+      "id": "plan-progresivo-de-cuatro-fases-en-pista",
+      "heading": "Plan progresivo de 4 fases para volver a competir sin recaer",
+      "level": 2,
+      "paragraphs": [
+        "En la Fase 1 (primera semana de regreso), ve a pista solo 20–25 minutos con un compañero comprensivo o un monitor para pelotear suave desde el fondo, sin jugar puntos ni buscar remates. En la Fase 2, sube a 35–40 minutos incorporando voleas de bloqueo y bandejas suaves, pero prohibiéndote correr a por dejadas imposibles o saltar.",
+        "En la Fase 3 disputa un set amistoso controlando la intensidad, y solo en la Fase 4 —si llevas dos semanas sin síntomas ni rigidez matutina— vuelve a tu liga o torneo habitual. Mantén siempre una rutina de 10 minutos de calentamiento activo antes de empezar."
+      ],
+      "callout": {
+        "label": "Revisa tu Material",
+        "text": "Antes de volver tras una lesión de brazo, revisa que tu pala no supere los 365–370 g con balance alto y cambia el overgrip por uno nuevo para no apretar de más."
+      }
+    },
+    {
+      "id": "prevencion-a-largo-plazo-tras-el-alta",
+      "heading": "Hábitos de mantenimiento para no volver a lesionarte",
+      "level": 2,
+      "paragraphs": [
+        "La readaptación no termina el día que juegas tu primer partido completo. Mantener dos sesiones semanales de 10 minutos de fuerza preventiva (con goma elástica, FlexBar o trabajo de sóleo y tobillo) reduce drásticamente el riesgo de recaída durante los siguientes seis meses.",
+        "Además, dosifica el volumen de partidos al principio: evita pasar de cero partidos a jugar cuatro días seguidos en la misma semana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de reservar tu primer partido de vuelta",
+    "paragraphs": [
+      "Confirma estos cuatro puntos antes de pisar la pista: tienes movilidad idéntica en ambos lados, llevas al menos dos semanas haciendo ejercicios de fuerza progresiva sin empeorar, has revisado el estado de tus zapatillas o pala según la lesión, y has pactado con tus compañeros un ritmo suave de prueba.",
+      "Si sientes un pinchazo agudo durante el peloteo de retorno, para en ese instante: parar a tiempo ahorra meses de recuperación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es recomendable volver a jugar con codera, tobillera o vendaje?",
+      "answer": "Puede dar seguridad psicológica y cierta descarga mecánica en las primeras dos semanas de vuelta (Fase 1 y 2), pero no debe sustituir al trabajo de fuerza muscular ni convertirse en una muleta permanente."
+    },
+    {
+      "question": "¿Cuánto tiempo suele tardar una vuelta segura tras una epicondilitis leve?",
+      "answer": "Con un buen trabajo de fisioterapia excéntrica y ajuste de material (pala cómoda y grip adecuado), la vuelta progresiva suele iniciarse entre las 3 y 6 semanas según la evolución del dolor."
+    },
+    {
+      "question": "¿Puedo jugar aunque note una ligera molestia de 2 sobre 10?",
+      "answer": "En fases de readaptación controlada de tendones, una molestia muy leve que no aumenta durante el ejercicio y desaparece totalmente antes de 24 horas suele ser tolerable; si va a más o duele al día siguiente, debes bajar la carga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-recuperacion-lesiones-padel",
+    "theraband-flexbar-epicondilitis-padel-analisis",
+    "epicondilitis-codo-tenista-padel-rehabilitacion",
+    "calentamiento-10-minutos-antes-jugar-padel"
+  ]
+}

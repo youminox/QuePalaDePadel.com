@@ -1,0 +1,201 @@
+{
+  "id": 283,
+  "slug": "cuando-subir-a-la-red-y-cuando-retroceder",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-tactica-reglamento",
+  "title": "Cuándo Subir a la Red y Cuándo Recuperar el Fondo en Pádel",
+  "metaDescription": "Guía técnica verificada sobre cuándo subir a la red y cuándo recuperar el fondo en pádel: explicación paso a paso, errores habituales, tabla práctica y equipa",
+  "primaryKeyword": "cuando subir a la red en padel",
+  "secondaryKeywords": [
+    "cuando subir a la red en padel padel",
+    "guia cuando subir a la red en padel",
+    "asics solution speed ff 3 padel recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver cuando subir a la red en padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Asics Solution Speed FF 3 Padel",
+    "Nox AT10 18K Alum"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "Transición sincronizada en pareja",
+    "idealShapeOrBalance": "Subir tras globo profundo o chiquita baja",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Subir a destiempo te deja a mitad de pista bloqueando bolas rápidas a los pies; frena con split step antes de volear.",
+    "keyAlert": "Nunca subas a la red tras un globo corto que deja al rival cómodo por encima de la cabeza."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1185,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En pádel debes subir a la red únicamente cuando hayas enviado un globo profundo que obligue al rival a retroceder más allá de la línea de saque o tras una chiquita baja que le fuerce a golpear por debajo de la cintura. Por el contrario, debes retroceder al fondo en cuanto el rival arme una bandeja o remate cómodo con margen para presionarte o te supere con un globo alto.",
+  "comparisonTable": {
+    "caption": "Semáforo táctico: cuándo subir a la red, mantenerse o recuperar el fondo",
+    "headers": [
+      "Situación de Juego",
+      "Decisión Correcta",
+      "Posición de la Pareja",
+      "Golpe Esperado",
+      "Error Más Común"
+    ],
+    "rows": [
+      [
+        "Globo alto y profundo al fondo",
+        "Subir rápido a la red",
+        "Ambos suben juntos hasta 2,5 m de red",
+        "Volea o bloqueo tras bajada rival",
+        "Subir uno solo y dejar hueco en el medio"
+      ],
+      [
+        "Chiquita baja a los pies del voleador",
+        "Subir en bloque (transición)",
+        "Pararse en zona media con split step",
+        "Volea alta o bola fácil al cuerpo",
+        "Correr sin frenar y chocar con la bola"
+      ],
+      [
+        "Globo corto (rival cómodo arriba)",
+        "Retroceder al fondo o cubrir",
+        "Bajar detrás de la línea de saque",
+        "Defensa de bandeja o salida de pared",
+        "Quedarse pegado a la red y comerse el remate"
+      ],
+      [
+        "Globo rival que te supera en red",
+        "Ceder la red y correr atrás",
+        "Giro rápido y recuperación en paralelo",
+        "Salida de pared o nuevo globo",
+        "Intentar un remate imposible de espaldas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Asics Solution Speed FF 3 Padel",
+      "badge": "Calzado para Transiciones Rápidas",
+      "bestFor": "Jugadores dinámicos que suben y bajan constantemente entre el fondo y la red",
+      "weightGrams": "315 g (42 EU)",
+      "shapeAndBalance": "Perfil bajo · Tecnología Speedtruss",
+      "materialOrTech": "FlyteFoam · Suela específica pádel · Upper ligero",
+      "priceRange": "125 – 160 € / $",
+      "keySpecs": [
+        "Peso ultraligero para arrancar rápido tras tirar un buen globo",
+        "Placa Speedtruss que acelera el cambio de dirección hacia atrás",
+        "Suela flexible de agarre inmediato en el split step",
+        "Gran comodidad en la zona del antepié"
+      ],
+      "pros": [
+        "Te regala décimas de segundo clave al ganar la red",
+        "Muy reactiva al frenar en zona media tras una chiquita",
+        "Transpirable y ágil en partidos intensos"
+      ],
+      "cons": [
+        "Menor contención lateral que modelos pesados tipo Gel Resolution",
+        "Desgaste algo mayor si pesas más de 85 kg"
+      ],
+      "analysis": "Ganar la red en pádel es una carrera de 4 metros. Unas zapatillas reactivas y ligeras como las Asics Solution Speed FF 3 Padel marcan la diferencia entre llegar plantado con el split step hecho o golpear en carrera en tierra de nadie.",
+      "queryES": "Asics Solution Speed FF 3 Padel",
+      "queryUS": "Asics Solution Speed FF 3 Padel shoes"
+    },
+    {
+      "name": "Nox AT10 18K Alum",
+      "badge": "Pala Polivalente de Transición",
+      "bestFor": "Jugadores que alternan defensa paciente con subidas agresivas y necesitan respuesta firme en red y fondo",
+      "weightGrams": "360–375 g",
+      "shapeAndBalance": "Lágrima · Balance medio",
+      "materialOrTech": "Carbono 18K Aluminizado · MLD Black Eva · Relieve 3D",
+      "priceRange": "220 – 290 € / $",
+      "keySpecs": [
+        "Balance medio muy manejable para bloqueos en zona de transición",
+        "Carbono 18K aluminizado estable ante bolas rápidas",
+        "Relieve 3D hexagonal para chiquitas y voleas cortadas",
+        "Punto dulce amplio en defensa"
+      ],
+      "pros": [
+        "Fiable tanto al tirar globos profundos como al volear en la red",
+        "No cabecea cuando te pillan en tierra de nadie",
+        "Gran control de profundidad"
+      ],
+      "cons": [
+        "Precio de gama alta",
+        "Tacto medio-duro que exige acompañar el golpe"
+      ],
+      "analysis": "La Nox AT10 18K Alum es una de las mejores palas para jugar con criterio táctico: su balance medio te ayuda a bloquear con seguridad si subes tras una chiquita y a dirigir globos milimétricos para ganar la red.",
+      "queryES": "Nox AT10 18K Alum pala padel",
+      "queryUS": "Nox AT10 18K Alum padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-oro-de-la-red-en-padel",
+      "heading": "La regla de oro: en pádel se sube juntos y se baja juntos",
+      "level": 2,
+      "paragraphs": [
+        "El pádel es un deporte de parejas unidas por una cuerda imaginaria de unos cuatro metros. Cuando uno sube a la red y el compañero se queda atrás en la línea de saque, se abre una autopista diagonal en el centro por donde los rivales ganan el punto sin esfuerzo.",
+        "Por eso, antes de arrancar hacia adelante, la decisión debe ser leída por ambos. Si tú tiras un buen globo que supera a los voleadores, el grito de '¡arriba!' o el simple gesto de avanzar debe activar a los dos al unísono para cerrar los espacios."
+      ]
+    },
+    {
+      "id": "los-dos-momentos-exactos-para-subir",
+      "heading": "Los dos únicos momentos seguros para conquistar la red",
+      "level": 2,
+      "paragraphs": [
+        "El primer momento es tras un globo profundo que bota cerca de la línea de fondo o obliga al rival a girar para sacarla del cristal. En ese instante, los rivales pierden la red y tú debes correr rápido hasta situarte a unos dos o tres metros de la cinta, frenando con un split step justo cuando el oponente va a impactar su bajada de pared o globo.",
+        "El segundo momento es tras una chiquita bien ejecutada: una bola suave y sin peso que cae a los pies del voleador rival por debajo de la altura de la red. Al obligarle a golpear hacia arriba, ya no puede apretarte con una volea agresiva; avanzas hasta la línea de saque o un paso por delante, atento a interceptar la bola flotada."
+      ],
+      "bullets": [
+        "Tras globo profundo: sube rápido hasta posición ofensiva (2,5–3 m de la red).",
+        "Tras chiquita baja: sube en dos tiempos, parando en la línea de saque antes de cerrar arriba.",
+        "Nunca corras mientras el rival está golpeando; frena siempre antes con split step."
+      ]
+    },
+    {
+      "id": "cuando-toca-ceder-la-red-y-retroceder",
+      "heading": "Cuándo ceder la red sin regalar el punto",
+      "level": 2,
+      "paragraphs": [
+        "Muchos jugadores amateur se aferran a la red por orgullo incluso cuando ven que han dejado un globo corto. Si tu globo bota cerca de la línea de saque rival y el oponente se perfila cómodo por encima de la cabeza para rematar o tirar una víbora fuerte, quédate atrás o retrocede rápido dos pasos detrás de la línea de servicio para defender el rebote.",
+        "Igualmente, cuando estés voleando y te lancen un globo alto que te supere claramente, no intentes una bandeja imposible cayéndote hacia atrás. Canta '¡voy!' o '¡tuya!' según corresponda, gira lateralmente y recupera el fondo acompañando la bola para reiniciar el punto desde defensa."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Si te cuesta saber si tu globo ha sido bueno para subir, mira el hombro del rival: si tiene que retroceder mirando hacia atrás o bajar la cadera para esperar pared, sube sin dudar; si se planta mirando adelante, quédate atrás."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipamiento que acompaña un juego dinámico de red y fondo",
+    "paragraphs": [
+      "Las transiciones constantes exigen calzado ligero con buen agarre en arrancadas y frenadas, como unas Asics Solution Speed FF 3 o Bullpadel Vertex Vibram, para no resbalar al frenar en el split step.",
+      "En cuanto a la pala, si tu estilo se basa en construir desde atrás y subir en bloque en cuanto tienes ocasión, una pala de lágrima con balance medio entre 360 y 368 gramos te dará la rapidez de manos necesaria en tierra de nadie."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A qué distancia de la red hay que colocarse al subir?",
+      "answer": "La posición estándar tras ganar la red está entre 2,5 y 3,5 metros de la cinta (aproximadamente en la zona del segundo poste de la malla lateral). Pegarse demasiado a la red te deja vendido ante cualquier globo."
+    },
+    {
+      "question": "¿Qué hago si mi compañero sube tras un globo corto?",
+      "answer": "Avísale rápido con un '¡atrás!' o '¡quédate!' en cuanto veas que el globo se queda corto. Si ya está demasiado adelantado y no puede bajar, quédate tú cubriendo el fondo y el centro para intentar salvar el remate rival."
+    },
+    {
+      "question": "¿Es mejor subir tras saque en pádel?",
+      "answer": "Sí, en pádel la pareja que saca debe subir siempre a la red inmediatamente después del servicio para tomar la iniciativa desde el primer golpe, salvo que el resto venga muy rápido a los pies."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-entrenamiento-pista-padel",
+    "ropa-tecnica-padel-transpirable-bolsillo-pelotas",
+    "reglamento-oficial-padel-fip-resumen",
+    "empunadura-continental-padel-como-agarrar",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 187,
+  "slug": "reglas-dudosas-padel-red-invasion-pico-foco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-tactica-reglamento",
+  "title": "10 Reglas Dudosas del Pádel (Red, Invasión, Pico y Doble Golpe)",
+  "metaDescription": "Guía técnica verificada sobre 10 reglas dudosas del pádel (red, invasión, pico y doble golpe): explicación paso a paso, errores habituales, tabla práctica y e",
+  "primaryKeyword": "reglas dudosas del padel tocar red invasion foco",
+  "secondaryKeywords": [
+    "reglas dudosas del padel tocar red invasion foco padel",
+    "guia reglas dudosas del padel tocar red invasion foco",
+    "bullpadel next pro recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver reglas dudosas del padel tocar red invasion foco con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Bullpadel Next Pro",
+    "Head Padel Pro"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "Reglamento Oficial FIP",
+    "idealShapeOrBalance": "10 jugadas polémicas aclaradas",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Al correr hacia la red para una dejada, frena lateralmente antes de chocar contra el poste o la cinta para evitar golpes en rodilla o muñeca.",
+    "keyAlert": "La pelota sigue en juego hasta que bota dos veces en el suelo: el toque en el pico de la puerta o en un foco exterior depende de las reglas del club."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1258,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según el reglamento oficial FIP, puedes pasar la pala por encima de la red únicamente si la pelota ya botó en tu campo (por ejemplo tras un remate rival que vuelve), está prohibido tocar la red con cuerpo, ropa o pala mientras la bola esté en juego, el doble toque involuntario en un mismo movimiento continuo es válido y si la bola toca el pico metálico de la puerta al salir por tres, sigue siendo válida si hay juego exterior autorizado.",
+  "comparisonTable": {
+    "caption": "Resumen rápido de las jugadas más discutidas según el reglamento FIP",
+    "headers": [
+      "Jugada polémica",
+      "¿Es punto válido o falta?",
+      "Condición clave del reglamento",
+      "Consecuencia"
+    ],
+    "rows": [
+      [
+        "Pasar la pala por encima de la red",
+        "Válido SOLO tras bote previo",
+        "La bola debe haber botado primero en tu campo",
+        "Falta si la golpeas antes de cruzar el plano"
+      ],
+      [
+        "Tocar la red o el poste",
+        "Falta del jugador que toca",
+        "Mientras la pelota siga en juego (antes del 2.º bote)",
+        "Punto perdido al instante"
+      ],
+      [
+        "Doble golpe en un solo swing",
+        "Válido",
+        "Debe ser un único movimiento continuo involuntario",
+        "Falta si hay dos gestos separados"
+      ],
+      [
+        "Bola toca un foco o techo indoor",
+        "Falta de quien la envió",
+        "Salvo que toque estructura fuera de pista tras botar",
+        "Punto para el receptor"
+      ],
+      [
+        "Saque da en la red y luego en cristal",
+        "Let si botó bien; Falta si da en reja",
+        "Tras tocar cinta, debe botar en cuadro y no tocar malla",
+        "Se repite o es falta de servicio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bullpadel Next Pro",
+      "badge": "Pelota Oficial de Alta Visibilidad",
+      "bestFor": "Partidos de club y competición que buscan bote vivo, fieltro visible y presión estable",
+      "weightGrams": "56–59,4 g (reglamentario)",
+      "shapeAndBalance": "Bote de 3 pelotas presurizadas",
+      "materialOrTech": "Núcleo de caucho de alta densidad + fieltro sintético",
+      "priceRange": "5,50 – 7,50 € / $ (bote)",
+      "keySpecs": [
+        "Homologada para competición oficial",
+        "Fieltro amarillo de alta visibilidad bajo focos",
+        "Bote uniforme en cristal y moqueta",
+        "Buena resistencia al deshilachado"
+      ],
+      "pros": [
+        "Comportamiento muy predecible en rebotes rápidos",
+        "Mantiene la presión durante más partidos que pelotas básicas",
+        "Fieltro visible incluso en pistas nocturnas"
+      ],
+      "cons": [
+        "Algo viva en las dos primeras horas si juegas en altitud",
+        "Precio ligeramente superior a pelotas de entrenamiento"
+      ],
+      "analysis": "Muchas discusiones sobre si una pelota botó dos veces o tocó primero el cristal nacen de jugar con bolas muertas y sucias. La Bullpadel Next Pro ofrece un bote vivo reglamentario y un fieltro amarillo brillante que facilita leer el punto exacto del impacto incluso bajo iluminación artificial.",
+      "queryES": "Bullpadel Next Pro pelotas padel",
+      "queryUS": "Bullpadel Next Pro padel balls"
+    },
+    {
+      "name": "Head Padel Pro",
+      "badge": "Referencia Histórica del Circuito",
+      "bestFor": "Jugadores de todos los niveles que buscan control de bote y tacto clásico",
+      "weightGrams": "56–59,4 g (reglamentario)",
+      "shapeAndBalance": "Bote de 3 pelotas presurizadas",
+      "materialOrTech": "Núcleo reforzado + fieltro de alta durabilidad",
+      "priceRange": "5,50 – 7,50 € / $ (bote)",
+      "keySpecs": [
+        "Pelota oficial de múltiples federaciones",
+        "Control de velocidad ideal para peloteos tácticos",
+        "Bote consistente en pistas indoor y outdoor",
+        "Disponible en cajones de 24 botes"
+      ],
+      "pros": [
+        "Permite intercambios largos y controlados sin exceso de rebote",
+        "Fácil de encontrar en cualquier club o tienda",
+        "Muy equilibrada en salida de pared"
+      ],
+      "cons": [
+        "Pierde presión algo más rápido si no usas presurizador",
+        "Un punto más lenta en invierno húmedo que la Pro S"
+      ],
+      "analysis": "La Head Padel Pro es la pelota con la que se miden la mayoría de partidos amateurs y federados en España y Latinoamérica. Su velocidad media evita que los rebotes en el cristal sean caóticos y ayuda a mantener un ritmo técnico limpio.",
+      "queryES": "Head Padel Pro pelotas",
+      "queryUS": "Head Padel Pro balls"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-de-red-e-invasion",
+      "heading": "1–3. Tocar la red, invadir el campo contrario y pasar la pala",
+      "level": 2,
+      "paragraphs": [
+        "1) Tocar la red o el poste: si durante el punto (antes de que la pelota haya botado dos veces en el suelo) tú, tu pala o cualquier prenda de tu ropa tocáis la red, el cable o los postes metálicos, pierdes el punto al instante, incluso si la bola ya era ganadora. 2) Pasar la pala por encima de la red: está prohibido golpear la bola en el campo contrario antes de que cruce la red; pero si la pelota ya botó en tu campo y vuelve por efecto hacia el lado rival (por ejemplo tras un remate o dormilona), SÍ puedes pasar la pala por encima para golpearla sin tocar la red.",
+        "3) Invadir con el pie o el cuerpo: nunca puedes pisar ni entrar en el campo rival por debajo o por fuera de la red mientras la bola siga en juego (salvo si hay juego exterior autorizado corriendo por fuera de la puerta tras una bola que salió por 3)."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Cuando rematas fuerte y la pelota va a salir por la puerta, frena antes de tocar la red con la camiseta: si la rozas un milímetro antes del segundo bote, pierdes el punto."
+      }
+    },
+    {
+      "id": "reglas-de-saque-y-malla",
+      "heading": "4–6. Saque en la cinta, pico de la puerta y golpe contra tu propio cristal",
+      "level": 2,
+      "paragraphs": [
+        "4) Saque que toca la cinta (let): si al sacar la pelota toca la red, bota dentro del cuadro correcto y luego toca el cristal, se repite el saque (let). Pero si tras tocar la cinta y botar en el cuadro toca la malla metálica, es falta de saque. 5) El pico metálico de la puerta: en pistas con juego exterior permitido, si un remate sale por la puerta o toca la parte exterior del marco tras botar correctamente en el campo rival, sigue siendo válido hasta el segundo bote; en pistas sin juego exterior, al salir por la puerta el punto termina directamente para el rematador.",
+        "6) Golpear contra tu propio cristal: es totalmente legal usar tu propio cristal de fondo o lateral para devolver la pelota al campo contrario, siempre que pase por encima de la red sin haber tocado antes la malla metálica de tu lado."
+      ]
+    },
+    {
+      "id": "reglas-de-golpeo-y-focos",
+      "heading": "7–10. Doble golpe, focos, cuerpo del rival y soltar la pala",
+      "level": 2,
+      "paragraphs": [
+        "7) Doble golpe: si la pelota golpea dos veces seguidas en tu pala dentro de un único movimiento continuo e involuntario (por ejemplo en una salida rápida), el golpe es válido; solo es falta si realizas dos gestos intencionados distintos. 8) Tocar un foco o el techo indoor: si tu golpe da en un foco, viga o techo antes de pasar al campo contrario, pierdes el punto al instante.",
+        "9) Dar en el cuerpo del rival: si lanzas un pelotazo y toca al oponente (o su ropa/gorra) antes de botar, el punto es tuyo aunque la bola fuera a salir fuera. 10) Golpear con la pala suelta: si lanzas la pala para alcanzar una bola imposible (algo además peligroso y prohibido por no llevar el cordón puesto), el punto es perdido."
+      ],
+      "bullets": [
+        "Doble toque involuntario en 1 swing = válido.",
+        "Pelota da en tu propia gorra o cuerpo = punto perdido.",
+        "Gorras o llaves caídas en pista rival = estorbo (pueden pedir repetición)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Material reglamentario para evitar dudas innecesarias en pista",
+    "paragraphs": [
+      "Jugar con pelotas reglamentarias en buen estado (como Bullpadel Next Pro o Head Padel Pro) evita la mayoría de discusiones sobre si la bola ha dado doble bote o si ha patinado en el ángulo del cristal.",
+      "Asimismo, revisa que tu pala conserve el cordón de seguridad obligatorio puesto en la muñeca durante todo el partido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué pasa si se cae una pelota del bolsillo de un jugador durante el punto?",
+      "answer": "La primera vez que ocurre en un partido suele considerarse estorbo involuntario y se repite el punto (let) si el rival lo solicita; en torneos oficiales, si vuelve a ocurrir al mismo jugador, puede perder el punto por reincidencia."
+    },
+    {
+      "question": "¿Es válido un remate que entra en el campo rival, sale por 3 y vuelve a entrar por encima de la valla?",
+      "answer": "Sí, mientras la pelota no haya tocado el suelo exterior ni un objeto ajeno antes de botar por segunda vez, sigue viva hasta que dé el segundo bote."
+    },
+    {
+      "question": "¿Si mi pala rompe el cristal tras un golpe, se repite el punto?",
+      "answer": "Por seguridad el partido debe detenerse de inmediato si hay rotura de cristal; en competición el juez árbitro decide la reanudación en otra pista."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-entrenamiento-pista-padel",
+    "ropa-tecnica-padel-transpirable-bolsillo-pelotas",
+    "reglamento-oficial-padel-fip-resumen",
+    "empunadura-continental-padel-como-agarrar",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

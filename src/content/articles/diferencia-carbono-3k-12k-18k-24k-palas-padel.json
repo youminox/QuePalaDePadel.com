@@ -1,0 +1,201 @@
+{
+  "id": 50,
+  "slug": "diferencia-carbono-3k-12k-18k-24k-palas-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "palas-polivalentes-calidad-precio",
+  "title": "Carbono 3K vs 12K vs 18K vs 24K en Palas: Cuál Es Más Duro",
+  "metaDescription": "Guía técnica verificada sobre carbono 3k vs 12k vs 18k vs 24k en palas: explicación paso a paso, errores habituales, tabla práctica y equipamiento recomendado",
+  "primaryKeyword": "diferencia entre carbono 3k 12k 18k y 24k padel",
+  "secondaryKeywords": [
+    "diferencia entre carbono 3k 12k 18k y 24k padel padel",
+    "guia diferencia entre carbono 3k 12k 18k y 24k padel",
+    "nox at10 18k alum recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver diferencia entre carbono 3k 12k 18k y 24k padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Nox AT10 18K Alum",
+    "Bullpadel Vertex 04"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "360–375 g",
+    "idealShapeOrBalance": "Según molde · Factor clave de rigidez",
+    "recommendedLevel": "Intermedio-Avanzado",
+    "armSafetyTip": "Más 'K' no significa siempre más duro: influye el tipo de resina, las capas internas y la densidad de la goma.",
+    "keyAlert": "No compres una pala solo por ver '24K' en el marco; prueba la dureza real combinada con su núcleo EVA."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1106,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En las palas de pádel, la cifra 3K, 12K, 18K o 24K indica cuántos miles de filamentos de carbono componen cada hilo del tejido de la cara. A mayor número (18K o 24K), los hilos son más gruesos y tupidos, pero la dureza final depende también de cuántas capas lleve el plano, de la resina y, sobre todo, de la densidad de la goma del núcleo.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre carbono 3K, 12K, 18K y 24K en pista",
+    "headers": [
+      "Tipo de carbono",
+      "Filamentos por hilo",
+      "Tacto habitual",
+      "Salida de bola lenta",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Carbono 3K",
+        "3.000 filamentos",
+        "Medio / Equilibrado",
+        "Buena, flexión progresiva",
+        "Jugadores que buscan control y confort"
+      ],
+      [
+        "Carbono 12K",
+        "12.000 filamentos",
+        "Medio-Duro / Reactivo",
+        "Media-Alta en golpe rápido",
+        "Polivalentes y atacantes técnicos"
+      ],
+      [
+        "Carbono 18K",
+        "18.000 filamentos",
+        "Duro o Medio-Duro (según goma)",
+        "Requiere acelerar el brazo",
+        "Nivel intermedio-alto y avanzado"
+      ],
+      [
+        "Carbono 24K / Aluminizado",
+        "24.000 filamentos",
+        "Muy firme o elástico según trenzado",
+        "Depende del núcleo EVA",
+        "Jugadores avanzados que buscan tacto definido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nox AT10 18K Alum",
+      "badge": "Referencia 18K Equilibrada",
+      "bestFor": "Jugadores intermedios-avanzados que buscan tacto intermedio firme sin llegar a ser una tabla",
+      "weightGrams": "360–375 g",
+      "shapeAndBalance": "Lágrima · Balance medio",
+      "materialOrTech": "Carbono 18K Aluminizado · MLD Black EVA",
+      "priceRange": "220 – 290 € / $",
+      "keySpecs": [
+        "Carbono 18K aluminizado estable ante cambios de temperatura",
+        "Núcleo multicapa MLD Black EVA para combinar control y pegada",
+        "Molde lágrima muy equilibrado en defensa y red",
+        "Rugosidad arenosa y sistema de cordón reemplazable"
+      ],
+      "pros": [
+        "Tacto más amable que otros modelos 18K muy secos",
+        "Gran polivalencia en bandeja, volea y defensa",
+        "Estabilidad sobresaliente en golpes de alta velocidad"
+      ],
+      "cons": [
+        "Exige técnica media para sacarle todo el partido en el fondo",
+        "Precio alto en temporada vigente"
+      ],
+      "analysis": "La Nox AT10 18K Alum es el mejor ejemplo de por qué no debes guiarte solo por el número de 'K'. Aunque monta carbono 18K aluminizado, su combinación con la goma multicapa MLD Black EVA logra un tacto intermedio muy jugable, lejos de la rigidez extrema que muchos esperan al leer 18K. En pista responde firme en bloqueos pero mantiene un punto dulce cómodo.",
+      "queryES": "Nox AT10 18K Alum pala padel",
+      "queryUS": "Nox AT10 18K Alum padel racket"
+    },
+    {
+      "name": "Bullpadel Vertex 04",
+      "badge": "Potencia 12K Reactiva",
+      "bestFor": "Jugadores ofensivos que buscan máxima respuesta seca en la red y remates",
+      "weightGrams": "365–375 g",
+      "shapeAndBalance": "Diamante · Balance alto",
+      "materialOrTech": "Xtend Carbon 12K · MultiEva",
+      "priceRange": "210 – 285 € / $",
+      "keySpecs": [
+        "Carbono Xtend 12K con tacto seco y directo en ataque",
+        "Núcleo MultiEva de doble densidad",
+        "Sistema CustomWeight para ajustar peso y balance",
+        "Superficie rugosa Topspin"
+      ],
+      "pros": [
+        "Respuesta explosiva en voleas apretadas y remates",
+        "Gran estabilidad estructural gracias al sistema Curvaktiv",
+        "Personalizable en peso"
+      ],
+      "cons": [
+        "Más exigente en defensa que una pala redonda de fibra",
+        "Balance alto que cansa si no estás acostumbrado"
+      ],
+      "analysis": "Frente a la creencia popular de que un 12K siempre es más blando que un 18K, la Bullpadel Vertex 04 demuestra lo contrario: su Xtend Carbon 12K montado sobre un molde diamante y goma MultiEva ofrece un tacto claramente más seco y ofensivo que muchas palas 18K polivalentes. Es una máquina de precisión y potencia cuando impactas delante del cuerpo.",
+      "queryES": "Bullpadel Vertex 04 pala padel",
+      "queryUS": "Bullpadel Vertex 04 padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-la-k-en-carbono",
+      "heading": "Qué significa exactamente 3K, 12K, 18K o 24K en una pala",
+      "level": 2,
+      "paragraphs": [
+        "La letra K proviene de 'kilo' (mil) e indica cuántos filamentos microscópicos de fibra de carbono se agrupan para formar cada cinta o hilo que luego se entrelaza en la tela de la pala. Así, un tejido 3K lleva 3.000 filamentos por hilo, mientras que un 24K agrupa 24.000 filamentos en cada cinta.",
+        "Visualmente es fácil distinguirlos en las palas que dejan el carbono visto: el 3K muestra cuadraditos muy pequeños y apretados, mientras que el 12K y el 18K presentan cuadros mucho más anchos. Sin embargo, ese dato por sí solo describe el tamaño del hilo, no la dureza total de la pala."
+      ],
+      "bullets": [
+        "3K: trenzado más fino, suele flexar de forma muy progresiva.",
+        "12K y 18K: equilibrio entre rigidez estructural y resistencia al impacto.",
+        "24K: hilos muy anchos que pueden resultar rígidos o sorprendentemente elásticos según la resina usada."
+      ]
+    },
+    {
+      "id": "mito-mas-k-mas-duro",
+      "heading": "El gran mito del pádel: ¿a más 'K', más dura es la pala?",
+      "level": 2,
+      "paragraphs": [
+        "No necesariamente. Es uno de los malentendidos más extendidos en las tiendas. Algunas marcas fabrican palas con carbono 24K de tacto más blando y elástico que otras con 3K o 12K. ¿Por qué ocurre? Porque la rigidez real del plano depende de cuatro variables: el número de capas de fibra superpuestas, el gramaje del tejido, la resina epoxi aplicada y, sobre todo, la goma EVA interior.",
+        "De hecho, existen modelos con carbono 18K combinados con goma EVA Soft que tienen una salida de bola dulce, y modelos 12K sobre goma Pro de alta densidad que se sienten como una auténtica tabla al bloquear."
+      ],
+      "callout": {
+        "label": "Consejo en Pista",
+        "text": "Antes de fijarte en el número de K, pregunta qué densidad de goma lleva el núcleo (Soft, Medium, MultiEva o Hard): la goma manda en el 65% de la sensación de dureza."
+      }
+    },
+    {
+      "id": "como-elegir-segun-clima-y-nivel",
+      "heading": "Cómo influye la temperatura y tu nivel de juego en el carbono",
+      "level": 2,
+      "paragraphs": [
+        "El carbono y la goma reaccionan al clima. En invierno, por debajo de 10 °C, la goma EVA se endurece y un carbono muy rígido (18K o 24K con núcleo firme) puede volverse incómodo, reduciendo el punto dulce. En verano, a 35 °C, la goma se ablanda y un carbono más firme ayuda a no perder control.",
+        "Para jugadores de iniciación o nivel intermedio bajo, la fibra de vidrio o un carbono 3K flexible ofrece mayor perdón y salida de bola fácil. A partir de nivel intermedio-alto, un 12K o 18K bien equilibrado te dará ese plus de precisión cuando la velocidad del partido sube."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla práctica para no equivocarte al comparar carbonos",
+    "paragraphs": [
+      "Cuando compares dos palas, olvida el marketing del número más alto y evalúa el conjunto: forma + goma + tipo de carbono. Si buscas polivalencia y comodidad todo el año, un carbono 3K o 12K con goma media o multicapa es casi siempre la apuesta más segura.",
+      "Reserva los tejidos más rígidos con gomas duras para jugadores que entrenan con frecuencia, golpean limpio delante del cuerpo y necesitan que la pala no absorba energía en remates potentes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor una pala de carbono 18K que una de 12K?",
+      "answer": "No es mejor ni peor, son sensaciones distintas que además cambian según cada fabricante. En algunas marcas el 18K es más rígido y exigente; en otras, como ciertos modelos aluminizados con goma blanda, resulta igual o más cómodo que un 12K seco."
+    },
+    {
+      "question": "¿El carbono 3K se rompe antes que el 18K?",
+      "answer": "No. La durabilidad frente a golpes contra el cristal o la reja depende más del refuerzo del marco tubular y de la calidad de las capas de resina que de que el tejido exterior sea 3K, 12K o 18K."
+    },
+    {
+      "question": "¿Qué diferencia aporta el carbono aluminizado?",
+      "answer": "El acabado aluminizado ayuda a mantener una respuesta más estable frente a cambios de temperatura entre verano e invierno y suele dar un tacto ligeramente más seco y homogéneo en la cara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-palas-padel-calidad-precio",
+    "mejores-palas-padel-principiantes",
+    "nox-at10-luxury-genius-18k-alum-analisis",
+    "mejores-palas-padel-polivalentes",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

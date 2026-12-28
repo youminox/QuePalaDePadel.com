@@ -1,0 +1,206 @@
+{
+  "id": 118,
+  "slug": "doble-pared-que-abre-y-que-cierra-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "palas-control-punto-dulce",
+  "title": "Doble Pared que Abre y que Cierra en Pádel: Cómo Leer Giros",
+  "metaDescription": "Guía técnica verificada sobre doble pared que abre y que cierra en pádel: explicación paso a paso, errores habituales, tabla práctica y equipamiento recomenda",
+  "primaryKeyword": "como defender doble pared en padel",
+  "secondaryKeywords": [
+    "como defender doble pared en padel padel",
+    "guia como defender doble pared en padel",
+    "nox ml10 pro cup recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como defender doble pared en padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Nox ML10 Pro Cup",
+    "StarVie Metheora Dual"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "360–370 g",
+    "idealShapeOrBalance": "Redonda · Balance bajo-medio",
+    "recommendedLevel": "Intermedio-Avanzado",
+    "armSafetyTip": "Un balance bajo facilita bajar la punta de la pala rápido en bolas que caen pegadas al cristal lateral.",
+    "keyAlert": "Identifica qué cristal toca primero la pelota en la décima de segundo tras el bote en el suelo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1369,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para defender una doble pared en pádel debes leer qué cristal impacta primero la pelota tras el bote. Si toca primero la pared de fondo y luego la lateral, es una doble pared que abre hacia el centro de la pista. Si toca primero la lateral y luego la de fondo, es una doble pared que cierra hacia la esquina y exige girar el cuerpo hacia atrás.",
+  "comparisonTable": {
+    "caption": "Diferencias tácticas y de desplazamiento entre doble pared que abre y que cierra",
+    "headers": [
+      "Tipo de doble pared",
+      "Orden de impacto",
+      "Trayectoria de salida",
+      "Giro corporal clave",
+      "Golpe de respuesta ideal"
+    ],
+    "rows": [
+      [
+        "Doble pared que abre",
+        "1º Fondo -> 2º Lateral",
+        "Sale hacia el centro de la cancha",
+        "Acompañar hacia la T con pasos laterales",
+        "Globo paralelo o chiquita al centro"
+      ],
+      [
+        "Doble pared que cierra",
+        "1º Lateral -> 2º Fondo",
+        "Se queda encajonada hacia la esquina",
+        "Giro completo de hombros mirando el cristal",
+        "Globo cruzado alto o salida defensiva por abajo"
+      ],
+      [
+        "Doble pared rápida cortada",
+        "Ángulo cerrado con efecto slice",
+        "Cae de golpe tras el segundo cristal",
+        "Flexión profunda de rodillas y pala por debajo",
+        "Bola alta de seguridad para recuperar posición"
+      ],
+      [
+        "Doble pared alta de globo/bandeja",
+        "Bote profundo cerca del vértice",
+        "Rebote alto que supera el hombro",
+        "Esperar detrás de la línea con espacio",
+        "Bajada de pared o globo defensivo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nox ML10 Pro Cup",
+      "badge": "Referencia en Control",
+      "bestFor": "Jugadores de derecha y revés que priorizan lectura cómoda de rebotes y globo milimétrico",
+      "weightGrams": "360–375 g",
+      "shapeAndBalance": "Redonda · Balance bajo-medio",
+      "materialOrTech": "Fibra de vidrio aluminizada · HR3 Core",
+      "priceRange": "135 – 175 € / $",
+      "keySpecs": [
+        "Formato redondo con punto dulce muy amplio",
+        "Goma HR3 de recuperación rápida y tacto medio-blando",
+        "Caras en Fiber Glass Silver de gran salida defensiva",
+        "Sistema Smartstrap de cordón intercambiable"
+      ],
+      "pros": [
+        "Salida de bola muy predecible al sacar bolas bajas del cristal",
+        "Maniobrabilidad excelente para corregir giros de último momento",
+        "Gran absorción de vibraciones en bloqueos forzados"
+      ],
+      "cons": [
+        "Acabado liso que genera menos efecto en bajadas agresivas",
+        "No tiene la pegada seca de una pala diamante de carbono 18K"
+      ],
+      "analysis": "La Nox ML10 Pro Cup sigue siendo una de las mejores aliadas para defender dobles paredes comprometidas gracias a su equilibrio natural y enorme punto dulce. Cuando una pelota cierra hacia la esquina y obliga a impactar cerca del marco, su combinación de fibra de vidrio aluminizada y goma HR3 evita que la bola se quede muerta en la red propia. Al tener un balance contenido, resulta muy sencillo cambiar de dirección los pies mientras preparas la pala por debajo de la cintura para lanzar un globo profundo.",
+      "queryES": "Nox ML10 Pro Cup pala padel",
+      "queryUS": "Nox ML10 Pro Cup padel racket"
+    },
+    {
+      "name": "StarVie Metheora Dual",
+      "badge": "Control con Doble Densidad",
+      "bestFor": "Jugadores intermedios-avanzados que buscan precisión en defensa y mordiente en bajadas de pared",
+      "weightGrams": "355–375 g",
+      "shapeAndBalance": "Redonda · Balance medio-bajo",
+      "materialOrTech": "Carbono 3K · Goma Dual Density",
+      "priceRange": "180 – 230 € / $",
+      "keySpecs": [
+        "Núcleo Dual Density adaptable a golpes lentos y rápidos",
+        "Plano rugoso Full Plane Effect directo del molde",
+        "Carbono 3K flexible en caras y marco",
+        "Fabricación artesanal en España"
+      ],
+      "pros": [
+        "La goma responde blanda en globos suaves desde la esquina",
+        "Rugosidad eficaz para imprimir efecto en chiquitas y bajadas",
+        "Estabilidad estructural sobresaliente en impactos descentrados"
+      ],
+      "cons": [
+        "Precio superior a la media de palas redondas",
+        "Exige algo más de brazo que una pala 100 % fibra de vidrio"
+      ],
+      "analysis": "La StarVie Metheora Dual destaca en el juego defensivo de cristal por su núcleo de doble densidad. En dobles paredes lentas donde apenas tienes recorrido para armar el brazo, la capa exterior más blanda facilita el rebote para superar a los voleadores rivales con un globo alto. Cuando la doble pared viene alta y te permite atacar con una bajada de pared agresiva, la densidad interna más firme y el relieve Full Plane Effect muerden la pelota con precisión quirúrgica.",
+      "queryES": "StarVie Metheora Dual pala padel",
+      "queryUS": "StarVie Metheora Dual padel racket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-oro-primer-cristal",
+      "heading": "La regla de oro: mira qué cristal toca primero la pelota",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al defender una doble pared es empezar a correr hacia la esquina sin esperar a que el balón complete el primer rebote en el vidrio. En cuanto la pelota bota en el césped, tu única prioridad visual es identificar si el primer impacto se produce en el cristal de fondo o en el cristal lateral.",
+        "Si la bola golpea primero la pared de fondo y después la lateral, estás ante una doble pared que abre. En ese escenario la pelota saldrá proyectada hacia el centro de tu campo, por lo que no debes encerrarte en el vértice: da un paso atrás y acompaña lateralmente hacia la T para golpear cómodo delante de tu cuerpo."
+      ],
+      "bullets": [
+        "Fondo primero -> Lateral segundo = la pelota abre hacia el centro de la pista.",
+        "Lateral primero -> Fondo segundo = la pelota cierra y se queda paralela al cristal de fondo.",
+        "Anticipar el primer choque te ahorra dos pasos en falso y te deja espacio para armar."
+      ],
+      "callout": {
+        "label": "Lectura Visual",
+        "text": "Si ves que la pelota va hacia la esquina pero cruza de lado antes de llegar al fondo, prepárate para girar 180 grados: va a cerrar."
+      }
+    },
+    {
+      "id": "como-defender-doble-pared-que-cierra",
+      "heading": "Cómo ejecutar el giro en la doble pared que cierra",
+      "level": 2,
+      "paragraphs": [
+        "La doble pared que cierra es la más exigente porque la trayectoria final corre paralela al cristal de fondo o muere muy cerca de la esquina. Si te quedas mirando hacia la red rival, la pelota pasará por detrás de tu cadera y te obligará a golpear de espaldas o sin ángulo.",
+        "Para resolverla con solvencia, realiza un giro completo acompañando la bola con pasos cortos de ajuste mientras bajas el centro de gravedad. Si juegas en el lado del revés y la bola cierra hacia tu esquina izquierda, deberás girar sobre el hombro izquierdo hasta quedar casi mirando al cristal lateral, dejando que la pelota te pase ligeramente por delante antes de impactar de revés o de derecha invertida según tu orientación."
+      ],
+      "bullets": [
+        "Mantén la pala armada muy abajo, casi rozando el suelo, antes de que salga del segundo cristal.",
+        "No intentes acelerar un golpe plano ganador desde el vértice: prioriza altura con un globo cruzado.",
+        "Acompaña el movimiento con la mano no dominante equilibrando el torso durante el giro."
+      ]
+    },
+    {
+      "id": "errores-comunes-y-seleccion-de-tiro",
+      "heading": "Errores frecuentes y qué golpe elegir tras la doble pared",
+      "level": 2,
+      "paragraphs": [
+        "Querer atacar desde una doble pared baja es la vía más rápida para perder la iniciativa del punto. Cuando la bola cae por debajo de la altura de la red tras tocar los dos vidrios, el porcentaje de error al buscar una paralela rápida se dispara. El objetivo táctico es recuperar la posición defensiva junto a tu compañero.",
+        "En bolas que abren hacia el centro dispones de mejor ángulo para jugar una chiquita suave a los pies del jugador que cubre el medio o un globo paralelo profundo. En cambio, en bolas que cierran y te dejan encajonado, el globo cruzado hacia el rincón más alejado te regala un segundo extra para volver a tu cuadrante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pala facilita la defensa de doble pared",
+    "paragraphs": [
+      "Defender dobles paredes con efecto cortado exige una pala maniobrable que responda bien cuando apenas tienes espacio para hacer el swing completo. Un molde redondo con balance bajo o medio-bajo y un punto dulce generoso te permitirá sacar pelotas bajas rozando el suelo sin que la cabeza de la pala cabecee contra el cristal.",
+      "Si sueles sufrir para levantar globos desde la esquina, prioriza gomas de densidad media-blanda o doble densidad y caras que ofrezcan buena salida de bola a baja velocidad. Combinar ese tacto con pasos cortos de ajuste y lectura temprana del primer impacto transformará las esquinas en una zona segura de tu juego."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo sé rápido si una doble pared abre o cierra?",
+      "answer": "Fíjate únicamente en el primer cristal que toca la pelota después del bote en el suelo. Si toca primero la pared de fondo, abrirá hacia el centro de la pista. Si toca primero la pared lateral, cerrará hacia la esquina y quedará pegada al fondo."
+    },
+    {
+      "question": "¿Qué golpe es más seguro tras defender una doble pared difícil?",
+      "answer": "El globo alto y profundo es el recurso más rentable, preferiblemente cruzado si la bola te ha cerrado mucho en la esquina. Te da tiempo suficiente para recuperar la posición detrás de la línea de saque y evita regalar una volea cómoda."
+    },
+    {
+      "question": "¿Por qué me cuesta tanto girar cuando la bola toca primero el cristal lateral?",
+      "answer": "Porque solemos seguir mirando hacia la red rival y desplazarnos de espaldas. En cuanto veas que toca el lateral, gira los hombros mirando hacia el cristal de fondo y da pasos cortos laterales para crear espacio entre tu cuerpo y la pelota."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-palas-padel-control",
+    "mejores-palas-padel-epicondilitis-codo",
+    "nox-ml10-pro-cup-analisis",
+    "mejores-palas-padel-mujer",
+    "mejores-accesorios-recuperacion-lesiones-padel"
+  ]
+}

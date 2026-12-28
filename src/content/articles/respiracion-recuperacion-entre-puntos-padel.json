@@ -1,0 +1,203 @@
+{
+  "id": 324,
+  "slug": "respiracion-recuperacion-entre-puntos-padel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "entrenamiento-lesiones-mantenimiento",
+  "title": "Control de Pulsaciones y Respiración Entre Puntos en Pádel",
+  "metaDescription": "Guía técnica verificada sobre control de pulsaciones y respiración entre puntos en pádel: explicación paso a paso, errores habituales, tabla práctica y equipa",
+  "primaryKeyword": "como recuperar pulsaciones entre puntos padel",
+  "secondaryKeywords": [
+    "como recuperar pulsaciones entre puntos padel padel",
+    "guia como recuperar pulsaciones entre puntos padel",
+    "garmin forerunner 165 recomendado"
+  ],
+  "searchIntentSummary": "Intención informativa basada en Google Trends para resolver como recuperar pulsaciones entre puntos padel con rigor técnico de pádel.",
+  "amazonBrandsModels": [
+    "Garmin Forerunner 165",
+    "226ERS Hydrazero"
+  ],
+  "padelSpecBadge": {
+    "typicalWeight": "20 segundos entre puntos",
+    "idealShapeOrBalance": "Respiración nasal + Exhalación larga",
+    "recommendedLevel": "Todos los niveles",
+    "armSafetyTip": "Bajar las pulsaciones entre puntos reduce la tensión muscular innecesaria en hombros y antebrazo, evitando errores no forzados.",
+    "keyAlert": "Dispones de 20 segundos reales entre puntos (FIP): dedica los primeros 6 a exhalar largo y los últimos 6 a visualizar la jugada."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1271,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para recuperar las pulsaciones entre puntos en pádel, utiliza los primeros segundos tras acabar el intercambio en realizar dos o tres respiraciones diafragmáticas con exhalación lenta (4 segundos inspirando por la nariz, 6 segundos soltando por la boca). Esto activa el sistema nervioso parasimpático, baja la frecuencia cardíaca en 10–15 latidos antes del siguiente saque y evita que la fatiga nuble tus decisiones tácticas.",
+  "comparisonTable": {
+    "caption": "Protocolo de 20 segundos entre puntos para bajar pulsaciones y mantener foco",
+    "headers": [
+      "Fase (Tiempo)",
+      "Acción Física",
+      "Pauta Respiratoria",
+      "Objetivo Táctico"
+    ],
+    "rows": [
+      [
+        "Segundos 1–5 (Descarga)",
+        "Girarse hacia la pared de fondo, soltar la pala con la mano libre",
+        "Exhalación larga y sonora por la boca",
+        "Cortar la adrenalina del punto anterior (sea ganado o perdido)"
+      ],
+      [
+        "Segundos 6–12 (Recuperación)",
+        "Caminar despacio hacia tu zona de saque o resto",
+        "2 ciclos nasales profundos (4 s dentro / 6 s fuera)",
+        "Oxigenar musculatura y bajar 10-15 pulsaciones"
+      ],
+      [
+        "Segundos 13–17 (Conexión)",
+        "Breve mirada o choque de mano con tu compañero",
+        "Respiración normal, hombros relajados",
+        "Acordar dónde sacar o si cruzar tras el resto"
+      ],
+      [
+        "Segundos 18–20 (Activación)",
+        "Posición de espera, split step ligero",
+        "Inspiración corta de activación",
+        "Entrar al punto con piernas vivas y mente clara"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Garmin Forerunner 165",
+      "badge": "Control de Frecuencia Cardíaca",
+      "bestFor": "Jugadores que quieren medir sus picos de pulsaciones en partido y verificar cómo recuperan en los descansos",
+      "weightGrams": "39 g",
+      "shapeAndBalance": "Reloj deportivo ligero AMOLED · Perfil Pádel/Tenis",
+      "materialOrTech": "Sensor óptico Garmin Elevate Gen 4 · GPS y métricas de recuperación",
+      "priceRange": "230 – 280 € / $",
+      "keySpecs": [
+        "Peso pluma de 39 g que no molesta en la muñeca izquierda",
+        "Registro continuo de frecuencia cardíaca y zonas",
+        "Alertas de frecuencia cardíaca alta o respiración guiada",
+        "Batería de hasta 11 días"
+      ],
+      "pros": [
+        "Muestra en qué momentos del set te disparas por encima del 85 % FCmax",
+        "Muy cómodo si lo llevas en la muñeca no dominante",
+        "Ayuda a dosificar esfuerzos entre juegos"
+      ],
+      "cons": [
+        "No mide golpes específicos de pádel de forma nativa sin app externa",
+        "Requiere llevarlo ajustado para lectura fiable en muñeca"
+      ],
+      "analysis": "Entrenar la recuperación cardiovascular en pádel es mucho más fácil cuando tienes datos objetivos. El Garmin Forerunner 165 pesa apenas 39 gramos, por lo que llevado en la muñeca no dominante pasa totalmente desapercibido durante voleas y remates. Tras el partido te permite ver la gráfica exacta de pulsaciones: comprobarás cómo en puntos largos de 15 golpes subes a 170 ppm y cuánto tardas realmente en bajar de 135 ppm durante los 20 segundos de pausa o los 90 segundos del cambio de lado.",
+      "queryES": "Garmin Forerunner 165 reloj deportivo",
+      "queryUS": "Garmin Forerunner 165 smartwatch"
+    },
+    {
+      "name": "226ERS Hydrazero",
+      "badge": "Hidratación Sin Azúcar",
+      "bestFor": "Mantener el equilibrio de electrolitos y evitar que la deshidratación dispare el pulso en el tercer set",
+      "weightGrams": "225 g (bote polvo) o sticks",
+      "shapeAndBalance": "Sales minerales hipotónicas · Cero azúcares",
+      "materialOrTech": "Sodio, potasio, magnesio y calcio de rápida absorción",
+      "priceRange": "16 – 24 € / $",
+      "keySpecs": [
+        "Aporta 500 mg de sodio por dosis",
+        "Sin azúcares añadidos ni digestiones pesadas",
+        "Previene calambres y fatiga cardiovascular",
+        "Formato cómodo en sticks monodosis para el paletero"
+      ],
+      "pros": [
+        "Evita la subida desproporcionada de pulsaciones por pérdida de agua",
+        "Sabor suave que no empalaga en verano",
+        "Ayuda a sostener la lucidez mental en tie-breaks"
+      ],
+      "cons": [
+        "No aporta carbohidratos si juegas torneos de más de dos horas seguidas",
+        "Necesita agitarse bien en bidón frío"
+      ],
+      "analysis": "Cuando pierdes apenas un 2 % de peso corporal por sudor en un partido de verano, tu corazón tiene que latir más rápido para bombear el mismo volumen de sangre, disparando las pulsaciones incluso en puntos cortos. Añadir un stick de 226ERS Hydrazero al bidón de agua repone el sodio y magnesio perdidos sin aportar azúcares pesados, ayudando a que tu frecuencia cardíaca recupere mucho mejor en cada cambio de lado.",
+      "queryES": "226ERS Hydrazero sales minerales",
+      "queryUS": "226ERS Hydrazero electrolytes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sube-tanto-el-pulso-en-padel",
+      "heading": "Por qué el pádel dispara el pulso aunque parezca un deporte técnico",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de correr a ritmo continuo, el pádel es un deporte intermitente de alta intensidad: alternas esfuerzos explosivos de 6 a 12 segundos (arrancadas, frenazos, flexiones profundas y remates en salto) con pausas breves de 15 a 20 segundos. Esa sucesión constante de cambios de dirección genera picos anaeróbicos frecuentes.",
+        "Si no utilizas un protocolo activo de recuperación entre puntos, la deuda de oxígeno se acumula juego tras juego. Cuando el corazón supera el 85–90 % de su capacidad durante varios puntos seguidos, disminuye la coordinación fina de muñeca: empiezas a tirar globos cortos o a estrellar voleas fáciles en la red."
+      ]
+    },
+    {
+      "id": "tecnica-respiracion-4-6-y-diafragmatica",
+      "heading": "La respiración 4-6 y el suspiro fisiológico en pista",
+      "level": 2,
+      "paragraphs": [
+        "Justo al terminar un punto exigente, tu instinto te pide jadear rápido por la boca, pero eso mantiene elevado el ritmo cardíaco y la alerta nerviosa. En su lugar, prueba dos herramientas respaldadas por la fisiología deportiva: el suspiro fisiológico (dos inhalaciones seguidas por la nariz seguidas de una exhalación muy lenta por la boca) nada más acabar el punto, y la respiración 4-6 mientras caminas hacia tu posición.",
+        "Al alargar la exhalación más tiempo que la inhalación (por ejemplo, 4 segundos entrando aire hacia el abdomen y 6 segundos soltándolo despacio), envías una señal directa al nervio vago para frenar el corazón y relajar los trapecios."
+      ],
+      "bullets": [
+        "No respires solo con la parte alta del pecho: lleva el aire hacia la zona abdominal.",
+        "Suelta la mano dominante del puño durante 5 segundos mientras cambias la pala a la mano libre."
+      ],
+      "callout": {
+        "label": "Truco de Concentración",
+        "text": "Si fallas una bola fácil, date la vuelta hacia el cristal de fondo, haz una exhalación larga como si empañaras un espejo y suelta la tensión de los hombros antes de mirar a tu compañero."
+      }
+    },
+    {
+      "id": "aprovechar-los-90-segundos-de-cambio-de-lado",
+      "heading": "Cómo gestionar los 90 segundos del cambio de lado",
+      "level": 2,
+      "paragraphs": [
+        "En los cambios de lado en juegos impares dispones de 90 segundos de oro. El error habitual es sentarse en el banco hablando sin parar del error del juego anterior mientras bebes dos tragos rápidos de agua fría.",
+        "Dedica los primeros 30 segundos a sentarte con la espalda recta, beber agua con sales minerales en sorbos pequeños y hacer cuatro respiraciones nasales profundas con los ojos cerrados o mirando un punto fijo del suelo. Los últimos 30 segundos úsalos para hablar con tu pareja con calma sobre un único ajuste táctico para el siguiente juego."
+      ]
+    },
+    {
+      "id": "entrenamiento-fisico-para-recuperar-mejor",
+      "heading": "Cómo entrenar fuera de la pista para recuperar pulsaciones más rápido",
+      "level": 2,
+      "paragraphs": [
+        "La velocidad a la que baja tu pulso entre puntos depende en gran medida de tu base aeróbica. Dos sesiones semanales de carrera suave o bicicleta en Zona 2 (pudiendo hablar sin ahogarte) durante 35–40 minutos mejoran la capilarización muscular y aceleran la limpieza de lactato entre puntos.",
+        "Complementa esa base con una sesión de intervalos cortos (por ejemplo, 10 segundos de desplazamientos laterales intensos seguidos de 20 segundos de recuperación respiratoria) para replicar exactamente el ritmo metabólico de un partido exigente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Pequeños hábitos que marcan la diferencia en el tercer set",
+    "paragraphs": [
+      "Lleva siempre una toalla pequeña en la esquina de la pista: secarte la frente y las manos cada dos o tres puntos no solo evita que resbale el overgrip, sino que actúa como un micro-ritual que te regala tres segundos extra de pausa mental.",
+      "Controla la hidratación desde dos horas antes del partido: llegar ligeramente deshidratado eleva tus pulsaciones basales en 8 a 10 latidos por minuto desde el primer juego."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos segundos tengo oficialmente entre punto y punto según la FIP?",
+      "answer": "El reglamento FIP establece un máximo de 20 segundos desde que termina un punto hasta que el sacador golpea la pelota para iniciar el siguiente, y 90 segundos en los cambios de lado tras juegos impares."
+    },
+    {
+      "question": "¿Es malo respirar por la boca durante un peloteo muy largo?",
+      "answer": "Durante un punto intenso de 15 golpes es completamente normal respirar por la boca para captar el máximo oxígeno rápido. El cambio a respiración nasal y exhalación lenta se realiza en cuanto termina el punto para frenar el pulso."
+    },
+    {
+      "question": "¿Por qué me tiembla el brazo en bolas fáciles cuando estoy cansado?",
+      "answer": "Cuando acumulas fatiga cardiovascular y tus pulsaciones siguen por encima de 165 ppm al iniciar el punto, el sistema nervioso pierde precisión en la musculatura fina del antebrazo y la muñeca, provocando errores de cálculo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-recuperacion-lesiones-padel",
+    "theraband-flexbar-epicondilitis-padel-analisis",
+    "epicondilitis-codo-tenista-padel-rehabilitacion",
+    "calentamiento-10-minutos-antes-jugar-padel"
+  ]
+}
