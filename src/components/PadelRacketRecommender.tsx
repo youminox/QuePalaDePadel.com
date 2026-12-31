@@ -1,8 +1,14 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import AmazonButton from "@/components/AmazonButton";
+import { detectUserAmazonRegion, type AmazonStoreRegion } from "@/lib/amazon";
+import {
+  fetchAmazonBundle,
+  formatAmazonTimestamp,
+  type AmazonLiveItem,
+} from "@/lib/amazon-creators-client";
 
 type Level = "principiante" | "intermedio" | "avanzado";
 type Style = "control" | "polivalente" | "potencia";
@@ -501,8 +507,22 @@ export default function PadelRacketRecommender({
   const [shape, setShape] = useState<Shape>("cualquiera");
   const [balance, setBalance] = useState<Balance>("automatico");
   const [budget, setBudget] = useState<Budget>("medio");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [liveSearches, setLiveSearches] = useState<Record<string, AmazonLiveItem[]>>({});
+  const [isLive, setIsLive] = useState(false);
+  const [brokenImages, setBrokenImages] = useState<Record<string, boolean>>({});
 
   const publishedSet = useMemo(() => new Set(publishedSlugs), [publishedSlugs]);
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onChange = (e: Event) => {
+      const detail = (e as CustomEvent<AmazonStoreRegion>).detail;
+      if (detail === "ES" || detail === "US") setRegion(detail);
+    };
+    window.addEventListener("qpdp-region-change", onChange);
+    return () => window.removeEventListener("qpdp-region-change", onChange);
+  }, []);
 
   const ranked = useMemo(() => {
     const scored = RACKETS.map((r) => {
@@ -545,6 +565,45 @@ export default function PadelRacketRecommender({
     scored.sort((a, b) => b.pct - a.pct);
     return scored.slice(0, 3);
   }, [level, style, weightArm, shape, balance, budget]);
+
+  const rankedQueryKey = useMemo(
+    () => ranked.map((r) => r.racket.queryES).join("|"),
+    [ranked]
+  );
+
+  useEffect(() => {
+    if (region !== "ES") {
+      setIsLive(false);
+      return;
+    }
+    let cancelled = false;
+    fetchAmazonBundle({
+      searchQueries: ranked.map((r) => r.racket.queryES),
+    }).then((res) => {
+      if (cancelled) return;
+      if (res.live) {
+        setLiveSearches((prev) => ({ ...prev, ...res.searches }));
+        setIsLive(true);
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [region, rankedQueryKey, ranked]);
+
+  const liveFetchedAt = useMemo(() => {
+    if (region !== "ES" || !isLive) return null;
+    for (const { racket } of ranked) {
+      const hit = liveSearches[racket.queryES]?.[0];
+      if (hit?.price_display && hit?.fetched_at) {
+        return formatAmazonTimestamp(hit.fetched_at);
+      }
+    }
+    return null;
+  }, [region, isLive, ranked, liveSearches]);
+
+  const tierLabel = (b: Budget) =>
+    b === "bajo" ? "Gama Iniciación" : b === "medio" ? "Gama Media" : "Gama Alta";
 
   const pillBtn = (active: boolean) =>
     `rounded-full px-3.5 py-2 text-xs sm:text-sm font-black transition-all cursor-pointer border ${
@@ -737,6 +796,17 @@ export default function PadelRacketRecommender({
 
             {ranked.map(({ racket, pct }, i) => {
               const hasActiveReview = publishedSet.has(racket.slug);
+              const liveHits =
+                region === "ES" && isLive ? liveSearches[racket.queryES] || [] : [];
+              const liveItem = liveHits[0] || null;
+              const liveImg =
+                region === "ES" && isLive && !brokenImages[racket.id]
+                  ? liveItem?.image_large_url || liveItem?.image_medium_url || null
+                  : null;
+              const showLivePrice = Boolean(
+                region === "ES" && isLive && liveItem?.price_display
+              );
+
               return (
                 <article
                   key={racket.id}
@@ -746,40 +816,102 @@ export default function PadelRacketRecommender({
                       : "border-[#100d0c]/12 bg-white"
                   }`}
                 >
-                  <div className="flex flex-wrap items-start justify-between gap-4">
-                    <div>
-                      <div className="flex flex-wrap items-center gap-2">
-                        <span
-                          className={`rounded-full px-3 py-0.5 text-xs font-black ${
-                            i === 0
-                              ? "bg-[#c8101a] text-white"
-                              : "bg-[#100d0c] text-[#ece0d8]"
-                          }`}
-                        >
-                          #{i + 1} · {pct}% Match
-                        </span>
-                        <span className="rounded-full bg-[#ece0d8] px-2.5 py-0.5 text-xs font-black text-[#100d0c]">
-                          {racket.brand}
-                        </span>
-                        <span className="text-xs font-semibold text-[#7a4a00]">
-                          {racket.priceLabel}
-                        </span>
+                  <div className="flex flex-col gap-4 sm:flex-row sm:items-start">
+                    {liveImg && (
+                      <a
+                        href={liveItem?.detail_page_url || undefined}
+                        target="_blank"
+                        rel="nofollow sponsored noopener noreferrer"
+                        className="mx-auto flex h-28 w-28 shrink-0 items-center justify-center rounded-2xl border border-[#100d0c]/10 bg-white p-2 sm:mx-0"
+                      >
+                        <img
+                          src={liveImg}
+                          alt={racket.name}
+                          loading="lazy"
+                          onError={() =>
+                            setBrokenImages((prev) => ({
+                              ...prev,
+                              [racket.id]: true,
+                            }))
+                          }
+                          className="max-h-full max-w-full object-contain"
+                        />
+                      </a>
+                    )}
+
+                    <div className="min-w-0 flex-1">
+                      <div className="flex flex-wrap items-start justify-between gap-4">
+                        <div>
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span
+                              className={`rounded-full px-3 py-0.5 text-xs font-black ${
+                                i === 0
+                                  ? "bg-[#c8101a] text-white"
+                                  : "bg-[#100d0c] text-[#ece0d8]"
+                              }`}
+                            >
+                              #{i + 1} · {pct}% Match
+                            </span>
+                            <span className="rounded-full bg-[#ece0d8] px-2.5 py-0.5 text-xs font-black text-[#100d0c]">
+                              {racket.brand}
+                            </span>
+                            <span className="rounded-full bg-[#f6efe9] px-2.5 py-0.5 text-[11px] font-black text-[#7a4a00]">
+                              {tierLabel(racket.budget)}
+                            </span>
+                            {showLivePrice && liveItem?.in_stock && (
+                              <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-black text-emerald-900">
+                                ✓ En stock
+                              </span>
+                            )}
+                          </div>
+                          <h3 className="mt-2 text-2xl font-black tracking-[-0.03em] text-[#100d0c]">
+                            {racket.name}
+                          </h3>
+                          {showLivePrice && (
+                            <div className="mt-1.5 flex flex-wrap items-baseline gap-2">
+                              <span className="text-xl font-black text-[#100d0c]">
+                                {liveItem!.price_display}
+                              </span>
+                              {liveItem!.list_price_display &&
+                                liveItem!.list_price_display !==
+                                  liveItem!.price_display && (
+                                  <span className="text-xs font-semibold text-[#5b504a] line-through">
+                                    {liveItem!.list_price_display}
+                                  </span>
+                                )}
+                              {typeof liveItem!.savings_percentage === "number" &&
+                                liveItem!.savings_percentage > 0 && (
+                                  <span className="rounded-full bg-emerald-600 px-2 py-0.5 text-[11px] font-black text-white">
+                                    -{liveItem!.savings_percentage}%
+                                  </span>
+                                )}
+                            </div>
+                          )}
+                          {region === "ES" && isLive && liveItem?.is_out_of_stock && (
+                            <p className="mt-1.5 text-xs font-black text-amber-800">
+                              ⚠ Temporalmente sin stock en Amazon.es
+                            </p>
+                          )}
+                        </div>
+
+                        <AmazonButton
+                          queryES={racket.queryES}
+                          queryUS={racket.queryUS}
+                          asinES={liveItem?.asin}
+                          liveHref={
+                            region === "ES" && isLive
+                              ? liveItem?.detail_page_url
+                              : null
+                          }
+                          compact
+                        />
                       </div>
-                      <h3 className="mt-2 text-2xl font-black tracking-[-0.03em] text-[#100d0c]">
-                        {racket.name}
-                      </h3>
+
+                      <p className="mt-2.5 text-sm leading-relaxed text-[#3b332f]">
+                        {racket.why}
+                      </p>
                     </div>
-
-                    <AmazonButton
-                      queryES={racket.queryES}
-                      queryUS={racket.queryUS}
-                      compact
-                    />
                   </div>
-
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#3b332f]">
-                    {racket.why}
-                  </p>
 
                   <div className="mt-4 flex flex-wrap gap-2 text-xs font-black text-[#100d0c]">
                     <span className="rounded-full bg-[#f6efe9] px-3 py-1">
@@ -814,6 +946,14 @@ export default function PadelRacketRecommender({
                 </article>
               );
             })}
+
+            {liveFetchedAt && (
+              <p className="text-xs text-[#5b504a]">
+                Precios y disponibilidad de Amazon.es consultados el{" "}
+                {liveFetchedAt}. Los precios y la disponibilidad están sujetos a
+                cambios.
+              </p>
+            )}
           </div>
         </div>
       </div>

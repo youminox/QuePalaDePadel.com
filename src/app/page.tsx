@@ -4,6 +4,7 @@ import path from "node:path";
 import Link from "next/link";
 import RavelPadelScrollFilm from "@/components/home/RavelPadelScrollFilm";
 import PadelRacketRecommender from "@/components/PadelRacketRecommender";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 import {
   getFeaturedInformationalArticles,
   getFeaturedTransactionalArticlesWithImages,
@@ -114,6 +115,9 @@ export default function HomePage() {
 
       {/* 2. Interactive 6-Variable Padel Racket Recommender */}
       <PadelRacketRecommender publishedSlugs={publishedSlugs} />
+
+      {/* 2b. Live Amazon Creators API ES Showcase */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 3. Mandatory Home Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

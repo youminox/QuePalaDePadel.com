@@ -1,6 +1,6 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterById, LEGAL_OWNER, SITE_NAME, SITE_URL } from "@/lib/site";
 import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
 
@@ -311,20 +311,17 @@ export default function ArticleLayout({
             )}
 
             {article.products && article.products.length > 0 && (
-              <section id="modelos-analizados" className="scroll-mt-24 space-y-5">
-                <h2 className="text-2xl font-black tracking-[-0.035em] text-[#100d0c] sm:text-3xl">
-                  {article.type === "transactional"
+              <AmazonLiveComparisonBlock
+                products={article.products}
+                isSingleProduct={article.transactionalSubtype === "single-product"}
+                heading={
+                  article.type === "transactional"
                     ? article.transactionalSubtype === "single-product"
                       ? "Análisis Detallado del Modelo y Alternativas en Amazon"
                       : "Modelos Analizados y Recomendados en Amazon"
-                    : "Equipamiento de Pádel Recomendado en Amazon"}
-                </h2>
-                <div className="space-y-5">
-                  {article.products.map((prod, idx) => (
-                    <AmazonProductCard key={prod.name} product={prod} index={idx} />
-                  ))}
-                </div>
-              </section>
+                    : "Equipamiento de Pádel Recomendado en Amazon"
+                }
+              />
             )}
 
             {article.sections.map((sec, idx) => {
