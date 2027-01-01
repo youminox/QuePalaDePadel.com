@@ -150,7 +150,7 @@ export default function ArticleLayout({
             </nav>
 
             <div className={`mt-6 grid gap-8 ${showImage ? "lg:grid-cols-12 lg:items-center" : "max-w-4xl"}`}>
-              <div className={showImage ? "lg:col-span-7" : ""}>
+              <div className={showImage ? "min-w-0 lg:col-span-7" : ""}>
                 <div className="flex flex-wrap items-center gap-2">
                   {cluster && (
                     <Link
@@ -222,7 +222,7 @@ export default function ArticleLayout({
               </div>
 
               {showImage && article.image && (
-                <div className="lg:col-span-5">
+                <div className="min-w-0 lg:col-span-5">
                   <div className="overflow-hidden rounded-[2rem] border-4 border-white bg-white shadow-xl">
                     <img
                       src={article.image}
@@ -240,7 +240,7 @@ export default function ArticleLayout({
 
         {/* Body + Sticky Sidebar */}
         <div className="wrap mt-10 grid gap-10 lg:grid-cols-12">
-          <div className="space-y-10 lg:col-span-8">
+          <div className="min-w-0 space-y-10 lg:col-span-8">
             <section className="rounded-[2rem] border-2 border-[#100d0c] bg-white p-6 sm:p-7 shadow-sm">
               <div className="flex items-center gap-2">
                 <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#c8101a] text-xs font-black text-white">
@@ -470,7 +470,7 @@ export default function ArticleLayout({
             </section>
           </div>
 
-          <aside className="space-y-6 lg:col-span-4">
+          <aside className="min-w-0 space-y-6 lg:col-span-4">
             <div className="sticky top-24 space-y-6">
               {tocItems.length > 0 && (
                 <div className="hidden rounded-3xl border border-[#100d0c]/12 bg-white p-5 lg:block">
